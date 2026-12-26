@@ -221,13 +221,13 @@ def rank(quality):
     return (codec == "h264" and height <= 1080, min(height, 1080), min(width, 1920))
 
 
-def playlist(rows, guide_url, with_guide):
+def playlist(rows, guide_url):
     def safe(text):
         return " ".join(text.replace('"', "'").split())
 
     lines = [f'#EXTM3U url-tvg="{safe(guide_url)}"']
     for channel, stream in rows:
-        group = channel.group if channel.id in with_guide else "Без телегида"
+        group = channel.group or "Другие"
         lines.append(
             f'#EXTINF:-1 tvg-id="{safe(channel.id)}" tvg-logo="{safe(channel.logo)}" '
             f'group-title="{safe(group)}",{safe(channel.name)}'
@@ -337,7 +337,7 @@ def main():
             guide.remove(node)
     guide_url = args.base_url.rstrip("/") + "/guide.xml.gz"
     (args.out / "guide.xml.gz").write_bytes(gzip.compress(ET.tostring(guide, encoding="utf-8", xml_declaration=True), mtime=0))
-    (args.out / "tv.m3u").write_text(playlist(published, guide_url, with_guide), encoding="utf-8")
+    (args.out / "tv.m3u").write_text(playlist(published, guide_url), encoding="utf-8")
     print(f"Готово: {count} из {len(pilot)} каналов, EPG у {len(active_ids & with_guide)}")
 
 

@@ -1,5 +1,5 @@
 """Build the single tv.m3u playlist from public catalogs and checked reserves."""
-import argparse, concurrent.futures as cf, ipaddress, json, re, shutil, time
+import argparse, concurrent.futures as cf, hashlib, ipaddress, json, re, shutil, time
 from collections import defaultdict, Counter
 from datetime import datetime, timezone
 from pathlib import Path
@@ -64,6 +64,31 @@ def read_rows(previous=None, update=False):
             except (OSError,ValueError):
                 print('Не удалось обновить Rutube',cid)
     return rows
+
+def regional_copy(cid, name, url):
+    """Exclude shifted or local simulcasts, keeping independent city stations."""
+    if re.search(r'\s[+−-][1-9]\d?(?:\s*ч\.?)?$', clean(name), re.I):
+        return True
+    if re.search(r'(?:-(?:pl|mn|m)|@(?:plus|minus))[1-9]\d?$', cid, re.I):
+        return True
+    if re.match(r'^(?:Россия[ -](?:1|24|К)|Russia[ -](?:1|24|K)|РБК)\s*(?:—|\|)\s*', name, re.I):
+        return True
+    path = urlsplit(url).path.lower()
+    return bool(
+        re.search(r'/vgtrk/(?!0/)[^/]+/(?:russia(?:1|24|k)|kultura)[-_/]', path)
+        or re.search(r'/(?:russia1|russia24|kultura)_(?:plus|minus)[1-9]\d*/', path)
+        or re.search(r'/mirtv[1-9]_\d+/', path)
+        or '/spb/rbctv_spb' in path
+        or 'rbktvhd_vldk' in path
+        or '/vainahtv/' in path
+    )
+
+
+def moscow_rows(rows):
+    # A regional URL can also occur under an unqualified title in another feed.
+    excluded = {s.url for a,n,g,s in rows if regional_copy(a.get('tvg-id',''), n, s.url)}
+    return [row for row in rows if row[3].url not in excluded]
+
 
 def candidates(rows):
     music={s.url for a,n,g,s in rows if MUSIC.search(' '.join([n,g,a.get('tvg-id','')]))}
@@ -271,9 +296,78 @@ def provider(u):
 def write_json(name,data):
     (OUT/name).write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 
-def render(rows, base_url='', previous=None):
+GROUP_ALIASES = {
+    'general': 'Основные',
+    'russia': 'Основные',
+    'news': 'Новостные',
+    'информационные': 'Новостные',
+    'entertainment': 'Развлекательные',
+    'movies': 'Кино и сериалы',
+    'series': 'Кино и сериалы',
+    'kids': 'Детские',
+    'animation': 'Детские',
+    'sports': 'Спортивные',
+    'documentary': 'Познавательные',
+    'education': 'Познавательные',
+    'religious': 'Религиозные',
+    'culture': 'Культура',
+    'classic': 'Классика',
+    'business': 'Деловые',
+    'legislative': 'Парламентские',
+    'cooking': 'Кулинария',
+    'travel': 'Путешествия',
+    'lifestyle': 'Образ жизни',
+    'outdoor': 'Активный отдых',
+    'relax': 'Релакс',
+    'shop': 'Телемагазины',
+    'uncategorized': 'Другие',
+}
+
+
+def normalized_group(group):
+    # M3U players generally treat group-title as a single category.
+    labels = [label.strip() for label in group.split(';') if label.strip()]
+    return GROUP_ALIASES.get(labels[0].casefold(), labels[0]) if labels else 'Другие'
+
+
+def sync_logos(channels, guide, base_url):
+    logo_dir = b.ROOT / 'logos'
+    overrides_file = logo_dir / 'overrides.json'
+    overrides = json.loads(overrides_file.read_text(encoding='utf-8')) if overrides_file.exists() else {}
+    output_logos = OUT / 'logos'
+    output_logos.mkdir(exist_ok=True)
+    nodes = {node.get('id'): node for node in guide.findall('channel')}
+    for channel in channels:
+        node = nodes.get(channel.id)
+        old_icon = node.find('icon') if node is not None else None
+        fallback = logo_dir / (hashlib.sha256(channel.id.encode('utf-8')).hexdigest()[:20] + '.png')
+        if channel.id in overrides:
+            channel.logo = overrides[channel.id]
+        elif fallback.is_file():
+            destination = output_logos / fallback.name
+            shutil.copyfile(fallback, destination)
+            channel.logo = (
+                base_url.rstrip('/') + '/logos/' + destination.as_uri().rsplit('/', 1)[-1]
+                if base_url else destination.as_uri()
+            )
+        elif not channel.logo and old_icon is not None:
+            channel.logo = old_icon.get('src', '')
+        if not channel.logo:
+            continue
+        if node is None:
+            node = ET.Element('channel', id=channel.id)
+            ET.SubElement(node, 'display-name').text = channel.name
+            guide.insert(len(nodes), node)
+            nodes[channel.id] = node
+        for icon in node.findall('icon'):
+            node.remove(icon)
+        index = next((i for i, child in enumerate(node) if child.tag == 'url'), len(node))
+        node.insert(index, ET.Element('icon', src=channel.logo))
+
+
+def render(rows, base_url='', previous=None, checks=None):
     channels,sources=identify(rows)
-    checked={x['url']:x for x in results()}
+    checked={x['url']:x for x in (results() if checks is None else checks)}
     good={u:x['quality'] for u,x in checked.items() if x['quality'] and allowed(u)}
     previous=previous or json.loads((b.ROOT/'snapshot/report.json').read_text())['channels']
     pilot=b.CONFIG['pilot_ids']
@@ -299,7 +393,13 @@ def render(rows, base_url='', previous=None):
         selected[k]=urls
     now=datetime.now(timezone.utc)
     guide,with_guide=b.filtered_guide((CACHE/'guide.gz').read_bytes(),[channels[k] for k in selected],now)
+    if 'rbk' in selected and 'rbk' in previous:
+        channels['rbk'].name = 'РБК'
+        channels['rbk'].group = previous['rbk'].get('group', channels['rbk'].group)
+    for channel in channels.values():
+        channel.group = normalized_group(channel.group)
     ids=sorted(selected,key=lambda k:(k not in with_guide,priority(k),channels[k].group,channels[k].name.casefold()))
+    sync_logos([channels[k] for k in ids], guide, base_url)
     lines=[]
     report={}
     for k in ids:
@@ -310,7 +410,7 @@ def render(rows, base_url='', previous=None):
                        reserves=[dict(url=x,quality=good[x],sources=sorted(sources[x])) for x in reserves])
     if not ids or not with_guide:raise ValueError('Пустой результат')
     guide_url=base_url.rstrip('/')+'/guide.xml.gz' if base_url else (OUT/'guide.xml.gz').as_uri()
-    m3u=b.playlist(lines,guide_url,with_guide)
+    m3u=b.playlist(lines,guide_url)
     (OUT/'tv.m3u').write_text(m3u,encoding='utf8')
     (OUT/'guide.xml.gz').write_bytes(gzip.compress(ET.tostring(guide,encoding='utf-8',xml_declaration=True),mtime=0))
     stats=dict(checked=len(checked),working=len(good),channels=len(ids),epg=len(with_guide),reserves=sum(len(v)-1 for v in selected.values()),with_reserves=sum(len(v)>1 for v in selected.values()))
@@ -327,13 +427,21 @@ def verify_outputs():
     report=json.loads((OUT/'report.json').read_text(encoding='utf8'))['channels']
     guide=ET.parse(gzip.open(OUT/'guide.xml.gz')).getroot()
     ids={node.get('channel') for node in guide.findall('programme')}
-    assert ids=={node.get('id') for node in guide.findall('channel')}
+    nodes = {node.get('id'): node for node in guide.findall('channel')}
+    assert ids <= nodes.keys() <= report.keys()
     assert ids=={k for k,v in report.items() if v['epg']}
     urls=set()
     entries=list(b.parse_m3u((OUT/'tv.m3u').read_text(encoding='utf8'),'verify'))
-    assert [(a['tvg-id'],s.url) for a,n,g,s in entries]==[(k,v['selected']) for k,v in report.items()]
+    assert [(attrs['tvg-id'], group, stream.url) for attrs, _, group, stream in entries] == [
+        (cid, channel['group'], channel['selected']) for cid, channel in report.items()
+    ]
+    for attrs, _, _, _ in entries:
+        logo = attrs.get('tvg-logo', '')
+        if logo:
+            assert nodes[attrs['tvg-id']].find('icon').get('src') == logo
     for v in report.values():
         for u in [v['selected']]+[r['url'] for r in v['reserves']]:
+            assert not regional_copy('', v['name'], u)
             assert u not in urls and allowed(u)
             urls.add(u)
     assert len({norm(v['name']) for v in report.values()})==len(report)
@@ -354,13 +462,16 @@ def main():
     parser.add_argument('--render',action='store_true')
     parser.add_argument('--base-url',default='')
     parser.add_argument('--previous-report',type=Path)
+    parser.add_argument('--checked-file',type=Path,help='JSON list of verified streams for --render')
     args=parser.parse_args()
+    if args.checked_file and not args.render:
+        parser.error('--checked-file requires --render')
     previous=json.loads(args.previous_report.read_text())['channels'] if args.previous_report else None
     CACHE.mkdir(parents=True,exist_ok=True)
     if args.refresh:
         refresh()
         (CACHE/'channels.csv').write_bytes(b.read_source(DATABASE,None,16<<20))
-    rows=read_rows(previous,args.refresh)
+    rows=moscow_rows(read_rows(previous,args.refresh))
     if not args.render:
         FF=shutil.which(args.ffmpeg)
         if not FF:raise SystemExit('Нужен ffmpeg')
@@ -372,6 +483,7 @@ def main():
         with (OUT/'checks.jsonl').open('a') as log, cf.ThreadPoolExecutor(4) as pool:
             for item in pool.map(check,retry):
                 print(json.dumps(item),file=log,flush=True)
-    render(rows,args.base_url,previous)
+    checks=json.loads(args.checked_file.read_text()) if args.checked_file else None
+    render(rows,args.base_url,previous,checks)
 
 if __name__=='__main__':main()

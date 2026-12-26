@@ -55,11 +55,16 @@ jobs:
           PYTHON
           mkdir -p public
           cp out/full/tv.m3u out/full/guide.xml.gz out/full/report.json public/
+          cp -R out/full/logos public/
       - name: Stage home-network snapshot
         if: ${{ inputs.publish_snapshot == true }}
         run: |
           mkdir -p public
           cp snapshot/tv.m3u snapshot/guide.xml.gz snapshot/report.json public/
+          mkdir -p public/logos
+          for logo in logos/*.png; do
+            if [ -f "$logo" ]; then cp "$logo" public/logos/; fi
+          done
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
