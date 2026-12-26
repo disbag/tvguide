@@ -1,0 +1,59 @@
+name: IPTV playlist
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 4 * * *'
+
+concurrency:
+  group: iptv-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+        id: pages
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Check streams and build playlist
+        env:
+          PAGES_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          previous=()
+          code=$(curl -sS -o previous.json -w '%{http_code}' --max-time 25 "${PAGES_URL%/}/report.json")
+          case "$code" in
+            200) previous=(--previous-report previous.json) ;;
+            404) ;;
+            *) echo "Unexpected status reading the previous playlist report: $code"; exit 1 ;;
+          esac
+          python3 build.py --base-url "$PAGES_URL" "${previous[@]}"
+          mkdir -p public
+          cp out/tv.m3u out/guide.xml.gz out/report.json public/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: iptv-diagnostics
+          path: out/*.json
+          retention-days: 7
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deploy

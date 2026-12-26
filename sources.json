@@ -1,0 +1,69 @@
+{
+  "sources": {
+    "ngrch": "https://ngrch.github.io/iptv/ru_full.m3u",
+    "atlas": "https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u",
+    "iptv-org": "https://iptv-org.github.io/iptv/countries/ru.m3u",
+    "m3usu": "https://m3u.su/tru"
+  },
+  "guide": "https://iptvx.one/EPG_LITE",
+  "pilot_ids": [
+    "pervy",
+    "rossia1",
+    "match-tv",
+    "ntv",
+    "5kanal-ru",
+    "kultura",
+    "rossia-24",
+    "karusel",
+    "otr",
+    "tvcentr",
+    "rentv",
+    "spas",
+    "sts",
+    "domashny",
+    "tv3-ru",
+    "piatnica",
+    "zvezda",
+    "mir",
+    "tnt",
+    "muztv",
+    "pobeda",
+    "che",
+    "super",
+    "tnt4",
+    "mir-24",
+    "2na2"
+  ],
+  "aliases": {
+    "Россия 1": [
+      "Россия",
+      "Russia 1"
+    ],
+    "Россия К": [
+      "Культура",
+      "Россия Культура"
+    ],
+    "Пятый": [
+      "Пятый канал",
+      "5 канал"
+    ],
+    "Первый": [
+      "Первый канал",
+      "1 канал",
+      "Первый канал (Россия)",
+      "Channel One",
+      "Channel One (Russia)"
+    ],
+    "ТВ Центр": [
+      "ТВЦ"
+    ],
+    "2x2": [
+      "2х2",
+      "2×2"
+    ],
+    "Россия 24": [
+      "Russia-24",
+      "Rossiya 24"
+    ]
+  }
+}
