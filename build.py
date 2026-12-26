@@ -126,6 +126,19 @@ def read_source(url, local, limit):
     return data
 
 
+def rutube_streams(video_id, cache=None):
+    url = f"https://rutube.ru/api/play/options/{video_id}/?format=json"
+    data = json.loads(read_source(url, cache, 2 << 20))
+    if data.get("stream_type") != "broadcast" or not data.get("has_video"):
+        return
+    for entry in data.get("live_streams", {}).get("hls", []):
+        stream = entry.get("url", "")
+        if (entry.get("is_video") and entry.get("is_audio")
+                and not entry.get("is_dvr") and entry.get("GeoIP_TZ") == "+3"
+                and valid_url(stream) and urlsplit(stream).hostname == "bl.rutube.ru"):
+            yield Stream(stream, "rutube")
+
+
 def filtered_guide(data, channels, now):
     """Keep schedule from now onward and index only the IDs in the pilot."""
     import io
@@ -246,6 +259,16 @@ def main():
     if any(cid not in channels for cid in pilot_ids):
         raise SystemExit(f"Отсутствуют каналы пилота: {sorted(set(pilot_ids) - channels.keys())}. {failures}")
     pilot = [channels[cid] for cid in pilot_ids]
+    for cid, video_id in CONFIG.get("rutube_broadcasts", {}).items():
+        local = args.cache / f"rutube-{cid}.json" if args.cache else None
+        if local is not None and not local.exists():
+            continue
+        try:
+            for stream in rutube_streams(video_id, local):
+                if stream not in channels[cid].streams:
+                    channels[cid].streams.append(stream)
+        except (OSError, ValueError) as error:
+            failures[f"rutube-{cid}"] = str(error)
     (args.out / "catalog.json").write_text(json.dumps({
         "sources": source_counts, "errors": failures, "ambiguous": ambiguous,
         "channels": [asdict(channel) for channel in channels.values()]
@@ -277,7 +300,11 @@ def main():
                 retry = next((stream for stream in channel.streams if stream.url == old), None)
                 if retry and (quality := probe(retry, args.ffmpeg)):
                     working.append((retry, quality))
-            selected = max(working, key=lambda pair: (rank(pair[1]), pair[0].url == old), default=None)
+            selected = max(
+                working,
+                key=lambda pair: (pair[0].source == "rutube", rank(pair[1]), pair[0].url == old),
+                default=None,
+            )
             status[channel.id] = {
                 "name": channel.name, "epg": channel.id in with_guide, "working": len(working),
                 "candidates": len(channel.streams), "selected": selected[0].url if selected else None,

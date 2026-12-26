@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-26T07:39:22.601843+00:00",
+  "utc": "2026-12-26T07:54:28.778487+00:00",
   "sources": {
     "ngrch": 908,
     "atlas": 1052,
@@ -11,12 +11,12 @@
     "pervy": {
       "name": "Первый",
       "epg": true,
-      "working": 8,
-      "candidates": 14,
-      "selected": "http://45.153.24.78/1TV/index.m3u8",
+      "working": 1,
+      "candidates": 15,
+      "selected": "https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=36dW-iwDBE22a4HBdvGEOA&e=2098271568&scheme=https",
       "quality": [
-        1080,
-        1920,
+        360,
+        640,
         "h264"
       ]
     },
@@ -58,7 +58,7 @@
     },
     "5kanal-ru": {
       "name": "Пятый",
-      "epg": true,
+      "epg": false,
       "working": 0,
       "candidates": 1,
       "selected": null,
@@ -67,10 +67,14 @@
     "kultura": {
       "name": "Россия К",
       "epg": true,
-      "working": 0,
-      "candidates": 2,
-      "selected": null,
-      "quality": null
+      "working": 1,
+      "candidates": 3,
+      "selected": "https://bl.rutube.ru/livestream/d0c0d69362edfbe706cb82d973439bb5/index.m3u8?s=POe8tZPCY-uYh8cOBTRmRg&e=2098271592&scheme=https",
+      "quality": [
+        360,
+        640,
+        "h264"
+      ]
     },
     "rossia-24": {
       "name": "Россия 24",
@@ -122,7 +126,7 @@
     },
     "rentv": {
       "name": "РЕН ТВ",
-      "epg": true,
+      "epg": false,
       "working": 0,
       "candidates": 3,
       "selected": null,
@@ -142,7 +146,7 @@
     },
     "sts": {
       "name": "СТС",
-      "epg": true,
+      "epg": false,
       "working": 0,
       "candidates": 3,
       "selected": null,
@@ -150,7 +154,7 @@
     },
     "domashny": {
       "name": "Домашний",
-      "epg": true,
+      "epg": false,
       "working": 0,
       "candidates": 3,
       "selected": null,
@@ -218,7 +222,7 @@
     },
     "muztv": {
       "name": "Муз ТВ",
-      "epg": true,
+      "epg": false,
       "working": 0,
       "candidates": 2,
       "selected": null,
@@ -239,10 +243,14 @@
     "che": {
       "name": "Че",
       "epg": true,
-      "working": 0,
-      "candidates": 2,
-      "selected": null,
-      "quality": null
+      "working": 1,
+      "candidates": 3,
+      "selected": "https://bl.rutube.ru/livestream/5bbff90167d1b1d88fda92376ec7a651/index.m3u8?s=vymntTlrh2g7OnABtWEfyA&e=2098271545&scheme=https",
+      "quality": [
+        360,
+        640,
+        "h264"
+      ]
     },
     "super": {
       "name": "Суббота",
