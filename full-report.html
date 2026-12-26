@@ -1,0 +1,36 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ТВ · Каталог каналов</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:32px 5%;max-width:1300px;background:#f4f6f9;color:#142433;font:16px/1.5 system-ui}h1{font-size:clamp(28px,5vw,47px);letter-spacing:-.04em;margin:8px 0}
+p,small,footer{color:#536579}header,form{display:flex;flex-wrap:wrap;gap:12px;align-items:center}header{justify-content:space-between}
+input,select,a{font:inherit;color:inherit;padding:10px 14px;border:1px solid #d2dbe4;border-radius:10px;background:white}a{background:#124839;color:white;text-decoration:none}input{flex:1;min-width:190px}
+main{background:white;border-radius:15px;overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap}td,th{text-align:left;padding:12px 16px;border-bottom:1px solid #ecf0f3}th{font-size:13px;color:#516174}summary{cursor:pointer;color:#06694b}tr:hover{background:#f9fbfe}strong{font-variant-numeric:tabular-nums}footer{margin-top:20px;font-size:14px}
+</style>
+<header><h1>Каталог каналов</h1><a href="tv.m3u" download>Скачать M3U</a></header>
+<p id="info"></p>
+<form onsubmit="return false"><input type="search" placeholder="Канал или домен" aria-label="Поиск"><select aria-label="Качество"><option value="0">Любое качество</option><option value="720">От 720 строк</option><option value="1080">От 1080 строк</option></select>
+<label><input type="checkbox" style="min-width:auto"> С телегидом</label><label><input type="checkbox" style="min-width:auto"> С резервом</label></form>
+<p id="count"></p>
+<main><table><thead><tr><th>Канал</th><th>Размер кадра</th><th>Телегид</th><th>Основной поток</th><th>Резервы</th></tr></thead><tbody></tbody></table></main>
+<footer>Размер кадра определён при проверке. Плеер может автоматически снизить качество. Другой домен не гарантирует независимость поставщика. Раскройте список резервов для просмотра их разрешения.</footer>
+<script>
+const data=__DATA__, entries=Object.values(data.channels), stats=data.stats;
+document.querySelector('#info').textContent=stats.channels+' каналов · '+stats.epg+' с телегидом · '+stats.reserves+' резервных потоков · '+new Date(data.utc).toLocaleString('ru-RU');
+const [query,quality,guide,backup]=document.forms[0].elements;
+const size=q=>q[1]+' × '+q[0], host=u=>new URL(u).hostname;
+function update(){
+ const body=document.querySelector('tbody');body.replaceChildren();
+ for(const x of entries){
+ if(x.quality[0]<+quality.value||guide.checked&&!x.epg||backup.checked&&!x.reserves.length)continue;
+ if(![x.name,host(x.selected),...x.reserves.map(y=>host(y.url))].join(' ').toLowerCase().includes(query.value.toLowerCase().trim()))continue;
+ const row=body.insertRow();
+ for(const value of [x.name,size(x.quality),x.epg?'Есть':'—',host(x.selected)])row.insertCell().textContent=value;
+ const cell=row.insertCell();
+ if(!x.reserves.length){cell.textContent='—';continue}
+ const d=document.createElement('details'),s=document.createElement('summary');s.textContent=x.reserves.length;d.append(s);cell.append(d);
+ for(const y of x.reserves){const line=document.createElement('div');line.textContent=host(y.url)+' · '+size(y.quality);d.append(line)}
+ }
+ document.querySelector('#count').textContent='Показано '+body.rows.length+' из '+entries.length
+}
+document.forms[0].oninput=update;update();
+</script></html>

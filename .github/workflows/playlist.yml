@@ -16,7 +16,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 90
     permissions:
       contents: read
       pages: read
@@ -39,17 +39,22 @@ jobs:
             404) ;;
             *) echo "Unexpected status reading the previous playlist report: $code"; exit 1 ;;
           esac
-          python3 build.py --base-url "$PAGES_URL" "${previous[@]}"
+          python3 full.py --refresh --base-url "$PAGES_URL" "${previous[@]}"
           python3 - <<'PYTHON'
           import json
-          with open("out/report.json") as report:
+          with open("out/full/report.json") as report:
               channels = json.load(report)["channels"]
           available = {channel_id for channel_id, channel in channels.items() if channel["selected"]}
-          if len(available) < 24 or "match-tv" not in available:
-              raise SystemExit("Keeping the published playlist: cloud checks did not confirm 24 channels including Match TV.")
+          from pathlib import Path
+          baseline = Path("previous.json") if Path("previous.json").exists() and Path("previous.json").read_text().lstrip().startswith("{") else Path("snapshot/report.json")
+          old = json.loads(baseline.read_text())["channels"]
+          required = {"pervy", "match-tv", "sts", "rentv"}
+          minimum = 0.75 * max(len(old), len(json.loads(Path("snapshot/report.json").read_text())["channels"]))
+          if len(available) < minimum or not required <= available:
+              raise SystemExit("Недостаточно проверенных каналов. Сохранена предыдущая публикация.")
           PYTHON
           mkdir -p public
-          cp out/tv.m3u out/guide.xml.gz out/report.json public/
+          cp out/full/tv.m3u out/full/guide.xml.gz out/full/report.json public/
       - name: Stage home-network snapshot
         if: ${{ inputs.publish_snapshot == true }}
         run: |
@@ -62,7 +67,7 @@ jobs:
         if: ${{ always() && inputs.publish_snapshot != true }}
         with:
           name: iptv-diagnostics
-          path: out/*.json
+          path: out/full/report.json
           retention-days: 7
 
   deploy:
