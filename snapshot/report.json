@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-26T07:31:42.034592+00:00",
+  "utc": "2026-12-26T07:39:22.601843+00:00",
   "sources": {
     "ngrch": 908,
     "atlas": 1052,
@@ -11,7 +11,7 @@
     "pervy": {
       "name": "Первый",
       "epg": true,
-      "working": 11,
+      "working": 8,
       "candidates": 14,
       "selected": "http://45.153.24.78/1TV/index.m3u8",
       "quality": [
@@ -23,7 +23,7 @@
     "rossia1": {
       "name": "Россия 1",
       "epg": true,
-      "working": 4,
+      "working": 2,
       "candidates": 5,
       "selected": "https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8",
       "quality": [
@@ -47,45 +47,37 @@
     "ntv": {
       "name": "НТВ",
       "epg": true,
-      "working": 3,
+      "working": 1,
       "candidates": 6,
-      "selected": "https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8",
+      "selected": "https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ",
       "quality": [
-        450,
-        800,
+        360,
+        640,
         "h264"
       ]
     },
     "5kanal-ru": {
       "name": "Пятый",
       "epg": true,
-      "working": 1,
+      "working": 0,
       "candidates": 1,
-      "selected": "https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8",
-      "quality": [
-        450,
-        800,
-        "h264"
-      ]
+      "selected": null,
+      "quality": null
     },
     "kultura": {
       "name": "Россия К",
       "epg": true,
-      "working": 2,
+      "working": 0,
       "candidates": 2,
-      "selected": "https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8",
-      "quality": [
-        450,
-        800,
-        "h264"
-      ]
+      "selected": null,
+      "quality": null
     },
     "rossia-24": {
       "name": "Россия 24",
       "epg": true,
-      "working": 88,
+      "working": 79,
       "candidates": 99,
-      "selected": "https://live-gtrk.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8",
+      "selected": "https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8",
       "quality": [
         1080,
         1920,
@@ -95,21 +87,21 @@
     "karusel": {
       "name": "Карусель",
       "epg": true,
-      "working": 2,
+      "working": 1,
       "candidates": 2,
-      "selected": "https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8",
+      "selected": "https://stream.russian-tv.com/stream?channel=karusel",
       "quality": [
-        450,
-        800,
+        240,
+        426,
         "h264"
       ]
     },
     "otr": {
       "name": "ОТР",
       "epg": true,
-      "working": 4,
+      "working": 2,
       "candidates": 4,
-      "selected": "https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8",
+      "selected": "https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R01_OTR_KLNG_FILIAL/variant.m3u8",
       "quality": [
         450,
         800,
@@ -119,7 +111,7 @@
     "tvcentr": {
       "name": "ТВ Центр",
       "epg": true,
-      "working": 3,
+      "working": 1,
       "candidates": 5,
       "selected": "https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8",
       "quality": [
@@ -139,12 +131,12 @@
     "spas": {
       "name": "Спас",
       "epg": true,
-      "working": 3,
+      "working": 2,
       "candidates": 3,
-      "selected": "https://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS/variant.m3u8",
+      "selected": "https://bl.rutube.ru/livestream/2bbfa9ebf9d79ade480d7281fcef1008/index.m3u8?s=ZdqXeZ9-89UzU_VaIUkiBQ&e=2097192870",
       "quality": [
-        450,
-        800,
+        360,
+        640,
         "h264"
       ]
     },
@@ -159,43 +151,39 @@
     "domashny": {
       "name": "Домашний",
       "epg": true,
-      "working": 2,
+      "working": 0,
       "candidates": 3,
-      "selected": "https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8",
-      "quality": [
-        450,
-        800,
-        "h264"
-      ]
+      "selected": null,
+      "quality": null
     },
     "tv3-ru": {
       "name": "ТВ3",
       "epg": true,
-      "working": 2,
+      "working": 1,
       "candidates": 2,
-      "selected": "https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8",
+      "selected": "https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=bPnzJEabhdmbVSSFAqTxtQ&e=2097153903",
       "quality": [
-        450,
-        800,
+        360,
+        640,
         "h264"
       ]
     },
     "piatnica": {
       "name": "Пятница",
       "epg": true,
-      "working": 2,
+      "working": 1,
       "candidates": 2,
-      "selected": "https://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8",
+      "selected": "https://bl.rutube.ru/livestream/9f87a9a0cecbe773be6fddcbd93585ac/index.m3u8?s=tc88PJWoEwxaJn_Iy8xXNA&e=2097153900",
       "quality": [
-        450,
-        800,
+        360,
+        640,
         "h264"
       ]
     },
     "zvezda": {
       "name": "Звезда",
       "epg": true,
-      "working": 5,
+      "working": 3,
       "candidates": 5,
       "selected": "https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8",
       "quality": [
@@ -207,7 +195,7 @@
     "mir": {
       "name": "Мир",
       "epg": true,
-      "working": 4,
+      "working": 3,
       "candidates": 6,
       "selected": "https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8",
       "quality": [
@@ -219,26 +207,22 @@
     "tnt": {
       "name": "ТНТ",
       "epg": true,
-      "working": 2,
+      "working": 1,
       "candidates": 2,
-      "selected": "https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8",
+      "selected": "https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=K-z3nz49R1oGQ-5yPSd8pg&e=2082157024",
       "quality": [
-        450,
-        800,
+        360,
+        640,
         "h264"
       ]
     },
     "muztv": {
       "name": "Муз ТВ",
       "epg": true,
-      "working": 2,
+      "working": 0,
       "candidates": 2,
-      "selected": "https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8",
-      "quality": [
-        450,
-        800,
-        "h264"
-      ]
+      "selected": null,
+      "quality": null
     },
     "pobeda": {
       "name": "Победа",
@@ -255,36 +239,32 @@
     "che": {
       "name": "Че",
       "epg": true,
-      "working": 2,
+      "working": 0,
       "candidates": 2,
-      "selected": "https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8",
-      "quality": [
-        450,
-        800,
-        "h264"
-      ]
+      "selected": null,
+      "quality": null
     },
     "super": {
       "name": "Суббота",
       "epg": true,
-      "working": 2,
+      "working": 1,
       "candidates": 3,
-      "selected": "https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER/variant.m3u8",
+      "selected": "https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog",
       "quality": [
-        450,
-        800,
+        360,
+        640,
         "h264"
       ]
     },
     "tnt4": {
       "name": "ТНТ4",
       "epg": true,
-      "working": 2,
+      "working": 1,
       "candidates": 2,
-      "selected": "https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8",
+      "selected": "https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=zhnm9INH7ysOhS2LQStm2A&e=2070623480",
       "quality": [
-        450,
-        800,
+        360,
+        640,
         "h264"
       ]
     },
@@ -303,7 +283,7 @@
     "2na2": {
       "name": "2x2",
       "epg": true,
-      "working": 6,
+      "working": 4,
       "candidates": 8,
       "selected": "http://185.23.80.23:8080/2x2/index.m3u8",
       "quality": [

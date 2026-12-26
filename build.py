@@ -171,7 +171,8 @@ def filtered_guide(data, channels, now):
 
 
 def probe(stream, ffmpeg):
-    if stream.url in CONFIG.get("blocked_streams", []):
+    host = urlsplit(stream.url).hostname
+    if host in CONFIG.get("blocked_hosts", []) or stream.url in CONFIG.get("blocked_streams", []):
         return None
     options = dict(stream.options)
     command = [ffmpeg, "-nostdin", "-hide_banner", "-loglevel", "info",
@@ -191,9 +192,6 @@ def probe(stream, ffmpeg):
     if result.returncode or not frames or int(frames[-1]) < 8 or not video:
         return None
     codec, width, height = video.groups()
-    # This CDN returns a 1980×1920 Wink slate in place of several TV channels.
-    if urlsplit(stream.url).hostname == "zabava-htlive.cdn.ngenix.net" and (width, height) == ("1980", "1920"):
-        return None
     return int(height), int(width), codec
 
 
