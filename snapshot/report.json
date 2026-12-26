@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-26T08:01:02.930324+00:00",
+  "utc": "2026-12-26T08:17:00.111791+00:00",
   "sources": {
     "ngrch": 908,
     "atlas": 1052,
@@ -15,8 +15,8 @@
       "candidates": 15,
       "selected": "https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=36dW-iwDBE22a4HBdvGEOA&e=2098271568&scheme=https",
       "quality": [
-        360,
-        640,
+        720,
+        1280,
         "h264"
       ]
     },
@@ -51,8 +51,8 @@
       "candidates": 6,
       "selected": "https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ",
       "quality": [
-        360,
-        640,
+        1080,
+        1920,
         "h264"
       ]
     },
@@ -71,8 +71,8 @@
       "candidates": 3,
       "selected": "https://bl.rutube.ru/livestream/d0c0d69362edfbe706cb82d973439bb5/index.m3u8?s=POe8tZPCY-uYh8cOBTRmRg&e=2098271592&scheme=https",
       "quality": [
-        360,
-        640,
+        1080,
+        1920,
         "h264"
       ]
     },
@@ -95,8 +95,8 @@
       "candidates": 2,
       "selected": "https://stream.russian-tv.com/stream?channel=karusel",
       "quality": [
-        240,
-        426,
+        576,
+        1024,
         "h264"
       ]
     },
@@ -107,8 +107,8 @@
       "candidates": 4,
       "selected": "https://bl.rutube.ru/livestream/faa934385b83f9e8a92f5484defae5fa/index.m3u8?s=LH5S5qEP4JGhP8BL3GY_1g&e=2097192867",
       "quality": [
-        360,
-        640,
+        720,
+        1280,
         "h264"
       ]
     },
@@ -143,16 +143,16 @@
       "candidates": 3,
       "selected": "https://bl.rutube.ru/livestream/2bbfa9ebf9d79ade480d7281fcef1008/index.m3u8?s=ZdqXeZ9-89UzU_VaIUkiBQ&e=2097192870",
       "quality": [
-        360,
-        640,
+        576,
+        1024,
         "h264"
       ]
     },
     "sts": {
       "name": "СТС",
       "epg": true,
-      "working": 1,
-      "candidates": 4,
+      "working": 2,
+      "candidates": 5,
       "selected": "http://tshift-1.telecoma.tv/sts/index.m3u8",
       "quality": [
         576,
@@ -175,8 +175,8 @@
       "candidates": 2,
       "selected": "https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=bPnzJEabhdmbVSSFAqTxtQ&e=2097153903",
       "quality": [
-        360,
-        640,
+        1080,
+        1920,
         "h264"
       ]
     },
@@ -187,8 +187,8 @@
       "candidates": 2,
       "selected": "https://bl.rutube.ru/livestream/9f87a9a0cecbe773be6fddcbd93585ac/index.m3u8?s=tc88PJWoEwxaJn_Iy8xXNA&e=2097153900",
       "quality": [
-        360,
-        640,
+        1080,
+        1920,
         "h264"
       ]
     },
@@ -223,8 +223,8 @@
       "candidates": 2,
       "selected": "https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=K-z3nz49R1oGQ-5yPSd8pg&e=2082157024",
       "quality": [
-        360,
-        640,
+        1080,
+        1920,
         "h264"
       ]
     },
@@ -243,8 +243,8 @@
       "candidates": 2,
       "selected": "https://streaming.thestream.cyou/live/43.m3u8",
       "quality": [
-        240,
-        426,
+        576,
+        1024,
         "h264"
       ]
     },
@@ -255,8 +255,8 @@
       "candidates": 3,
       "selected": "https://bl.rutube.ru/livestream/5bbff90167d1b1d88fda92376ec7a651/index.m3u8?s=vymntTlrh2g7OnABtWEfyA&e=2098271545&scheme=https",
       "quality": [
-        360,
-        640,
+        576,
+        1024,
         "h264"
       ]
     },
@@ -267,8 +267,8 @@
       "candidates": 3,
       "selected": "https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog",
       "quality": [
-        360,
-        640,
+        1080,
+        1920,
         "h264"
       ]
     },
@@ -279,8 +279,8 @@
       "candidates": 2,
       "selected": "https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=zhnm9INH7ysOhS2LQStm2A&e=2070623480",
       "quality": [
-        360,
-        640,
+        1080,
+        1920,
         "h264"
       ]
     },

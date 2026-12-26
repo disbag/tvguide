@@ -195,13 +195,21 @@ def probe(stream, ffmpeg):
         command.extend(["-user_agent", options["http-user-agent"]])
     if options.get("http-referrer"):
         command.extend(["-referer", options["http-referrer"]])
-    command += ["-i", stream.url, "-map", "0:v:0", "-map", "0:a:0", "-t", "2", "-f", "null", "-"]
+    # Let FFmpeg decode the highest-resolution variant of an adaptive playlist.
+    command += ["-i", stream.url, "-sn", "-dn", "-t", "2", "-f", "null", "-"]
     try:
         result = subprocess.run(command, capture_output=True, text=True, errors="replace", timeout=22)
     except subprocess.TimeoutExpired:
         return None
     frames = re.findall(r"^frame=(\d+)", result.stdout, re.M)
-    video = re.search(r"Video: (\w+)[^\n]*?\b(\d{3,4})x(\d{3,4})\b", result.stderr)
+    inputs, _, output = result.stderr.partition("Stream mapping:")
+    mapped = re.findall(r"Stream #0:(\d+) -> #0:\d+", output)
+    if not mapped or not re.search(r"Stream #0:\d+.*?: Audio:", output):
+        return None
+    video = re.search(
+        rf"Stream #0:(?:{'|'.join(mapped)})\b" r"[^\n]*?Video: (\w+)[^\n]*?\b(\d{3,4})x(\d{3,4})\b",
+        inputs,
+    )
     if result.returncode or not frames or int(frames[-1]) < 8 or not video:
         return None
     codec, width, height = video.groups()
