@@ -80,5 +80,13 @@
     "pervy": "c58f502c7bb34a8fcdd976b221fca292",
     "kultura": "d0c0d69362edfbe706cb82d973439bb5",
     "che": "5bbff90167d1b1d88fda92376ec7a651"
+  },
+  "extra_streams": {
+    "rentv": [
+      "http://185.23.80.23:8080/REN/index.m3u8"
+    ],
+    "sts": [
+      "http://tshift-1.telecoma.tv/sts/index.m3u8"
+    ]
   }
 }

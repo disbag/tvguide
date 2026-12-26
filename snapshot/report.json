@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-26T07:54:28.778487+00:00",
+  "utc": "2026-12-26T08:01:02.930324+00:00",
   "sources": {
     "ngrch": 908,
     "atlas": 1052,
@@ -126,11 +126,15 @@
     },
     "rentv": {
       "name": "РЕН ТВ",
-      "epg": false,
-      "working": 0,
-      "candidates": 3,
-      "selected": null,
-      "quality": null
+      "epg": true,
+      "working": 1,
+      "candidates": 4,
+      "selected": "http://185.23.80.23:8080/REN/index.m3u8",
+      "quality": [
+        576,
+        720,
+        "h264"
+      ]
     },
     "spas": {
       "name": "Спас",
@@ -146,11 +150,15 @@
     },
     "sts": {
       "name": "СТС",
-      "epg": false,
-      "working": 0,
-      "candidates": 3,
-      "selected": null,
-      "quality": null
+      "epg": true,
+      "working": 1,
+      "candidates": 4,
+      "selected": "http://tshift-1.telecoma.tv/sts/index.m3u8",
+      "quality": [
+        576,
+        720,
+        "h264"
+      ]
     },
     "domashny": {
       "name": "Домашний",

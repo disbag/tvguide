@@ -259,6 +259,10 @@ def main():
     if any(cid not in channels for cid in pilot_ids):
         raise SystemExit(f"Отсутствуют каналы пилота: {sorted(set(pilot_ids) - channels.keys())}. {failures}")
     pilot = [channels[cid] for cid in pilot_ids]
+    for cid, urls in CONFIG.get("extra_streams", {}).items():
+        for url in urls:
+            if valid_url(url) and not any(stream.url == url for stream in channels[cid].streams):
+                channels[cid].streams.append(Stream(url, "verified-extra"))
     for cid, video_id in CONFIG.get("rutube_broadcasts", {}).items():
         local = args.cache / f"rutube-{cid}.json" if args.cache else None
         if local is not None and not local.exists():
