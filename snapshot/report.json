@@ -99,12 +99,12 @@
     "otr": {
       "name": "ОТР",
       "epg": true,
-      "working": 2,
+      "working": 1,
       "candidates": 4,
-      "selected": "https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R01_OTR_KLNG_FILIAL/variant.m3u8",
+      "selected": "https://bl.rutube.ru/livestream/faa934385b83f9e8a92f5484defae5fa/index.m3u8?s=LH5S5qEP4JGhP8BL3GY_1g&e=2097192867",
       "quality": [
-        450,
-        800,
+        360,
+        640,
         "h264"
       ]
     },
