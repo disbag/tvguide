@@ -1,6 +1,11 @@
 name: IPTV playlist
 on:
   workflow_dispatch:
+    inputs:
+      publish_snapshot:
+        description: Publish the playlist and EPG checked from the home network
+        type: boolean
+        default: false
   schedule:
     - cron: '17 4 * * *'
 
@@ -20,8 +25,10 @@ jobs:
       - uses: actions/configure-pages@v5
         id: pages
       - name: Install FFmpeg
+        if: ${{ inputs.publish_snapshot != true }}
         run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - name: Check streams and build playlist
+        if: ${{ inputs.publish_snapshot != true }}
         env:
           PAGES_URL: ${{ steps.pages.outputs.base_url }}
         run: |
@@ -33,13 +40,26 @@ jobs:
             *) echo "Unexpected status reading the previous playlist report: $code"; exit 1 ;;
           esac
           python3 build.py --base-url "$PAGES_URL" "${previous[@]}"
+          python3 - <<'PYTHON'
+          import json
+          with open("out/report.json") as report:
+              channels = json.load(report)["channels"]
+          available = {channel_id for channel_id, channel in channels.items() if channel["selected"]}
+          if len(available) < 24 or "match-tv" not in available:
+              raise SystemExit("Keeping the published playlist: cloud checks did not confirm 24 channels including Match TV.")
+          PYTHON
           mkdir -p public
           cp out/tv.m3u out/guide.xml.gz out/report.json public/
+      - name: Stage home-network snapshot
+        if: ${{ inputs.publish_snapshot == true }}
+        run: |
+          mkdir -p public
+          cp snapshot/tv.m3u snapshot/guide.xml.gz snapshot/report.json public/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: ${{ always() && inputs.publish_snapshot != true }}
         with:
           name: iptv-diagnostics
           path: out/*.json
