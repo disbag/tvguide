@@ -3,10 +3,10 @@
   "stats": {
     "checked": 1526,
     "working": 848,
-    "channels": 648,
-    "epg": 229,
-    "reserves": 111,
-    "with_reserves": 91
+    "channels": 628,
+    "epg": 220,
+    "reserves": 110,
+    "with_reserves": 90
   },
   "channels": {
     "pervy": {
@@ -834,24 +834,6 @@
       ],
       "reserves": []
     },
-    "filmua-drama": {
-      "name": "FilmUADrama",
-      "group": "Кино и сериалы",
-      "epg": true,
-      "selected": "https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8",
-      "logo": "https://i.imgur.com/Hnwsh5d.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
     "kino-1": {
       "name": "Kino 1",
       "group": "Кино и сериалы",
@@ -903,40 +885,6 @@
         "atlas",
         "rus",
         "snapshot"
-      ],
-      "reserves": []
-    },
-    "tv1000-action-cee": {
-      "name": "Viasat Kino Action",
-      "group": "Кино и сериалы",
-      "epg": true,
-      "selected": "http://138.201.201.47/playlist.php?id=viasat_action",
-      "logo": "https://abc.doas.top/picons/tv1000-action-cee.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "rus"
-      ],
-      "reserves": []
-    },
-    "tv1000-worldkino": {
-      "name": "Viasat Kino World",
-      "group": "Кино и сериалы",
-      "epg": true,
-      "selected": "http://138.201.201.47/playlist.php?id=viasat_world",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/5/56/Viasat_Kino_World_2025.svg/revision/latest?cb=20250506211132",
-      "quality": [
-        576,
-        720,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "rus"
       ],
       "reserves": []
     },
@@ -2674,23 +2622,6 @@
       ],
       "reserves": []
     },
-    "ua-tv": {
-      "name": "FREEDOM",
-      "group": "Новостные",
-      "epg": true,
-      "selected": "https://dash2.antik.sk/live/test_uatv/playlist.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/58c601fb921f63c027ea.png",
-      "quality": [
-        576,
-        720,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "snapshot"
-      ],
-      "reserves": []
-    },
     "rt-news": {
       "name": "RT News",
       "group": "Новостные",
@@ -3432,42 +3363,6 @@
         "atlas",
         "iptv-org",
         "rus"
-      ],
-      "reserves": []
-    },
-    "fashion-one-4k": {
-      "name": "Fashion",
-      "group": "Развлекательные",
-      "epg": true,
-      "selected": "https://fashionlive.mediacdn.ru/cdn/fashiontv/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/991738e16ec6adcee37d.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "kvartal-tv": {
-      "name": "RAZ 3",
-      "group": "Развлекательные",
-      "epg": true,
-      "selected": "https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/fa3b346ccd67c63d82a8.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "ngrch",
-        "rus",
-        "snapshot"
       ],
       "reserves": []
     },
@@ -4895,57 +4790,6 @@
         }
       ]
     },
-    "2plus2": {
-      "name": "2+2",
-      "group": "Украинские",
-      "epg": true,
-      "selected": "http://31.43.48.248:7000/ch8/video.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/8005503f5dd8fa4774bd.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "boxer",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "niki-junior": {
-      "name": "Niki Junior",
-      "group": "Украинские",
-      "epg": true,
-      "selected": "http://iptv.prosto.tv:7000/ch72/video.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/1ec8d67e19c9ff828554.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "boxer",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "stb-ua": {
-      "name": "СТБ",
-      "group": "Украинские",
-      "epg": true,
-      "selected": "http://31.43.48.248:7000/ch4/video.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/8688433fd51d82b995ff.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "boxer",
-        "snapshot"
-      ],
-      "reserves": []
-    },
     "muztv": {
       "name": "Муз ТВ",
       "group": "Музыкальные",
@@ -5085,24 +4929,6 @@
         "atlas",
         "iptv-org",
         "rus"
-      ],
-      "reserves": []
-    },
-    "name-100news": {
-      "name": "100% NEWS",
-      "group": "Деловые",
-      "epg": false,
-      "selected": "http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8",
-      "logo": "https://i.imgur.com/bSXKdK5.png",
-      "quality": [
-        576,
-        720,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "rus",
-        "snapshot"
       ],
       "reserves": []
     },
@@ -5424,24 +5250,6 @@
       "sources": [
         "atlas",
         "iptv-org",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-dacha": {
-      "name": "Dacha",
-      "group": "Другие",
-      "epg": false,
-      "selected": "https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8",
-      "logo": "https://i.imgur.com/xq6p9BZ.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
         "rus",
         "snapshot"
       ],
@@ -5793,7 +5601,7 @@
     },
     "name-смотримкиноисериалы": {
       "name": "Смотрим Кино и сериалы",
-      "group": "Кино",
+      "group": "Кино и сериалы",
       "epg": false,
       "selected": "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8",
       "logo": "",
@@ -10412,24 +10220,6 @@
       ],
       "reserves": []
     },
-    "name-obshchestvennoenezavisimoetelevidenie": {
-      "name": "Obshchestvennoe Nezavisimoe Televidenie",
-      "group": "Новостные",
-      "epg": false,
-      "selected": "http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8",
-      "logo": "https://i.imgur.com/jFP50g2.png",
-      "quality": [
-        576,
-        720,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
     "name-oplottv": {
       "name": "Oplot TV",
       "group": "Новостные",
@@ -10546,23 +10336,6 @@
       ],
       "sources": [
         "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-fashiontvrussia": {
-      "name": "FashionTV (Russia)",
-      "group": "Образ жизни",
-      "epg": false,
-      "selected": "http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/e77afe078d3f5c04bd3c.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "iptv-org",
         "snapshot"
       ],
       "reserves": []
@@ -10832,24 +10605,6 @@
       ],
       "reserves": []
     },
-    "name-inter+": {
-      "name": "Inter+",
-      "group": "Основные",
-      "epg": false,
-      "selected": "https://op-flashcon-digdayahd-1.dens.tv/h/h305/stream.m3u8",
-      "logo": "https://i.imgur.com/Y392Hh4.png",
-      "quality": [
-        720,
-        1280,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
     "name-kongresstv": {
       "name": "Kongress TV",
       "group": "Основные",
@@ -11001,23 +10756,6 @@
       ],
       "reserves": []
     },
-    "name-pervyygorodskoyodessa": {
-      "name": "Pervyy gorodskoy. Odessa",
-      "group": "Основные",
-      "epg": false,
-      "selected": "http://91.194.79.46:8081/stream1/channel1/playlist.m3u8",
-      "logo": "https://i.imgur.com/8qdc6aO.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "snapshot"
-      ],
-      "reserves": []
-    },
     "name-rtrplaneta": {
       "name": "RTR-Planeta",
       "group": "Основные",
@@ -11067,24 +10805,6 @@
       "sources": [
         "atlas",
         "iptv-org",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-simon": {
-      "name": "Simon",
-      "group": "Основные",
-      "epg": false,
-      "selected": "https://hls.simon.ua/live-HD/live/playlist.m3u8",
-      "logo": "https://i.imgur.com/FfYVCJC.png",
-      "quality": [
-        720,
-        1280,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
         "rus",
         "snapshot"
       ],
@@ -11276,43 +10996,6 @@
         "h264"
       ],
       "sources": [
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-dumatv": {
-      "name": "Duma TV",
-      "group": "Парламентские",
-      "epg": false,
-      "selected": "http://185.23.80.23:8080/DumaTV/index.m3u8",
-      "logo": "https://i.imgur.com/JvlO3PU.png",
-      "quality": [
-        720,
-        880,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "iptv-org",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-radatv": {
-      "name": "Rada TV",
-      "group": "Парламентские",
-      "epg": false,
-      "selected": "https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/7738e747143c9ec409d3.png",
-      "quality": [
-        720,
-        1280,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "rus",
         "snapshot"
       ],
       "reserves": []
@@ -11725,36 +11408,6 @@
       ],
       "reserves": []
     },
-    "name-worldfashion": {
-      "name": "World Fashion",
-      "group": "Развлекательные",
-      "epg": false,
-      "selected": "https://bl.rutube.ru/livestream/ee6a3d5ba98066c2aaace3c428a3170c/index.m3u8?s=TfcEB9VT07ECfJijQAE2TQ&e=2097192843",
-      "logo": "https://disbag.github.io/tvguide/logos/23552d3781e5aa5cd3e3.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": [
-        {
-          "url": "https://cdn.wfc.tv/cdn/stream-rus.m3u8",
-          "quality": [
-            1080,
-            1920,
-            "h264"
-          ],
-          "sources": [
-            "ngrch",
-            "snapshot"
-          ]
-        }
-      ]
-    },
     "name-смотрим": {
       "name": "Смотрим",
       "group": "Развлекательные",
@@ -11861,26 +11514,6 @@
           ]
         }
       ]
-    },
-    "name-24луганск": {
-      "name": "24 — Луганск",
-      "group": "Региональные",
-      "epg": false,
-      "selected": "https://streaming.televizor-24-tochka.ru/live/29.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/37a8369c506f8fc83e76.png",
-      "quality": [
-        576,
-        1024,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "iptv-org",
-        "ngrch",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
     },
     "name-4канал": {
       "name": "4 канал",

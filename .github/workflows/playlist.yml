@@ -44,6 +44,9 @@ jobs:
           for logo in logos/*.png; do
             if [ -f "$logo" ]; then cp "$logo" public/logos/; fi
           done
+      - name: Build channel directory
+        if: ${{ inputs.publish_snapshot == true || steps.daily.outputs.mode == 'full' || steps.daily.outputs.mode == 'guide' }}
+        run: python3 -c 'from pathlib import Path; from full import write_index; write_index(Path("public"))'
       - uses: actions/upload-pages-artifact@v3
         id: upload
         if: ${{ inputs.publish_snapshot == true || steps.daily.outputs.mode == 'full' || steps.daily.outputs.mode == 'guide' }}

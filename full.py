@@ -115,22 +115,37 @@ def moscow_rows(rows):
 
 
 EXCLUDED_GROUPS = {'shop', 'shopping', 'teleshopping', 'телемагазин', 'телемагазины',
-                   'religious', 'религиозные'}
+                   'religious', 'религиозные', 'fashion', 'мода', 'украинские', 'ukrainian'}
 EXCLUDED_NAMES = {
     'leomax24', 'леомакс24', 'shop24', 'magnat', 'магнат', 'shoppinglive',
     'шопинглайв', 'ювелирочка', 'yuvelirochka', 'витринатв', 'vitrinatv',
     'спас', 'spas', 'соловьевlive', 'соловьевлайв', 'solovyovlive', 'solovievlive',
+    'fashion', 'fashiontv', 'fashiontvrussia', 'fashionone', 'fashionone4k',
+    'worldfashion', 'worldfashionchannel', 'рада', 'радатв', 'rada', 'radatv',
+    'думатв', 'dumatv',
 }
 
 
-def excluded_channel(name, group):
+# These published channel IDs predate country-qualified IDs in the source catalogs.
+UKRAINIAN_CHANNEL_IDS = {
+    '2plus2', 'niki-junior', 'stb-ua', 'filmua-drama', 'tv1000-action-cee',
+    'tv1000-worldkino', 'ua-tv', 'kvartal-tv', 'name-100news', 'name-dacha',
+    'name-obshchestvennoenezavisimoetelevidenie', 'name-inter+',
+    'name-pervyygorodskoyodessa', 'name-simon', 'name-24луганск',
+}
+
+
+def excluded_channel(name, group, channel_id=''):
     tags = {tag.strip().casefold() for tag in group.split(';')}
     name = re.sub(r'(?:[ -]+)(?:fullhd|fhd|hd|sd)$', '', name, flags=re.I)
-    return bool(tags & EXCLUDED_GROUPS) or norm(name) in EXCLUDED_NAMES
+    source_id = channel_id.partition('@')[0].casefold()
+    return (bool(tags & EXCLUDED_GROUPS) or norm(name) in EXCLUDED_NAMES
+            or source_id.endswith('.ua') or source_id in UKRAINIAN_CHANNEL_IDS)
 
 
 def filter_channels(rows):
-    excluded = {stream.url for _, name, group, stream in rows if excluded_channel(name, group)}
+    excluded = {stream.url for attrs, name, group, stream in rows
+                if excluded_channel(name, group, attrs.get('tvg-id', ''))}
     excluded_ids = {attrs['tvg-id'].partition('@')[0] for attrs, _, _, stream in rows
                     if stream.url in excluded and attrs.get('tvg-id')}
     return [row for row in rows if row[3].url not in excluded
@@ -424,6 +439,7 @@ GROUP_ALIASES = {
     'информационные': 'Новостные',
     'entertainment': 'Развлекательные',
     'movies': 'Кино и сериалы',
+    'кино': 'Кино и сериалы',
     'series': 'Кино и сериалы',
     'kids': 'Детские',
     'animation': 'Детские',
@@ -582,11 +598,15 @@ def render(rows, base_url='', previous=None, checks=None):
     stats=dict(checked=len(checked),working=len(good),channels=len(ids),epg=len(with_guide),reserves=sum(len(v)-1 for v in selected.values()),with_reserves=sum(len(v)>1 for v in selected.values()))
     write_json('report.json',dict(utc=now.isoformat(),stats=stats,channels=report,missing_logos=[k for k in ids if not channels[k].logo]))
     write_json('catalog.json',{k:dict(name=c.name,group=c.group,streams=[dict(url=u,sources=sorted(sources[u]),status=('ok' if u in good else 'failed' if u in checked else 'skipped')) for u in c.streams]) for k,c in channels.items()})
-    html=(b.ROOT/'full-report.html').read_text(encoding='utf8')
-    data=(OUT/'report.json').read_text(encoding='utf8').replace('<',r'\u003c')
-    (OUT/'index.html').write_text(html.replace('__DATA__',data),encoding='utf8')
+    write_index(OUT)
     verify_outputs()
     print(stats)
+
+
+def write_index(directory):
+    html = (b.ROOT/'full-report.html').read_text(encoding='utf8')
+    data = (directory/'report.json').read_text(encoding='utf8').replace('<', r'\u003c')
+    (directory/'index.html').write_text(html.replace('__DATA__', data), encoding='utf8')
 
 
 def verify_outputs(directory=None):

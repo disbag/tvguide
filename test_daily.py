@@ -98,6 +98,13 @@ class RecoveryTests(unittest.TestCase):
         self.assertTrue(full.is_radio('Hit FM', 'Music'))
         self.assertFalse(full.is_radio('Шансон ТВ', 'Music'))
 
+    def test_country_and_duma_filter(self):
+        self.assertTrue(full.excluded_channel('Дума ТВ', 'Новостные'))
+        self.assertTrue(full.excluded_channel('Inter+', 'Основные', 'InterPlus.ua@HD'))
+        self.assertTrue(full.excluded_channel('FREEDOM', 'Новостные', 'ua-tv'))
+        self.assertFalse(full.excluded_channel('11 канал', 'Региональные', '11kanal'))
+        self.assertFalse(full.excluded_channel('Пёс', 'Кино и сериалы', 'pes-ua'))
+
     def test_missing_match(self):
         candidate = dict(self.rows)
         del candidate['match-tv']

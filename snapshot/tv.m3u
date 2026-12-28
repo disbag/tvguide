@@ -59,18 +59,12 @@ https://bl.rutube.ru/livestream/2dba20a8405e57935827cb5721c2b759/index.m3u8?s=-Z
 http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-rus" tvg-logo="https://i.imgur.com/2mJKi7g.png" group-title="Другие",TVRUS
 http://213.91.179.28:8000/play/a082
-#EXTINF:-1 tvg-id="filmua-drama" tvg-logo="https://i.imgur.com/Hnwsh5d.png" group-title="Кино и сериалы",FilmUADrama
-https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="kino-1" tvg-logo="https://disbag.github.io/tvguide/logos/8ca12a955ce5f1e73eaa.png" group-title="Кино и сериалы",Kino 1
 https://autopilot.catcast.tv/content/38617/index.m3u8
 #EXTINF:-1 tvg-id="tvxxi" tvg-logo="https://i.imgur.com/nSmSnH6.png" group-title="Кино и сериалы",TV 21
 http://178.134.1.158:8081/TVXXI/index.m3u8
 #EXTINF:-1 tvg-id="epik-drama" tvg-logo="https://disbag.github.io/tvguide/logos/e81ef2eea7fcfd80bc17.png" group-title="Кино и сериалы",Viasat Epic Drama
 http://195.189.60.253/118/index.m3u8
-#EXTINF:-1 tvg-id="tv1000-action-cee" tvg-logo="https://abc.doas.top/picons/tv1000-action-cee.png" group-title="Кино и сериалы",Viasat Kino Action
-http://138.201.201.47/playlist.php?id=viasat_action
-#EXTINF:-1 tvg-id="tv1000-worldkino" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/56/Viasat_Kino_World_2025.svg/revision/latest?cb=20250506211132" group-title="Кино и сериалы",Viasat Kino World
-http://138.201.201.47/playlist.php?id=viasat_world
 #EXTINF:-1 tvg-id="viasat-history" tvg-logo="https://disbag.github.io/tvguide/logos/ec82e027f91ecddbc91c.png" group-title="Кино и сериалы",Viju History
 http://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
 #EXTINF:-1 tvg-id="viasat-nature" tvg-logo="https://disbag.github.io/tvguide/logos/46041884737087e17688.png" group-title="Кино и сериалы",Viju Nature
@@ -231,8 +225,6 @@ https://bl.rutube.ru/livestream/f6160b4e48cb32b4d5438c66c83b69dc/index.m3u8?s=60
 https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8
 #EXTINF:-1 tvg-id="cctv-ru" tvg-logo="https://disbag.github.io/tvguide/logos/93a505a813d7818c506b.png" group-title="Новостные",CGTN Русский
 https://english-livetx.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802_hd.m3u8
-#EXTINF:-1 tvg-id="ua-tv" tvg-logo="https://disbag.github.io/tvguide/logos/58c601fb921f63c027ea.png" group-title="Новостные",FREEDOM
-https://dash2.antik.sk/live/test_uatv/playlist.m3u8
 #EXTINF:-1 tvg-id="rt-news" tvg-logo="https://disbag.github.io/tvguide/logos/753058853b32ded7950e.png" group-title="Новостные",RT News
 http://rt-glb.rttv.com/dvr/rtnews/playlist.m3u8
 #EXTINF:-1 tvg-id="vmeste-rf" tvg-logo="https://disbag.github.io/tvguide/logos/34ffa4b708fad7f9859b.png" group-title="Новостные",Вместе РФ
@@ -301,10 +293,6 @@ https://serv25.vintera.tv/1pnk/prnk/playlist.m3u8
 https://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
 #EXTINF:-1 tvg-id="sony-tv" tvg-logo="https://i.imgur.com/GET9Qut.png" group-title="Развлекательные",.red
 http://178.134.1.158:8081/red/index.m3u8
-#EXTINF:-1 tvg-id="fashion-one-4k" tvg-logo="https://disbag.github.io/tvguide/logos/991738e16ec6adcee37d.png" group-title="Развлекательные",Fashion
-https://fashionlive.mediacdn.ru/cdn/fashiontv/index.m3u8
-#EXTINF:-1 tvg-id="kvartal-tv" tvg-logo="https://disbag.github.io/tvguide/logos/fa3b346ccd67c63d82a8.png" group-title="Развлекательные",RAZ 3
-https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="prodvizhenie" tvg-logo="https://disbag.github.io/tvguide/logos/a770d051c02ff7012d70.png" group-title="Развлекательные",Продвижение
 https://bl.rutube.ru/livestream/ff5c11c9a51750f5d33427762abc315c/index.m3u8?s=ERPT-86kHvPJ8wnGeuv8Lg&e=2097192860
 #EXTINF:-1 tvg-id="sts-love" tvg-logo="https://disbag.github.io/tvguide/logos/3e771f19b3a295232011.png" group-title="Развлекательные",СТС Love
@@ -439,12 +427,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u
 https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=5eCXZGvblic9uGykEPvBYw&e=2082370462
 #EXTINF:-1 tvg-id="match-football3" tvg-logo="https://disbag.github.io/tvguide/logos/0dd51c4c4a453b4cbd5b.png" group-title="Спортивные",Матч! Футбол 3
 http://176.100.46.245:90/matchfootball3/index.m3u8
-#EXTINF:-1 tvg-id="2plus2" tvg-logo="https://disbag.github.io/tvguide/logos/8005503f5dd8fa4774bd.png" group-title="Украинские",2+2
-http://31.43.48.248:7000/ch8/video.m3u8
-#EXTINF:-1 tvg-id="niki-junior" tvg-logo="https://disbag.github.io/tvguide/logos/1ec8d67e19c9ff828554.png" group-title="Украинские",Niki Junior
-http://iptv.prosto.tv:7000/ch72/video.m3u8
-#EXTINF:-1 tvg-id="stb-ua" tvg-logo="https://disbag.github.io/tvguide/logos/8688433fd51d82b995ff.png" group-title="Украинские",СТБ
-http://31.43.48.248:7000/ch4/video.m3u8
 #EXTINF:-1 tvg-id="muztv" tvg-logo="https://disbag.github.io/tvguide/logos/273e219ba7dbbb463f26.png" group-title="Музыкальные",Муз ТВ
 http://185.121.1.163:8083/MUZTV/index.m3u8
 #EXTINF:-1 tvg-id="baby-time" tvg-logo="https://disbag.github.io/tvguide/logos/66108272acbac16d619b.png" group-title="Музыкальные",Baby Time
@@ -461,8 +443,6 @@ https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="name-nashatema" tvg-logo="https://i.imgur.com/67ZVDKW.png" group-title="Активный отдых",Nasha Tema
 https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8
-#EXTINF:-1 tvg-id="name-100news" tvg-logo="https://i.imgur.com/bSXKdK5.png" group-title="Деловые",100% NEWS
-http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8
 #EXTINF:-1 tvg-id="name-rbktv" tvg-logo="https://i.imgur.com/CwhmJby.png" group-title="Деловые",RBK-TV
 http://online-video.rbc.ru/online2/rbctv.m3u8
 #EXTINF:-1 tvg-id="name-balastan" tvg-logo="https://i.imgur.com/D5ylCiX.png" group-title="Детские",Balastan
@@ -497,8 +477,6 @@ http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
 http://s45177.cdn.ngenix.net/hls/CH_R03_SHAYNTV/variant.m3u8
 #EXTINF:-1 tvg-id="name-astrahanrutv" tvg-logo="https://i.imgur.com/w4ys6zm.png" group-title="Другие",Astrahan.Ru TV
 https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8
-#EXTINF:-1 tvg-id="name-dacha" tvg-logo="https://i.imgur.com/xq6p9BZ.png" group-title="Другие",Dacha
-https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="name-dagestan" tvg-logo="https://i.imgur.com/jumkRvc.png" group-title="Другие",Dagestan
 https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8
 #EXTINF:-1 tvg-id="name-nst" tvg-logo="https://i.imgur.com/uv2yxa5.png" group-title="Другие",NST
@@ -537,7 +515,7 @@ https://streaming.thestream.cyou/live/7006.m3u8
 http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Volga/hls/1920x1080@4504/playlist.m3u8
 #EXTINF:-1 tvg-id="name-zvezdaplus" tvg-logo="https://i.imgur.com/NNmjD9Z.png" group-title="Другие",Zvezda Plus
 http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
-#EXTINF:-1 tvg-id="name-смотримкиноисериалы" tvg-logo="" group-title="Кино",Смотрим Кино и сериалы
+#EXTINF:-1 tvg-id="name-смотримкиноисериалы" tvg-logo="" group-title="Кино и сериалы",Смотрим Кино и сериалы
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
 #EXTINF:-1 tvg-id="name-5minuttishiny" tvg-logo="https://disbag.github.io/tvguide/logos/fe2aaad599bdfab69e59.png" group-title="Кино и сериалы",5 minut tishiny
 https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8
@@ -1049,8 +1027,6 @@ http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8
 https://sevas.1tvcrimea.ru/legendarniy24.m3u8
 #EXTINF:-1 tvg-id="name-novorossiyatv" tvg-logo="https://i.imgur.com/ijmf0bV.png" group-title="Новостные",Novorossiya TV
 http://31.131.139.253:9002/novoros/index.m3u8
-#EXTINF:-1 tvg-id="name-obshchestvennoenezavisimoetelevidenie" tvg-logo="https://i.imgur.com/jFP50g2.png" group-title="Новостные",Obshchestvennoe Nezavisimoe Televidenie
-http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8
 #EXTINF:-1 tvg-id="name-oplottv" tvg-logo="https://i.imgur.com/RvUkId2.png" group-title="Новостные",Oplot TV
 http://31.131.139.253:9002/oplot_hd/index.m3u8
 #EXTINF:-1 tvg-id="name-rtbalkan" tvg-logo="https://disbag.github.io/tvguide/logos/6ed4a2aa74f9fbac9f18.png" group-title="Новостные",RT Balkan
@@ -1063,8 +1039,6 @@ https://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
 https://streaming.televizor-24-tochka.ru/live/211.m3u8
 #EXTINF:-1 tvg-id="name-тасс" tvg-logo="https://disbag.github.io/tvguide/logos/0ee3a6fe9bab7f73f88c.png" group-title="Новостные",ТАСС
 https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="name-fashiontvrussia" tvg-logo="https://disbag.github.io/tvguide/logos/e77afe078d3f5c04bd3c.png" group-title="Образ жизни",FashionTV (Russia)
-http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 #EXTINF:-1 tvg-id="name-555" tvg-logo="https://i.imgur.com/JQZkxeA.png" group-title="Основные",555
 http://trk555.tv:8888/live
 #EXTINF:-1 tvg-id="name-abazatv" tvg-logo="https://i.imgur.com/7Jo7UAf.png" group-title="Основные",Abaza TV
@@ -1089,8 +1063,6 @@ http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_EKB1/hls/1024x576@2024/playlist.m
 http://live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8
 #EXTINF:-1 tvg-id="name-enisey" tvg-logo="https://i.imgur.com/57deE7f.png" group-title="Основные",Enisey
 http://tshift-1.telecoma.tv/enisei/index.m3u8
-#EXTINF:-1 tvg-id="name-inter+" tvg-logo="https://i.imgur.com/Y392Hh4.png" group-title="Основные",Inter+
-https://op-flashcon-digdayahd-1.dens.tv/h/h305/stream.m3u8
 #EXTINF:-1 tvg-id="name-kongresstv" tvg-logo="https://tvcongress.ru/bitrix/templates/mbntheme/img/logo_tvc.svg" group-title="Основные",Kongress TV
 https://live-3.otcnet.ru/congresstv/index.m3u8
 #EXTINF:-1 tvg-id="name-kurajtv" tvg-logo="https://i.imgur.com/hZXBD9F.png" group-title="Основные",Kuraj-TV
@@ -1105,16 +1077,12 @@ https://s97982.cdn.ngenix.net/hls/CH_R79_OTT_DV_HVSK_NTK/variant.m3u8
 https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https
 #EXTINF:-1 tvg-id="name-osn" tvg-logo="https://disbag.github.io/tvguide/logos/965c988d48a5065885f9.png" group-title="Основные",OSN
 http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
-#EXTINF:-1 tvg-id="name-pervyygorodskoyodessa" tvg-logo="https://i.imgur.com/8qdc6aO.png" group-title="Основные",Pervyy gorodskoy. Odessa
-http://91.194.79.46:8081/stream1/channel1/playlist.m3u8
 #EXTINF:-1 tvg-id="name-rtrplaneta" tvg-logo="https://disbag.github.io/tvguide/logos/00a566a0d124acc64315.png" group-title="Основные",RTR-Planeta
 https://stream.smotrim.ru/hls/planeta_rtr_asia/playlist.m3u8?entity=channel&id=511&sign=d1fe06cd922b67e412719536998fa43d
 #EXTINF:-1 tvg-id="name-rtvius" tvg-logo="https://disbag.github.io/tvguide/logos/6670a3cf02abcfa0b4c7.png" group-title="Основные",RTVi US
 https://amg17233-amg17233c1-wisptv-us-6409.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="name-sibir24" tvg-logo="https://disbag.github.io/tvguide/logos/de2920bcbbb88441224b.png" group-title="Основные",Sibir 24
 https://live-gtrk.smotrim.ru/vgtrk/krasnoyarsk/sibir24-hd/index.m3u8
-#EXTINF:-1 tvg-id="name-simon" tvg-logo="https://i.imgur.com/FfYVCJC.png" group-title="Основные",Simon
-https://hls.simon.ua/live-HD/live/playlist.m3u8
 #EXTINF:-1 tvg-id="name-sochilive" tvg-logo="https://disbag.github.io/tvguide/logos/b320fde2475160cddd9a.png" group-title="Основные",Sochi Live
 http://serv30.vintera.tv:8081/sochi/sochi_stream/playlist.m3u8
 #EXTINF:-1 tvg-id="name-sochi24" tvg-logo="https://i.imgur.com/iwWxkl6.png" group-title="Основные",Sochi24
@@ -1135,10 +1103,6 @@ https://streaming.televizor-24-tochka.ru/live/748.m3u8
 https://stream.smotrim.ru/hls/vesti_fm/playlist.m3u8?entity=channel&id=199&sign=7a04ce47ac48dd9b7ee0a99025656417
 #EXTINF:-1 tvg-id="name-четвертыйканал" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/00/Channel4_logo.jpg" group-title="Основные",Четвёртый канал
 http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8
-#EXTINF:-1 tvg-id="name-dumatv" tvg-logo="https://i.imgur.com/JvlO3PU.png" group-title="Парламентские",Duma TV
-http://185.23.80.23:8080/DumaTV/index.m3u8
-#EXTINF:-1 tvg-id="name-radatv" tvg-logo="https://disbag.github.io/tvguide/logos/7738e747143c9ec409d3.png" group-title="Парламентские",Rada TV
-https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="name-555huntfishingtv" tvg-logo="https://disbag.github.io/tvguide/logos/4a51b8425a65601057f7.png" group-title="Познавательные",555 Hunt Fishing TV
 http://193.169.178.29:8081/podsekaiTV/chanelHD/playlist.m3u8
 #EXTINF:-1 tvg-id="name-brics" tvg-logo="https://disbag.github.io/tvguide/logos/b8183d26bccec0cf34e0.png" group-title="Познавательные",BRICS
@@ -1183,8 +1147,6 @@ https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8
 https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8
 #EXTINF:-1 tvg-id="name-tvoetv" tvg-logo="https://i.imgur.com/kKAM7dP.png" group-title="Развлекательные",Tvoe TV
 http://tvoetv.space:8080/tvoetv/index.m3u8
-#EXTINF:-1 tvg-id="name-worldfashion" tvg-logo="https://disbag.github.io/tvguide/logos/23552d3781e5aa5cd3e3.png" group-title="Развлекательные",World Fashion
-https://bl.rutube.ru/livestream/ee6a3d5ba98066c2aaace3c428a3170c/index.m3u8?s=TfcEB9VT07ECfJijQAE2TQ&e=2097192843
 #EXTINF:-1 tvg-id="name-смотрим" tvg-logo="https://disbag.github.io/tvguide/logos/8fb061a04dd4356dbf22.png" group-title="Развлекательные",Смотрим
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="name-твоетв" tvg-logo="https://disbag.github.io/tvguide/logos/a4e7a8f32d35b7049499.png" group-title="Развлекательные",Твоё ТВ
@@ -1195,8 +1157,6 @@ http://tvoetv.space:8080/tvoetv_humor/index.m3u8
 https://cdn-dvr.ntv.ru/Super/tracks-v1a1/rewind-240.ts.m3u8
 #EXTINF:-1 tvg-id="name-10канал" tvg-logo="https://disbag.github.io/tvguide/logos/0280106ab530956262e6.png" group-title="Региональные",10 канал
 https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https
-#EXTINF:-1 tvg-id="name-24луганск" tvg-logo="https://disbag.github.io/tvguide/logos/37a8369c506f8fc83e76.png" group-title="Региональные",24 — Луганск
-https://streaming.televizor-24-tochka.ru/live/29.m3u8
 #EXTINF:-1 tvg-id="name-4канал" tvg-logo="https://disbag.github.io/tvguide/logos/c41197d8224c2cab993d.png" group-title="Региональные",4 канал
 https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8
 #EXTINF:-1 tvg-id="name-41щелково" tvg-logo="https://disbag.github.io/tvguide/logos/fbcdd9367b845140f574.png" group-title="Региональные",41 — Щелково

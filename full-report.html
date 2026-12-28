@@ -1,36 +1,181 @@
-<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ТВ · Каталог каналов</title>
 <style>
-*{box-sizing:border-box}body{margin:0 auto;padding:32px 5%;max-width:1300px;background:#f4f6f9;color:#142433;font:16px/1.5 system-ui}h1{font-size:clamp(28px,5vw,47px);letter-spacing:-.04em;margin:8px 0}
-p,small,footer{color:#536579}header,form{display:flex;flex-wrap:wrap;gap:12px;align-items:center}header{justify-content:space-between}
-input,select,a{font:inherit;color:inherit;padding:10px 14px;border:1px solid #d2dbe4;border-radius:10px;background:white}a{background:#124839;color:white;text-decoration:none}input{flex:1;min-width:190px}
-main{background:white;border-radius:15px;overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap}td,th{text-align:left;padding:12px 16px;border-bottom:1px solid #ecf0f3}th{font-size:13px;color:#516174}summary{cursor:pointer;color:#06694b}tr:hover{background:#f9fbfe}strong{font-variant-numeric:tabular-nums}footer{margin-top:20px;font-size:14px}
+*{box-sizing:border-box}
+:root{color-scheme:light;--text:#192c28;--muted:#51655e;--accent:#155945;--line:#dce7e1;--surface:#fff}
+body{margin:0;background:#f3f7f4;color:var(--text);font:16px/1.5 system-ui,sans-serif}
+.page{max-width:1220px;margin:auto;padding:clamp(20px,5vw,55px) clamp(14px,4vw,36px)}
+header,.toolbar,.overview{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header,.overview{justify-content:space-between}
+h1{font-size:clamp(32px,6vw,52px);letter-spacing:-.05em;line-height:1.04;margin:0}
+h2{font-size:22px;letter-spacing:-.02em;margin:28px 0 10px}
+.overview{margin:14px 0 24px;color:var(--muted)}
+.toolbar{padding:14px;background:#e6eee8;border-radius:14px}
+input,select,button{font:inherit;color:inherit}
+input[type=search],select,button{border:1px solid #bdcec4;border-radius:9px;padding:8px 11px;background:var(--surface)}
+input[type=search]{flex:1;min-width:min(100%,230px)}
+button{cursor:pointer;background:var(--accent);border-color:var(--accent);color:white;font-weight:650}
+:focus-visible{outline:2px solid #255f97;outline-offset:3px}
+#count,#copy-status,footer{color:var(--muted);font-size:14px}
+#copy-status{margin:6px 0 0}
+.table-wrap{overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:10px 13px;border-bottom:1px solid var(--line);vertical-align:middle}
+th{font-size:13px;color:var(--muted);background:#f8faf8;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.channel{display:flex;align-items:center;gap:10px;min-width:145px;font-weight:650}
+.logo{width:38px;height:34px;flex:none;border-radius:6px;background:#e3ebe5;display:grid;place-items:center;color:var(--muted);font-size:12px;overflow:hidden}
+.logo img{width:100%;height:100%;object-fit:contain}
+summary{cursor:pointer;color:var(--accent)}
+.details-line{font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+footer{margin-top:24px}
+@media(max-width:600px){th,td{padding:8px}.source{display:none}.toolbar select{max-width:100%}.channel{min-width:105px}h2{font-size:19px}}
 </style>
-<header><h1>Каталог каналов</h1><a href="tv.m3u" download>Скачать M3U</a></header>
-<p id="info"></p>
-<form onsubmit="return false"><input type="search" placeholder="Канал или домен" aria-label="Поиск"><select aria-label="Качество"><option value="0">Любое качество</option><option value="720">От 720 строк</option><option value="1080">От 1080 строк</option></select>
-<label><input type="checkbox" style="min-width:auto"> С телегидом</label><label><input type="checkbox" style="min-width:auto"> С резервом</label></form>
-<p id="count"></p>
-<main><table><thead><tr><th>Канал</th><th>Размер кадра</th><th>Телегид</th><th>Основной поток</th><th>Резервы</th></tr></thead><tbody></tbody></table></main>
-<footer>Размер кадра определён при проверке. Плеер может автоматически снизить качество. Другой домен не гарантирует независимость поставщика. Раскройте список резервов для просмотра их разрешения.</footer>
+</head>
+<body>
+<div class="page">
+<header>
+  <h1>Каталог каналов</h1>
+  <button type="button" id="copy">Скопировать M3U</button>
+</header>
+<p id="copy-status" role="status" hidden></p>
+<div class="overview"><span id="info"></span><small id="date"></small></div>
+<form class="toolbar" aria-label="Фильтры каталога">
+  <input id="query" type="search" placeholder="Канал или домен" aria-label="Поиск">
+  <select id="category" aria-label="Категория"><option value="">Все категории</option></select>
+  <select id="quality" aria-label="Размер кадра"><option value="0">Любое качество</option><option value="720">От 720 строк</option><option value="1080">От 1080 строк</option></select>
+  <label><input id="guide" type="checkbox"> С телегидом</label>
+  <label><input id="backup" type="checkbox"> С резервом</label>
+</form>
+<p id="count" aria-live="polite"></p>
+<main id="catalog"></main>
+<footer>Размер кадра указан на момент проверки. У музыкальных каналов разрешение взято из HLS-манифеста.</footer>
+</div>
+<script id="data" type="application/json">__DATA__</script>
 <script>
-const data=__DATA__, entries=Object.values(data.channels), stats=data.stats;
-document.querySelector('#info').textContent=stats.channels+' каналов · '+stats.epg+' с телегидом · '+stats.reserves+' резервных потоков · '+new Date(data.utc).toLocaleString('ru-RU');
-const [query,quality,guide,backup]=document.forms[0].elements;
-const size=q=>q[1]+' × '+q[0], host=u=>new URL(u).hostname;
-function update(){
- const body=document.querySelector('tbody');body.replaceChildren();
- for(const x of entries){
- if(x.quality[0]<+quality.value||guide.checked&&!x.epg||backup.checked&&!x.reserves.length)continue;
- if(![x.name,host(x.selected),...x.reserves.map(y=>host(y.url))].join(' ').toLowerCase().includes(query.value.toLowerCase().trim()))continue;
- const row=body.insertRow();
- for(const value of [x.name,size(x.quality),x.epg?'Есть':'—',host(x.selected)])row.insertCell().textContent=value;
- const cell=row.insertCell();
- if(!x.reserves.length){cell.textContent='—';continue}
- const d=document.createElement('details'),s=document.createElement('summary');s.textContent=x.reserves.length;d.append(s);cell.append(d);
- for(const y of x.reserves){const line=document.createElement('div');line.textContent=host(y.url)+' · '+size(y.quality);d.append(line)}
- }
- document.querySelector('#count').textContent='Показано '+body.rows.length+' из '+entries.length
+const data = JSON.parse(document.querySelector('#data').textContent);
+const {stats} = data;
+const get = id => document.getElementById(id);
+const host = url => new URL(url).hostname;
+const size = quality => quality ? quality[1] + ' × ' + quality[0] : '—';
+const number = new Intl.NumberFormat('ru-RU');
+const entries = Object.values(data.channels);
+const categories = [...new Set(entries.map(row => row.group))].sort((a,b) => a.localeCompare(b,'ru'));
+const groups = new Map(categories.map(category => [category, []]));
+for (const row of entries) groups.get(row.group).push(row);
+for (const category of categories) get('category').add(new Option(category, category));
+get('info').textContent = [number.format(stats.channels) + ' каналов', number.format(stats.epg) + ' с телегидом', number.format(stats.reserves) + ' резервных потоков'].join(' · ');
+const date = new Intl.DateTimeFormat('ru-RU', {dateStyle:'medium', timeStyle:'short'});
+const latest = [data.utc, data.guide_utc, data.music_manifest_utc].filter(Boolean).map(Date.parse).filter(Number.isFinite);
+if (latest.length) get('date').textContent = 'Обновлено ' + date.format(Math.max(...latest));
+
+function create(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  if (className) node.className = className;
+  return node;
 }
-document.forms[0].oninput=update;update();
-</script></html>
+
+function logo(row) {
+  const tile = create('span', row.name.slice(0, 2).toUpperCase(), 'logo');
+  tile.setAttribute('aria-hidden', 'true');
+  if (row.logo && /^https?:\/\//i.test(row.logo)) {
+    const img = create('img');
+    img.loading = 'lazy';
+    img.alt = '';
+    img.referrerPolicy = 'no-referrer';
+    img.addEventListener('error', () => {tile.textContent = row.name.slice(0, 2).toUpperCase();});
+    tile.replaceChildren(img);
+    img.src = row.logo;
+  }
+  return tile;
+}
+
+function renderGroup(category, rows) {
+  const section = create('section');
+  section.append(create('h2', category + ' · ' + number.format(rows.length)));
+  const wrapper = create('div', undefined, 'table-wrap');
+  const table = create('table');
+  table.setAttribute('aria-label', category);
+  const header = table.createTHead().insertRow();
+  for (const [label, className] of [['Канал'], ['Размер кадра'], ['Телегид'], ['Основной поток', 'source'], ['Резервы']]) {
+    const cell = create('th', label, className);
+    cell.scope = 'col';
+    header.append(cell);
+  }
+  const body = table.createTBody();
+  for (const x of rows) {
+    const row = body.insertRow();
+    const name = create('div', undefined, 'channel');
+    name.append(logo(x), create('span', x.name));
+    row.insertCell().append(name);
+    row.insertCell().textContent = size(x.quality);
+    row.insertCell().textContent = x.epg ? 'Есть' : '—';
+    const source = row.insertCell();
+    source.className = 'source';
+    source.textContent = host(x.selected);
+    const cell = row.insertCell();
+    if (!x.reserves.length) {
+      cell.textContent = '—';
+    } else {
+      const details = create('details');
+      details.append(create('summary', number.format(x.reserves.length)));
+      for (const reserve of x.reserves) details.append(create('div', host(reserve.url) + ' · ' + size(reserve.quality), 'details-line'));
+      cell.append(details);
+    }
+  }
+  wrapper.append(table);
+  section.append(wrapper);
+  return section;
+}
+
+function update() {
+  const query = get('query').value.toLocaleLowerCase('ru').trim();
+  const category = get('category').value;
+  const minHeight = Number(get('quality').value);
+  const sections = document.createDocumentFragment();
+  let total = 0;
+  for (const [name, group] of groups) {
+    if (category && name !== category) continue;
+    const matches = group.filter(row =>
+      (row.quality?.[0] ?? 0) >= minHeight &&
+      (!get('guide').checked || row.epg) &&
+      (!get('backup').checked || row.reserves.length) &&
+      [row.name, host(row.selected), ...row.reserves.map(reserve => host(reserve.url))]
+        .join(' ').toLocaleLowerCase('ru').includes(query)
+    );
+    if (!matches.length) continue;
+    total += matches.length;
+    sections.append(renderGroup(name, matches));
+  }
+  get('catalog').replaceChildren(sections);
+  get('count').textContent = total ? 'Показано ' + number.format(total) + ' из ' + number.format(entries.length) : 'Каналы не найдены';
+}
+
+document.forms[0].addEventListener('submit', event => event.preventDefault());
+document.forms[0].addEventListener('input', update);
+get('copy').addEventListener('click', async () => {
+  const url = location.protocol === 'file:' ? 'https://disbag.github.io/tvguide/tv.m3u' : new URL('tv.m3u', location.href).href;
+  const status = get('copy-status');
+  status.hidden = false;
+  try {
+    await navigator.clipboard.writeText(url);
+    status.textContent = 'Ссылка на M3U скопирована';
+  } catch {
+    const input = create('input');
+    input.type = 'url';
+    input.value = url;
+    input.readOnly = true;
+    input.setAttribute('aria-label', 'Ссылка на M3U');
+    status.replaceChildren(input);
+    input.select();
+  }
+});
+update();
+</script>
+</body>
+</html>

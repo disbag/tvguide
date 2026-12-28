@@ -62,13 +62,16 @@ def old_channels(data, previous):
 
 def refresh_schedule(base, old, channels, target):
     now = datetime.now(timezone.utc)
-    channels = [c for c in channels if not full.excluded_channel(c.name, c.group)
+    channels = [c for c in channels if not full.excluded_channel(c.name, c.group, c.id)
                 and not full.is_radio(c.name, c.group, c.id)]
     guide, ids = full.current_guide(channels, now)
     # Keep the original stream check timestamp and all reserve metadata.
     channels.sort(key=lambda c: c.id not in ids)
     full.sync_logos(channels, guide, base, target)
-    rows = {c.id: dict(old['channels'][c.id], epg=c.id in ids, logo=c.logo) for c in channels}
+    for channel in channels:
+        channel.group = full.normalized_group(channel.group)
+    rows = {c.id: dict(old['channels'][c.id], group=c.group, epg=c.id in ids, logo=c.logo)
+            for c in channels}
     stats = dict(old['stats'], channels=len(rows), epg=len(ids),
                  reserves=sum(len(row['reserves']) for row in rows.values()),
                  with_reserves=sum(bool(row['reserves']) for row in rows.values()))
