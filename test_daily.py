@@ -77,7 +77,14 @@ class RecoveryTests(unittest.TestCase):
                 ({}, 'Unknown name', 'General', shop),
                 ({}, 'Leomax 24-HD', '', news),
                 ({}, 'Magnat News', 'News', build.Stream('https://example.com/tv.m3u8', 'b'))]
-        self.assertEqual(full.without_teleshops(rows), rows[-1:])
+        self.assertEqual(full.filter_channels(rows), rows[-1:])
+
+    def test_religious_and_solovyov_filter(self):
+        for name, group in [('Спас', 'Основные'), ('Соловьёв Live', 'Другие'),
+                            ('Solovyov Live (1080p)', 'News'), ('City Eden TV', 'General;Religious')]:
+            self.assertTrue(full.excluded_channel(name, group))
+        self.assertFalse(full.excluded_channel('Союзный', 'Новостные'))
+        self.assertFalse(full.excluded_channel('Союзмультфильмы', 'Детские'))
 
     def test_missing_match(self):
         candidate = dict(self.rows)

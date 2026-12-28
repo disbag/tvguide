@@ -3,10 +3,10 @@
   "stats": {
     "checked": 717,
     "working": 663,
-    "channels": 545,
-    "epg": 238,
-    "reserves": 100,
-    "with_reserves": 84
+    "channels": 531,
+    "epg": 232,
+    "reserves": 98,
+    "with_reserves": 82
   },
   "channels": {
     "pervy": {
@@ -289,35 +289,6 @@
         "snapshot"
       ],
       "reserves": []
-    },
-    "spas": {
-      "name": "Спас",
-      "group": "Основные",
-      "epg": true,
-      "selected": "https://bl.rutube.ru/livestream/2bbfa9ebf9d79ade480d7281fcef1008/index.m3u8?s=ZdqXeZ9-89UzU_VaIUkiBQ&e=2097192870",
-      "quality": [
-        576,
-        1024,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": [
-        {
-          "url": "https://bonusspas.mediacdn.ru/cdn/spas/playlist.m3u8",
-          "quality": [
-            576,
-            720,
-            "h264"
-          ],
-          "sources": [
-            "ngrch",
-            "snapshot"
-          ]
-        }
-      ]
     },
     "sts": {
       "name": "СТС",
@@ -904,22 +875,6 @@
         "atlas",
         "iptv-org",
         "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "solovjinypomiot": {
-      "name": "Соловьёв Live",
-      "group": "Другие",
-      "epg": true,
-      "selected": "https://stream.smotrim.ru/hls/solovievlive/playlist.m3u8?entity=channel&id=292&sign=83652f1317ad220efe74a7606d9a7f37",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "free",
         "snapshot"
       ],
       "reserves": []
@@ -4884,91 +4839,6 @@
         "snapshot"
       ],
       "reserves": []
-    },
-    "angel-tv": {
-      "name": "Angel TV",
-      "group": "Религиозные",
-      "epg": true,
-      "selected": "https://janya-digimix.akamaized.net/vglive-sk-955415/russia/ngrp:angelrussia_all/playlist.m3u8",
-      "quality": [
-        720,
-        1280,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "iptv-org",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "nadezhda": {
-      "name": "Надежда",
-      "group": "Религиозные",
-      "epg": true,
-      "selected": "https://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8",
-      "quality": [
-        720,
-        1280,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "soyuz": {
-      "name": "Союз",
-      "group": "Религиозные",
-      "epg": true,
-      "selected": "https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "iptv-org",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "tri-angela": {
-      "name": "Три Ангела",
-      "group": "Религиозные",
-      "epg": true,
-      "selected": "https://hls.tv.3angels.ru/stream.m3u8",
-      "quality": [
-        720,
-        1280,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "iptv-org",
-        "ngrch",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": [
-        {
-          "url": "https://3abn.bozztv.com/3abn2/Rus_live/smil:Rus_live.smil/playlist.m3u8",
-          "quality": [
-            576,
-            720,
-            "h264"
-          ],
-          "sources": [
-            "atlas",
-            "snapshot"
-          ]
-        }
-      ]
     },
     "voleybol": {
       "name": "Волейбол",
@@ -10210,142 +10080,6 @@
       ],
       "sources": [
         "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-lifetv": {
-      "name": "Life TV",
-      "group": "Религиозные",
-      "epg": false,
-      "selected": "https://lifetv.bitflip.ee/live/stream1.m3u8",
-      "quality": [
-        432,
-        768,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-tbnbaltia": {
-      "name": "TBN Baltia",
-      "group": "Религиозные",
-      "epg": false,
-      "selected": "http://dc.tbnbaltia.eu:8088/dvr/rewind-21600.m3u8",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "ngrch",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-благаявесть": {
-      "name": "Благая Весть",
-      "group": "Религиозные",
-      "epg": false,
-      "selected": "http://bv.mediacdn.ru/cdn/blagvest/playlist.m3u8",
-      "quality": [
-        720,
-        1280,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-богблаг": {
-      "name": "Бог Благ",
-      "group": "Религиозные",
-      "epg": false,
-      "selected": "https://glorystarplus.tv/BogBlagTV/index.m3u8",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-манацерковьонлайн": {
-      "name": "Мана Церковь Онлайн",
-      "group": "Религиозные",
-      "epg": false,
-      "selected": "https://w2.manasat.com/tserkov-online/smil:tserkov-online.smil/playlist.m3u8",
-      "quality": [
-        720,
-        1066,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-твманарусский": {
-      "name": "ТВ МАНА Русский",
-      "group": "Религиозные",
-      "epg": false,
-      "selected": "https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-хузур": {
-      "name": "Хузур",
-      "group": "Религиозные",
-      "epg": false,
-      "selected": "https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "ngrch",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-царьградтв": {
-      "name": "Царьград ТВ",
-      "group": "Религиозные",
-      "epg": false,
-      "selected": "https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?e=2070278263&s=is_mLq_kjPYLsOJ4qj85tw&scheme=https",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "iptv-org",
-        "rus",
         "snapshot"
       ],
       "reserves": []

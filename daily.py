@@ -62,7 +62,7 @@ def old_channels(data, previous):
 
 def refresh_schedule(base, old, channels, target):
     now = datetime.now(timezone.utc)
-    channels = [c for c in channels if not full.is_teleshop(c.name, c.group)]
+    channels = [c for c in channels if not full.excluded_channel(c.name, c.group)]
     guide, ids = full.current_guide(channels, now)
     # Keep the original stream check timestamp and all reserve metadata.
     channels.sort(key=lambda c: c.id not in ids)

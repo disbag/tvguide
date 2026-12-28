@@ -19,8 +19,6 @@ https://bl.rutube.ru/livestream/faa934385b83f9e8a92f5484defae5fa/index.m3u8?s=LH
 https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="rentv" tvg-logo="https://ngrch.github.io/iptv/logos/ren_tv.png" group-title="Основные",РЕН ТВ
 http://185.23.80.23:8080/REN/index.m3u8
-#EXTINF:-1 tvg-id="spas" tvg-logo="https://ngrch.github.io/iptv/logos/spas.png" group-title="Основные",Спас
-https://bl.rutube.ru/livestream/2bbfa9ebf9d79ade480d7281fcef1008/index.m3u8?s=ZdqXeZ9-89UzU_VaIUkiBQ&e=2097192870
 #EXTINF:-1 tvg-id="sts" tvg-logo="https://ngrch.github.io/iptv/logos/sts.png" group-title="Основные",СТС
 http://tshift-1.telecoma.tv/sts/index.m3u8
 #EXTINF:-1 tvg-id="tv3-ru" tvg-logo="https://ngrch.github.io/iptv/logos/tv3.png" group-title="Основные",ТВ3
@@ -69,8 +67,6 @@ https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8
 https://vod.tuva.ru/nst/index.m3u8
 #EXTINF:-1 tvg-id="smotrim-100-serial" tvg-logo="https://cdn.smotrim.ru/photobank/prod/small/157/380/60.jpg" group-title="Другие",Смотрим 100% Сериал
 https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8
-#EXTINF:-1 tvg-id="solovjinypomiot" tvg-logo="https://images.iptv.rt.ru/images/d7efm08mifeaf9jacb30.png" group-title="Другие",Соловьёв Live
-https://stream.smotrim.ru/hls/solovievlive/playlist.m3u8?entity=channel&id=292&sign=83652f1317ad220efe74a7606d9a7f37
 #EXTINF:-1 tvg-id="texno-24" tvg-logo="https://i.imgur.com/1W6R14o.png" group-title="Другие",Т24
 http://178.134.1.158:8081/t24/index.m3u8
 #EXTINF:-1 tvg-id="schelkovo" tvg-logo="https://i.imgur.com/0us6l04.png" group-title="Другие",Щёлковское ТВ
@@ -455,14 +451,6 @@ https://hls-sibinformburo.cdnvideo.ru/sibinformburo-srt/sibinformburo001/playlis
 https://s34351.cdn.ngenix.net/hls/CH_R14_YKT/variant.m3u8
 #EXTINF:-1 tvg-id="myzen-tv" tvg-logo="https://i.imgur.com/fIi8o0C.png" group-title="Релакс",MyZen TV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="angel-tv" tvg-logo="https://abc.doas.top/picons/angel-tv.png" group-title="Религиозные",Angel TV
-https://janya-digimix.akamaized.net/vglive-sk-955415/russia/ngrp:angelrussia_all/playlist.m3u8
-#EXTINF:-1 tvg-id="nadezhda" tvg-logo="https://ngrch.github.io/iptv/logos/nadezhda.png" group-title="Религиозные",Надежда
-https://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
-#EXTINF:-1 tvg-id="soyuz" tvg-logo="https://ngrch.github.io/iptv/logos/soyuz.png" group-title="Религиозные",Союз
-https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
-#EXTINF:-1 tvg-id="tri-angela" tvg-logo="https://ngrch.github.io/iptv/logos/tri-angela.png" group-title="Религиозные",Три Ангела
-https://hls.tv.3angels.ru/stream.m3u8
 #EXTINF:-1 tvg-id="voleybol" tvg-logo="https://ngrch.github.io/iptv/logos/voleybol.png" group-title="Спортивные",Волейбол
 https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=5eCXZGvblic9uGykEPvBYw&e=2082370462
 #EXTINF:-1 tvg-id="match-premier" tvg-logo="https://i.imgur.com/GQPyHYK.png" group-title="Спортивные",Матч! Премьер
@@ -1061,22 +1049,6 @@ https://s45177.cdn.ngenix.net/hls/CH_R02_UCHALYTV/variant.m3u8
 http://stream.novouralsk-news.ru/echotv24/live.m3u8
 #EXTINF:-1 tvg-id="name-ютвчувашия" tvg-logo="https://ngrch.github.io/iptv/logos/yutv-chuvashiya.png" group-title="Региональные",ЮТВ — Чувашия
 https://utv.iptv2022.com/index.m3u8
-#EXTINF:-1 tvg-id="name-lifetv" tvg-logo="https://ngrch.github.io/iptv/logos/life-tv.png" group-title="Религиозные",Life TV
-https://lifetv.bitflip.ee/live/stream1.m3u8
-#EXTINF:-1 tvg-id="name-tbnbaltia" tvg-logo="https://ngrch.github.io/iptv/logos/tbn-baltia.png" group-title="Религиозные",TBN Baltia
-http://dc.tbnbaltia.eu:8088/dvr/rewind-21600.m3u8
-#EXTINF:-1 tvg-id="name-благаявесть" tvg-logo="https://ngrch.github.io/iptv/logos/blagaya-vest.png" group-title="Религиозные",Благая Весть
-http://bv.mediacdn.ru/cdn/blagvest/playlist.m3u8
-#EXTINF:-1 tvg-id="name-богблаг" tvg-logo="https://ngrch.github.io/iptv/logos/bog-blag.png" group-title="Религиозные",Бог Благ
-https://glorystarplus.tv/BogBlagTV/index.m3u8
-#EXTINF:-1 tvg-id="name-манацерковьонлайн" tvg-logo="https://i.imgur.com/PruXLqS.png" group-title="Религиозные",Мана Церковь Онлайн
-https://w2.manasat.com/tserkov-online/smil:tserkov-online.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="name-твманарусский" tvg-logo="https://i.imgur.com/fACHqmY.png" group-title="Религиозные",ТВ МАНА Русский
-https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="name-хузур" tvg-logo="https://ngrch.github.io/iptv/logos/khuzur.png" group-title="Религиозные",Хузур
-https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8
-#EXTINF:-1 tvg-id="name-царьградтв" tvg-logo="https://i.imgur.com/34RINpb.png" group-title="Религиозные",Царьград ТВ
-https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?e=2070278263&s=is_mLq_kjPYLsOJ4qj85tw&scheme=https
 #EXTINF:-1 tvg-id="name-eurosport1" tvg-logo="https://ngrch.github.io/iptv/logos/eurosport-1.png" group-title="Спортивные",Eurosport 1
 http://178.134.1.158:8081/eurosport/index.m3u8
 #EXTINF:-1 tvg-id="name-fontv" tvg-logo="https://play-lh.googleusercontent.com/J0YeRB884koVfecR2mp43Y2mbNtRVTSSOiq2U1gkITJ9IxzIM4VA71Rqbh3UlREI4mCnlxGHm4wxoujt5ZH1AQ" group-title="Спортивные",FON TV

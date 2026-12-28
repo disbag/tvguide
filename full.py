@@ -114,22 +114,27 @@ def moscow_rows(rows):
     return [row for row in rows if row[3].url not in excluded]
 
 
-SHOP_GROUPS = {'shop', 'shopping', 'teleshopping', 'телемагазин', 'телемагазины'}
-SHOP_NAMES = {
+EXCLUDED_GROUPS = {'shop', 'shopping', 'teleshopping', 'телемагазин', 'телемагазины',
+                   'religious', 'религиозные'}
+EXCLUDED_NAMES = {
     'leomax24', 'леомакс24', 'shop24', 'magnat', 'магнат', 'shoppinglive',
     'шопинглайв', 'ювелирочка', 'yuvelirochka', 'витринатв', 'vitrinatv',
+    'спас', 'spas', 'соловьевlive', 'соловьевлайв', 'solovyovlive', 'solovievlive',
 }
 
 
-def is_teleshop(name, group):
+def excluded_channel(name, group):
     tags = {tag.strip().casefold() for tag in group.split(';')}
     name = re.sub(r'(?:[ -]+)(?:fullhd|fhd|hd|sd)$', '', name, flags=re.I)
-    return bool(tags & SHOP_GROUPS) or norm(name) in SHOP_NAMES
+    return bool(tags & EXCLUDED_GROUPS) or norm(name) in EXCLUDED_NAMES
 
 
-def without_teleshops(rows):
-    excluded = {stream.url for _, name, group, stream in rows if is_teleshop(name, group)}
-    return [row for row in rows if row[3].url not in excluded]
+def filter_channels(rows):
+    excluded = {stream.url for _, name, group, stream in rows if excluded_channel(name, group)}
+    excluded_ids = {attrs['tvg-id'].partition('@')[0] for attrs, _, _, stream in rows
+                    if stream.url in excluded and attrs.get('tvg-id')}
+    return [row for row in rows if row[3].url not in excluded
+            and row[0].get('tvg-id', '').partition('@')[0] not in excluded_ids]
 
 
 def candidates(rows):
@@ -568,7 +573,7 @@ def main():
     if args.refresh:
         refresh()
 
-    rows=moscow_rows(without_teleshops(read_rows(previous,args.refresh)))
+    rows=moscow_rows(filter_channels(read_rows(previous,args.refresh)))
     if not args.render:
         FF=shutil.which(args.ffmpeg)
         if not FF:raise SystemExit('Нужен ffmpeg')
