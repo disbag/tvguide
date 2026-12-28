@@ -58,6 +58,18 @@ class RecoveryTests(unittest.TestCase):
         with patch.object(full, 'OUT', self.root):
             self.assertEqual(daily.stage(BASE, self.old, self.rows, self.root/'public'), 'full')
 
+    def test_missing_logo_still_publishes_all_streams(self):
+        for name in ('report.json', 'tv.m3u', 'guide.xml.gz'):
+            shutil.copyfile(daily.SNAPSHOT/name, self.root/name)
+        shutil.copytree(build.ROOT/'logos', self.root/'logos')
+        attrs, _, _, _ = next(build.parse_m3u(self.m3u.decode(), 'test'))
+        path = self.root/'tv.m3u'
+        path.write_text(path.read_text().replace('tvg-logo="'+attrs['tvg-logo']+'"',
+                                                 'tvg-logo=""', 1))
+        with patch.object(full, 'OUT', self.root), patch.object(daily, 'event') as notify:
+            self.assertEqual(daily.stage(BASE, self.old, self.rows, self.root/'public'), 'full')
+        self.assertIn('pervy', notify.call_args_list[0].args[0])
+
     def test_missing_match(self):
         candidate = dict(self.rows)
         del candidate['match-tv']
@@ -71,7 +83,8 @@ class RecoveryTests(unittest.TestCase):
             self.assertEqual(daily.stage(BASE, self.old, self.rows, target), 'guide')
             doc = daily.report((target/'report.json').read_bytes())
             self.assertEqual(doc['utc'], self.old['utc'])
-            self.assertEqual(doc['channels'], self.rows)
+            self.assertEqual({k: {field: value for field, value in row.items() if field != 'logo'}
+                              for k, row in doc['channels'].items()}, self.rows)
             self.assertIn('guide_utc', doc)
 
     def test_skip_external_failure_only(self):

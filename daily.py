@@ -66,8 +66,9 @@ def refresh_schedule(base, old, channels, target):
     # Keep the original stream check timestamp and all reserve metadata.
     channels.sort(key=lambda c: c.id not in ids)
     full.sync_logos(channels, guide, base, target)
-    rows = {c.id: dict(old['channels'][c.id], epg=c.id in ids) for c in channels}
-    doc = dict(old, channels=rows, guide_utc=now.isoformat(), stats=dict(old['stats'], epg=len(ids)))
+    rows = {c.id: dict(old['channels'][c.id], epg=c.id in ids, logo=c.logo) for c in channels}
+    doc = dict(old, channels=rows, guide_utc=now.isoformat(), stats=dict(old['stats'], epg=len(ids)),
+               missing_logos=[c.id for c in channels if not c.logo])
     lines = [(c, build.Stream(rows[c.id]['selected'], 'pages')) for c in channels]
     (target/'tv.m3u').write_text(build.playlist(lines, base+'/guide.xml.gz'), encoding='utf8')
     (target/'guide.xml.gz').write_bytes(gzip.compress(ET.tostring(guide, encoding='utf-8',
@@ -76,12 +77,13 @@ def refresh_schedule(base, old, channels, target):
     return rows
 
 
-def complete_logos(public, base):
-    for attrs, *_ in build.parse_m3u((public/'tv.m3u').read_text(), 'verify'):
-        logo = attrs.get('tvg-logo', '')
-        if not logo or (logo.startswith(base+'/logos/') and not (public/'logos'/logo.split('/')[-1]).is_file()):
-            return False
-    return True
+def warn_missing_logos(public):
+    missing = [attrs['tvg-id'] for attrs, _, _, _ in
+               build.parse_m3u((public/'tv.m3u').read_text(encoding='utf8'), 'verify')
+               if not attrs.get('tvg-logo')]
+    if missing:
+        event(f'Каналов без логотипов — {len(missing)}. Идентификаторы в отчёте. '
+              f'Первые каналы: {", ".join(missing[:10])}.')
 
 
 def stage(base, old, snapshot, public, failure=None):
@@ -90,8 +92,6 @@ def stage(base, old, snapshot, public, failure=None):
     else:
         candidate = json.loads((full.OUT/'report.json').read_text())['channels']
         problems = issues(candidate, old['channels'], snapshot)
-    if not problems and not complete_logos(full.OUT, base):
-        problems.append('Не хватает логотипов')
     public.mkdir()
     if problems:
         event('. '.join(problems) + '. Пробую обновить только EPG.')
@@ -108,8 +108,7 @@ def stage(base, old, snapshot, public, failure=None):
         shutil.copytree(full.OUT/'logos', public/'logos')
         mode = 'full'
     full.verify_outputs(public)
-    if not complete_logos(public, base):
-        raise Unavailable('Не хватает логотипов')
+    warn_missing_logos(public)
     label = 'Обновление EPG с прежними потоками' if mode == 'guide' else 'Полное обновление'
     event(f'{label} готово к публикации. Каналов {len(candidate)}, с EPG {sum(v["epg"] for v in candidate.values())}.', False)
     return mode
@@ -117,6 +116,15 @@ def stage(base, old, snapshot, public, failure=None):
 
 def run(base):
     old = fetch('Опубликованный отчёт', base+'/report.json', 16 << 20, report)
+    # Older reports have no logo field. Recover it from the matching playlist.
+    if not all('logo' in row for row in old['channels'].values()):
+        try:
+            channels = fetch('Опубликованный M3U', base+'/tv.m3u', 16 << 20,
+                             lambda data: old_channels(data, old['channels']))
+            for channel in channels:
+                old['channels'][channel.id]['logo'] = channel.logo
+        except Unavailable as error:
+            event(f'{error}. Использую значки из библиотеки и источников.')
     Path('previous.json').write_text(json.dumps(old))
     failure = None
     try:

@@ -276,6 +276,12 @@ def identify(rows):
     for a,n,g,s in rows:
         if s.source in ('ngrch','snapshot') and a.get('tvg-id') and not a['tvg-id'].startswith('no_epg'):
             names[norm(n)]=a['tvg-id']
+    catalog_logos = defaultdict(set)
+    for attrs, _, _, _ in rows:
+        code = attrs.get('tvg-id', '').partition('@')[0]
+        logo = attrs.get('tvg-logo', '')
+        if code in db and b.valid_url(logo):
+            catalog_logos[code].add(logo)
     regions=defaultdict(set)
     for a,n,g,s in rows:
         if ' | ' in n:
@@ -317,7 +323,10 @@ def identify(rows):
         if cid=='rentv' and s.url!=b.CONFIG['extra_streams']['rentv'][0]:continue
         names.setdefault(k,cid)
         c=channels.setdefault(cid,b.Channel(cid,n,g or 'Другие',a.get('tvg-logo','')))
-        if not c.logo:c.logo=a.get('tvg-logo','')
+        if not c.logo:
+            c.logo = a.get('tvg-logo', '')
+            if not c.logo and len(catalog_logos[code]) == 1:
+                c.logo = next(iter(catalog_logos[code]))
         if s.url not in c.streams:c.streams.append(s.url)
         sources[s.url].add(s.source)
     return channels,sources
@@ -364,29 +373,52 @@ def normalized_group(group):
     return GROUP_ALIASES.get(labels[0].casefold(), labels[0]) if labels else 'Другие'
 
 
-def sync_logos(channels, guide, base_url, directory=None):
+def sync_logos(channels, guide, base_url, directory=None, previous=None, selected=None):
     logo_dir = b.ROOT / 'logos'
     overrides_file = logo_dir / 'overrides.json'
     overrides = json.loads(overrides_file.read_text(encoding='utf-8')) if overrides_file.exists() else {}
     output_logos = (directory or OUT).resolve() / 'logos'
     output_logos.mkdir(exist_ok=True)
     nodes = {node.get('id'): node for node in guide.findall('channel')}
+    snapshot = {
+        attrs['tvg-id']: {'logo': attrs.get('tvg-logo', ''), 'selected': stream.url}
+        for attrs, _, _, stream in
+        b.parse_m3u((b.ROOT/'snapshot/tv.m3u').read_text(encoding='utf8'), 'snapshot')
+    }
+    previous = previous or {}
+    stream_ids = defaultdict(set)
+    for catalog in (snapshot, previous):
+        for cid, row in catalog.items():
+            if row.get('selected'):
+                stream_ids[row['selected']].add(cid)
+    selected = selected or {}
+    own_prefix = base_url.rstrip('/') + '/logos/' if base_url else 'file:'
     for channel in channels:
         node = nodes.get(channel.id)
         old_icon = node.find('icon') if node is not None else None
-        fallback = logo_dir / (hashlib.sha256(channel.id.encode('utf-8')).hexdigest()[:20] + '.png')
-        if channel.id in overrides:
-            channel.logo = overrides[channel.id]
-        elif fallback.is_file():
+        ids = [channel.id]
+        matches = stream_ids.get(selected.get(channel.id), set())
+        if len(matches) == 1 and channel.id not in matches:
+            ids.extend(matches)
+        assets = [logo_dir / (hashlib.sha256(cid.encode('utf8')).hexdigest()[:20] + '.png')
+                  for cid in ids]
+        fallback = next((path for path in assets if path.is_file()), None)
+        if fallback:
             destination = output_logos / fallback.name
             shutil.copyfile(fallback, destination)
-            channel.logo = (
-                base_url.rstrip('/') + '/logos/' + destination.as_uri().rsplit('/', 1)[-1]
-                if base_url else destination.as_uri()
-            )
-        elif not channel.logo and old_icon is not None:
-            channel.logo = old_icon.get('src', '')
+            channel.logo = own_prefix + destination.name if base_url else destination.as_uri()
+        else:
+            options = (overrides.get(channel.id), channel.logo,
+                       old_icon.get('src') if old_icon is not None else None,
+                       *(previous.get(cid, {}).get('logo') for cid in ids),
+                       *(snapshot.get(cid, {}).get('logo') for cid in ids))
+            channel.logo = next((url for url in options if isinstance(url, str)
+                                 and b.valid_url(url) and not url.startswith(own_prefix)
+                                 and not any(ch.isspace() or ch in '<>"' for ch in url)), '')
         if not channel.logo:
+            if node is not None:
+                for icon in node.findall('icon'):
+                    node.remove(icon)
             continue
         if node is None:
             node = ET.Element('channel', id=channel.id)
@@ -445,21 +477,22 @@ def render(rows, base_url='', previous=None, checks=None):
     for channel in channels.values():
         channel.group = normalized_group(channel.group)
     ids=sorted(selected,key=lambda k:(k not in with_guide,priority(k),channels[k].group,channels[k].name.casefold()))
-    sync_logos([channels[k] for k in ids], guide, base_url)
+    sync_logos([channels[k] for k in ids], guide, base_url, previous=previous,
+               selected={k: selected[k][0] for k in ids})
     lines=[]
     report={}
     for k in ids:
         c=channels[k]
         u,*reserves=selected[k]
         lines.append((c,b.Stream(u,'full')))
-        report[k]=dict(name=c.name,group=c.group,epg=k in with_guide,selected=u,quality=good[u],sources=sorted(sources[u]),
+        report[k]=dict(name=c.name,group=c.group,epg=k in with_guide,selected=u,logo=c.logo,quality=good[u],sources=sorted(sources[u]),
                        reserves=[dict(url=x,quality=good[x],sources=sorted(sources[x])) for x in reserves])
     guide_url=base_url.rstrip('/')+'/guide.xml.gz' if base_url else (OUT/'guide.xml.gz').as_uri()
     m3u=b.playlist(lines,guide_url)
     (OUT/'tv.m3u').write_text(m3u,encoding='utf8')
     (OUT/'guide.xml.gz').write_bytes(gzip.compress(ET.tostring(guide,encoding='utf-8',xml_declaration=True),mtime=0))
     stats=dict(checked=len(checked),working=len(good),channels=len(ids),epg=len(with_guide),reserves=sum(len(v)-1 for v in selected.values()),with_reserves=sum(len(v)>1 for v in selected.values()))
-    write_json('report.json',dict(utc=now.isoformat(),stats=stats,channels=report))
+    write_json('report.json',dict(utc=now.isoformat(),stats=stats,channels=report,missing_logos=[k for k in ids if not channels[k].logo]))
     write_json('catalog.json',{k:dict(name=c.name,group=c.group,streams=[dict(url=u,sources=sorted(sources[u]),status=('ok' if u in good else 'failed' if u in checked else 'skipped')) for u in c.streams]) for k,c in channels.items()})
     html=(b.ROOT/'full-report.html').read_text(encoding='utf8')
     data=(OUT/'report.json').read_text(encoding='utf8').replace('<',r'\u003c')

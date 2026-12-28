@@ -1,0 +1,2247 @@
+{
+  "11kanal": {
+    "file": "4e9c2d6b18eb9d945ccc.png",
+    "name": "11 канал",
+    "source": "https://ngrch.github.io/iptv/logos/nash-dom-11-kanal-penza.png"
+  },
+  "12-omsk": {
+    "file": "0bd070d7abe86c5fd5fc.png",
+    "name": "12 канал — Омск",
+    "source": "https://ngrch.github.io/iptv/logos/12-kanal-omsk.png"
+  },
+  "2na2": {
+    "file": "fe9271606be399dc4427.png",
+    "name": "2x2",
+    "source": "https://ngrch.github.io/iptv/logos/2x2.png"
+  },
+  "2plus2": {
+    "file": "8005503f5dd8fa4774bd.png",
+    "name": "2+2",
+    "source": "https://abc.doas.top/picons/2plus2.png"
+  },
+  "360-news": {
+    "file": "df99fe7fefc67525aaee.png",
+    "name": "360 Новости",
+    "source": "https://ngrch.github.io/iptv/logos/360-novosti.png"
+  },
+  "41region": {
+    "file": "bed0ff224a5102a3cd97.png",
+    "name": "41 Регион",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-41-region.png"
+  },
+  "6tv": {
+    "file": "da14446f8241596ca1f6.png",
+    "name": "6 ТВ",
+    "source": "https://abc.doas.top/picons/6tv.png"
+  },
+  "86-surgut": {
+    "file": "b3a052b1315d2b316532.png",
+    "name": "Сургут 86",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-surgut-86.png"
+  },
+  "8kanal-novosibirsk": {
+    "file": "e7797d33d35b00ff7a9b.png",
+    "name": "8 канал — Новосибирск",
+    "source": "https://ngrch.github.io/iptv/logos/8-kanal-krasnoyarsk-novosibirsk.png"
+  },
+  "8vladik": {
+    "file": "c5ccddeb867b6353f8d2.png",
+    "name": "8 канал — Владивосток",
+    "source": "https://ngrch.github.io/iptv/logos/8-kanal-vladivostok.png"
+  },
+  "abakan24": {
+    "file": "e2581d20e23bf7cf2218.png",
+    "name": "Абакан 24",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-abakan-24.png"
+  },
+  "almazny-kray": {
+    "file": "08708e8b4442610d4764.png",
+    "name": "Алмазный край",
+    "source": "https://ngrch.github.io/iptv/logos/almaznyy-kray-yakutiya.png"
+  },
+  "angel-tv": {
+    "file": "76bd862a3fb17bed0e10.png",
+    "name": "Angel TV",
+    "source": "https://abc.doas.top/picons/angel-tv.png"
+  },
+  "aris24": {
+    "file": "77c08f083a10ff96ab2b.png",
+    "name": "Арис 24",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-aris-24.png"
+  },
+  "art-tv": {
+    "file": "9a3d8540dd96fceefcd8.png",
+    "name": "Арт",
+    "source": "https://ngrch.github.io/iptv/logos/art.png"
+  },
+  "arxyz24": {
+    "file": "beb783cd5af355d8a07d.png",
+    "name": "Архыз 24",
+    "source": "https://ngrch.github.io/iptv/logos/arkhyz-24-karachaevo-cherkesiya.png"
+  },
+  "astraxan24": {
+    "file": "d77d71712cc2d95bf069.png",
+    "name": "Астрахань 24",
+    "source": "https://ngrch.github.io/iptv/logos/astrakhan-24-astrakhan.png"
+  },
+  "astvus": {
+    "file": "7259bc973779da8e98bf.png",
+    "name": "АСТВ",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-astv.png"
+  },
+  "avto24": {
+    "file": "b1b514b869b7b356a851.png",
+    "name": "Авто 24",
+    "source": "https://ngrch.github.io/iptv/logos/avto-24.png"
+  },
+  "bashkortostan24": {
+    "file": "04de1c880a27852feb02.png",
+    "name": "Башкортостан 24",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-bashkortostan-24.png"
+  },
+  "belarus1": {
+    "file": "db482ec9927553b5dc28.png",
+    "name": "Беларусь 1",
+    "source": "https://ngrch.github.io/iptv/logos/belarus-1.png"
+  },
+  "belarus24": {
+    "file": "4f49418e7014344d6052.png",
+    "name": "Беларусь 24",
+    "source": "https://ngrch.github.io/iptv/logos/belarus-24.png"
+  },
+  "belgorod24": {
+    "file": "8e77774121a09e323e63.png",
+    "name": "Белгород 24",
+    "source": "https://ngrch.github.io/iptv/logos/belgorod-24-belgorodskaya-oblast.png"
+  },
+  "bolshaya-azia": {
+    "file": "396b23d29fb64d49be0e.png",
+    "name": "Большая Азия",
+    "source": "https://ngrch.github.io/iptv/logos/bolshaya-aziya.png"
+  },
+  "bst": {
+    "file": "346cd2b49312f2f785fe.png",
+    "name": "БСТ Башкортостан",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-bst-bashkortostan.png"
+  },
+  "btvmd": {
+    "file": "96c7d0609f0f55f8de4d.png",
+    "name": "БТВ",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-btv.png"
+  },
+  "cartoon-classics": {
+    "file": "5d6d117d1655c0211751.png",
+    "name": "Cartoon Classics",
+    "source": "https://sales.planbkino.tv//b/c/471.png"
+  },
+  "cctv-ru": {
+    "file": "93a505a813d7818c506b.png",
+    "name": "CGTN Русский",
+    "source": "https://ngrch.github.io/iptv/logos/cgtn-russkiy.png"
+  },
+  "che": {
+    "file": "250fccd5f5f76c7c8666.png",
+    "name": "Че",
+    "source": "https://ngrch.github.io/iptv/logos/che.png"
+  },
+  "detskoe-kino": {
+    "file": "29e041ea90206013f487.png",
+    "name": "Детское кино",
+    "source": "https://ngrch.github.io/iptv/logos/catcast-detskoe-kino.png"
+  },
+  "domkino": {
+    "file": "56aa0134dddcea4700af.png",
+    "name": "Дом Кино",
+    "source": "https://ngrch.github.io/iptv/logos/dom_kino.png"
+  },
+  "don-24": {
+    "file": "d7ac80a5a1bfd35c2dca.png",
+    "name": "ДОН 24",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-don-24.png"
+  },
+  "doverie": {
+    "file": "1a4b64945b17cdebc09d.png",
+    "name": "Москва Доверие",
+    "source": "https://ngrch.github.io/iptv/logos/moskva-doverie.png"
+  },
+  "ducktv": {
+    "file": "5be013496610f0119450.png",
+    "name": "Ducktv",
+    "source": "https://ngrch.github.io/iptv/logos/ducktv.png"
+  },
+  "epic-media-love": {
+    "file": "bddf8d4bd8f296b16cac.png",
+    "name": "Epic Media Love",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-epic-media-love.png"
+  },
+  "epic-media-plus": {
+    "file": "4bd1c1c3ec160cca0884.png",
+    "name": "Epic Media Plus",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-epic-media-plus.png"
+  },
+  "epik-drama": {
+    "file": "e81ef2eea7fcfd80bc17.png",
+    "name": "Viasat Epic Drama",
+    "source": "https://abc.doas.top/picons/epik-drama.png"
+  },
+  "evrasia": {
+    "file": "9dacf59d0bb3daed01f4.png",
+    "name": "Евразия",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-evraziya.png"
+  },
+  "fashion-one-4k": {
+    "file": "991738e16ec6adcee37d.png",
+    "name": "Fashion",
+    "source": "https://ngrch.github.io/iptv/logos/fashion.png"
+  },
+  "gln24": {
+    "file": "fbc8601b0cc78649e331.png",
+    "name": "GLN 24",
+    "source": "https://ngrch.github.io/iptv/logos/gln-24-krasnodarskiy-kray.png"
+  },
+  "grozny": {
+    "file": "c6e01aaeb5909b35b200.png",
+    "name": "Грозный",
+    "source": "https://ngrch.github.io/iptv/logos/groznyy-chechenskaya-respublika.png"
+  },
+  "gubernia": {
+    "file": "be1040e1ba87fe5113fe.png",
+    "name": "Губерния",
+    "source": "https://ngrch.github.io/iptv/logos/guberniya-khabarovskiy-kray.png"
+  },
+  "gubernia-33": {
+    "file": "19d6ba510c2e61c9d155.png",
+    "name": "Губерния 33",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-guberniya-33.png"
+  },
+  "insit-tv": {
+    "file": "a96dea7398950e757277.png",
+    "name": "ЮУРГУ",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-yuurgu.png"
+  },
+  "izvestia": {
+    "file": "66b8cf1ab425f6443f88.png",
+    "name": "Известия",
+    "source": "https://ngrch.github.io/iptv/logos/izvestiya.png"
+  },
+  "kamcha-1": {
+    "file": "5689b9ea6a0db752c03c.png",
+    "name": "Камчатка 1",
+    "source": "https://ngrch.github.io/iptv/logos/kamchatka-1-kamchatskiy-kray.png"
+  },
+  "karusel": {
+    "file": "97e0bd321e79fd5298c5.png",
+    "name": "Карусель",
+    "source": "https://ngrch.github.io/iptv/logos/karusel.png"
+  },
+  "kavkaz24": {
+    "file": "93b16bc4130619c0ecce.png",
+    "name": "Кавказ 24",
+    "source": "https://ngrch.github.io/iptv/logos/kavkaz-24-stavropol.png"
+  },
+  "kazakhstan": {
+    "file": "4451df5780fe1b2c96c5.png",
+    "name": "Qazaqstan",
+    "source": "https://ngrch.github.io/iptv/logos/qazaqstan-kazakhstan.png"
+  },
+  "kino-i-zhizn": {
+    "file": "caa8e453e5020e0dd4c1.png",
+    "name": "Кино и Жизнь",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-kino-i-zhizn.png"
+  },
+  "kino1-tviksel": {
+    "file": "8ca12a955ce5f1e73eaa.png",
+    "name": "Кино 1",
+    "source": "https://abc.doas.top/picons/kino1-tviksel.png"
+  },
+  "kino1int-tviksel": {
+    "file": "67b6461a8943dc6a480f.png",
+    "name": "Кино 1 International",
+    "source": "https://ngrch.github.io/iptv/logos/catcast-kino-1-international.png"
+  },
+  "kinolaffka": {
+    "file": "f7368d6b65a7b5ec9302.png",
+    "name": "Кинолаффка",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-kinolaffka.png"
+  },
+  "kinopremiera-hd": {
+    "file": "1eb061bd03de42dbb2e0.png",
+    "name": "Кинопремьера",
+    "source": "https://ngrch.github.io/iptv/logos/kinopremiera.png"
+  },
+  "kinosat": {
+    "file": "c9a49e1f1fc62a7c684f.png",
+    "name": "Киноман",
+    "source": "https://ngrch.github.io/iptv/logos/kinoman.png"
+  },
+  "kinosemiya": {
+    "file": "dcbe3b7905260cdc914c.png",
+    "name": "Киносемья",
+    "source": "https://ngrch.github.io/iptv/logos/kinosemya.png"
+  },
+  "kinozelezo": {
+    "file": "d30cabb5a5287bc37633.png",
+    "name": "Киножелезо",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-kinozhelezo.png"
+  },
+  "klassika-kino": {
+    "file": "8512907876ead7f9e63b.png",
+    "name": "Классика Кино",
+    "source": "https://ngrch.github.io/iptv/logos/klassika-kino.png"
+  },
+  "klukva": {
+    "file": "a792d1570b1ec3ab3a7b.png",
+    "name": "Клюква ТВ",
+    "source": "https://static.kion.ru/tv/channels/images/formats/BLACK_AND_WHITE_40b55fc4ef89aea4a0dff4477f5c14e7.png"
+  },
+  "kolyma-plus": {
+    "file": "7cd68da7500b6db55f7e.png",
+    "name": "Колыма Плюс",
+    "source": "https://ngrch.github.io/iptv/logos/kolyma-plyus-magadanskaya-oblast.png"
+  },
+  "krasnaya-linia": {
+    "file": "9dff9f6f6c05ff9bdf11.png",
+    "name": "Красная линия",
+    "source": "https://ngrch.github.io/iptv/logos/krasnaya-liniya.png"
+  },
+  "krasnodar": {
+    "file": "8289296fab937ef9b9d2.png",
+    "name": "Краснодар",
+    "source": "https://ngrch.github.io/iptv/logos/krasnodar-krasnodarskiy-kray.png"
+  },
+  "krym24": {
+    "file": "b73d06b8dc4c623aa129.png",
+    "name": "Крым 24",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-krym-24.png"
+  },
+  "kuban-24": {
+    "file": "3304a81bb0e6dbc1a553.png",
+    "name": "Кубань 24",
+    "source": "https://ngrch.github.io/iptv/logos/kuban-24-krasnodarskiy-kray.png"
+  },
+  "kultura": {
+    "file": "5c7fd109b54f2835ce01.png",
+    "name": "Россия К",
+    "source": "https://ngrch.github.io/iptv/logos/rossiya_k.png"
+  },
+  "kvartal-tv": {
+    "file": "fa3b346ccd67c63d82a8.png",
+    "name": "RAZ 3",
+    "source": "https://ngrch.github.io/iptv/logos/raz-3.png"
+  },
+  "lipeck24": {
+    "file": "e28d26e1ce1d9504fc41.png",
+    "name": "Липецк 24",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-lipetsk-24.png"
+  },
+  "lipeckoe-vremia": {
+    "file": "3bf35f8ed0f96136e009.png",
+    "name": "Липецкое время",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-lipetskoe-vremya.png"
+  },
+  "love-nature-4k": {
+    "file": "7577eb852954fdcb543a.png",
+    "name": "Love Nature",
+    "source": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png"
+  },
+  "ltv-lubercy": {
+    "file": "91a0e8d150b09bf4abac.png",
+    "name": "ЛТВ Люберцы",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-ltv-lyubertsy.png"
+  },
+  "malysh": {
+    "file": "a38679cf38d7c46613d2.png",
+    "name": "Супергерои",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-supergeroi.png"
+  },
+  "match-football3": {
+    "file": "0dd51c4c4a453b4cbd5b.png",
+    "name": "Матч! Футбол 3",
+    "source": "https://ngrch.github.io/iptv/logos/match-football-3.png"
+  },
+  "match-tv": {
+    "file": "56452bcfe2a70af0d9c4.png",
+    "name": "Матч!",
+    "source": "https://ngrch.github.io/iptv/logos/match.png"
+  },
+  "megapolis": {
+    "file": "709eec412021fa275f36.png",
+    "name": "Мегаполис",
+    "source": "https://ngrch.github.io/iptv/logos/megapolis-khmao-yugra.png"
+  },
+  "millet": {
+    "file": "7142041d842dd25ca345.png",
+    "name": "Миллет",
+    "source": "https://ngrch.github.io/iptv/logos/millet-krym.png"
+  },
+  "mir": {
+    "file": "02d087933efc5d76e06f.png",
+    "name": "Мир",
+    "source": "https://ngrch.github.io/iptv/logos/mir.png"
+  },
+  "mir-24": {
+    "file": "77472e607985182e2e25.png",
+    "name": "Мир 24",
+    "source": "https://ngrch.github.io/iptv/logos/mir.png"
+  },
+  "mir-belogoria": {
+    "file": "1d84210a02484dbb80b3.png",
+    "name": "Мир Белогорья",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-mir-belogorya.png"
+  },
+  "mosfilm": {
+    "file": "a02bfe12138c2396d4a4.png",
+    "name": "Мосфильм Золотая коллекция",
+    "source": "https://ngrch.github.io/iptv/logos/mosfilm.png"
+  },
+  "moskva-24": {
+    "file": "d7547c7d484f3a10cf33.png",
+    "name": "М24 Москва",
+    "source": "https://ngrch.github.io/iptv/logos/m24.png"
+  },
+  "mtv-volgograd": {
+    "file": "ca1fb0569a89c496e811.png",
+    "name": "МТВ Волгоград",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-mtv-volgograd.png"
+  },
+  "muzhskoe-kino": {
+    "file": "807b679714f4bdf58db6.png",
+    "name": "Мужское кино",
+    "source": "https://ngrch.github.io/iptv/logos/muzhskoe.png"
+  },
+  "myy": {
+    "file": "47c365d05e85fcd45609.png",
+    "name": "Мы",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-my.png"
+  },
+  "nadezhda": {
+    "file": "c9c2034d3393590c6795.png",
+    "name": "Надежда",
+    "source": "https://ngrch.github.io/iptv/logos/nadezhda.png"
+  },
+  "name-10канал": {
+    "file": "0280106ab530956262e6.png",
+    "name": "10 канал",
+    "source": "https://ngrch.github.io/iptv/logos/10-kanal-novokuznetsk.png"
+  },
+  "name-10новокузнецк": {
+    "file": "e47ddc64b21603294e29.png",
+    "name": "10 Новокузнецк",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-10-novokuznetsk.png"
+  },
+  "name-12череповец": {
+    "file": "af0f572b0dde6d6d2196.png",
+    "name": "12 Череповец",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-12-cherepovets.png"
+  },
+  "name-1st_witch": {
+    "file": "5a99cc72305596911b3e.png",
+    "name": "1st_witch",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-1st-witch.png"
+  },
+  "name-24луганск": {
+    "file": "37a8369c506f8fc83e76.png",
+    "name": "24 — Луганск",
+    "source": "https://ngrch.github.io/iptv/logos/24-lugansk.png"
+  },
+  "name-360": {
+    "file": "de8aeb1215e9a97c0f19.png",
+    "name": "360",
+    "source": "https://ngrch.github.io/iptv/logos/360-tv.png"
+  },
+  "name-41щелково": {
+    "file": "fbcdd9367b845140f574.png",
+    "name": "41 — Щелково",
+    "source": "https://ngrch.github.io/iptv/logos/41-shchelkovo.png"
+  },
+  "name-4екатеринбург": {
+    "file": "76b5509e81b6ea0f4989.png",
+    "name": "4 Екатеринбург",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-4-ekaterinburg.png"
+  },
+  "name-4канал": {
+    "file": "c41197d8224c2cab993d.png",
+    "name": "4 канал",
+    "source": "https://ngrch.github.io/iptv/logos/4-kanal-sverdlovskaya-oblast.png"
+  },
+  "name-555huntfishingtv": {
+    "file": "4a51b8425a65601057f7.png",
+    "name": "555 Hunt Fishing TV",
+    "source": "https://ngrch.github.io/iptv/logos/555-hunt-fishing-tv.png"
+  },
+  "name-6твхабаровскийкрай": {
+    "file": "ffd6b9d7930b7b45bce6.png",
+    "name": "6 ТВ — Хабаровский край",
+    "source": "https://ngrch.github.io/iptv/logos/6-tv-khabarovskiy-kray.png"
+  },
+  "name-78санктпетербург": {
+    "file": "10b0c04f8645ff5ad7cc.png",
+    "name": "78 Санкт-Петербург",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-78-sankt-peterburg.png"
+  },
+  "name-7tv": {
+    "file": "b189fdbdfb2184f357e3.png",
+    "name": "7 TV",
+    "source": "https://ngrch.github.io/iptv/logos/7-tv.png"
+  },
+  "name-alexfilms": {
+    "file": "4f44e9ab6eb676c3e943.png",
+    "name": "Alex.Films",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-alex-films.png"
+  },
+  "name-amazonprimemansclub": {
+    "file": "ffdf7cbd857fb7ba33f9.png",
+    "name": "Amazon Prime Mans Club",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-amazon-prime-mans-club.png"
+  },
+  "name-appletv+actiontime": {
+    "file": "bffd2bf893136f848793.png",
+    "name": "Apple TV + Action Time",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-apple-tv-plus-action-time.png"
+  },
+  "name-astrakhanru": {
+    "file": "a55c6d6e837dc0ce1655.png",
+    "name": "Astrakhan.RU",
+    "source": "https://ngrch.github.io/iptv/logos/astrakhan-ru-astrakhan.png"
+  },
+  "name-astrakhanrusport": {
+    "file": "8011d806de4fc46df66d.png",
+    "name": "Astrakhan.RU Sport",
+    "source": "https://ngrch.github.io/iptv/logos/astrakhan-ru-sport-astrakhan.png"
+  },
+  "name-baragozz": {
+    "file": "9685ccf8bd2249bb540b.png",
+    "name": "Baragozz",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-baragozz.png"
+  },
+  "name-blockbusterstime": {
+    "file": "0e7bbbe68fdd13fd8dd7.png",
+    "name": "Blockbusters Time",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-blockbusters-time.png"
+  },
+  "name-bollywood": {
+    "file": "7c2fd9e5b2d0f1b3a31c.png",
+    "name": "Bollywood",
+    "source": "https://ngrch.github.io/iptv/logos/bollywood.png"
+  },
+  "name-brics": {
+    "file": "b8183d26bccec0cf34e0.png",
+    "name": "BRICS",
+    "source": "https://ngrch.github.io/iptv/logos/brics.png"
+  },
+  "name-chowamigo": {
+    "file": "f31ef297e545d0a81264.png",
+    "name": "ChowAmigo",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-chowamigo.png"
+  },
+  "name-cinematime": {
+    "file": "3ee7df1b3df402e5d237.png",
+    "name": "Cinema Time",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-cinema-time.png"
+  },
+  "name-dc": {
+    "file": "ad36370f2ab9f40b9795.png",
+    "name": "DC",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-dc.png"
+  },
+  "name-disney": {
+    "file": "9169a8a8e150cde34d34.png",
+    "name": "Disney",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-disney.png"
+  },
+  "name-djzour": {
+    "file": "001bac4ad774a5c1b05b.png",
+    "name": "dj Zour",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-dj-zour.png"
+  },
+  "name-dw": {
+    "file": "c1a3aefba82cc7fe59f2.png",
+    "name": "DW",
+    "source": "https://ngrch.github.io/iptv/logos/dw.png"
+  },
+  "name-euronews": {
+    "file": "21ca6dd38ee10cd57334.png",
+    "name": "Euronews",
+    "source": "https://ngrch.github.io/iptv/logos/euronews.png"
+  },
+  "name-eurosport1": {
+    "file": "8bd9ffab2ca3b317d49f.png",
+    "name": "Eurosport 1",
+    "source": "https://ngrch.github.io/iptv/logos/eurosport-1.png"
+  },
+  "name-filmsserialseveryday": {
+    "file": "9a832207bed7d0e0a66e.png",
+    "name": "FilmsSerialsEveryDay",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-filmsserialseveryday.png"
+  },
+  "name-fontv": {
+    "file": "59b717ded2a593744d51.png",
+    "name": "FON TV",
+    "source": "https://play-lh.googleusercontent.com/J0YeRB884koVfecR2mp43Y2mbNtRVTSSOiq2U1gkITJ9IxzIM4VA71Rqbh3UlREI4mCnlxGHm4wxoujt5ZH1AQ"
+  },
+  "name-grislytoe": {
+    "file": "ee7d279e5b9ecbb49341.png",
+    "name": "grislytoe",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-grislytoe.png"
+  },
+  "name-igrocomp": {
+    "file": "0b3b323979b090c4dbdd.png",
+    "name": "IGROComp",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-igrocomp.png"
+  },
+  "name-jtx": {
+    "file": "f01b0c5b1962688d39d4.png",
+    "name": "JTX",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-jtx.png"
+  },
+  "name-kinolampa": {
+    "file": "034ea24e4e4d4c351c07.png",
+    "name": "Kinolampa",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-kinolampa.png"
+  },
+  "name-kinomix2": {
+    "file": "bdb0ed7f31fcab2d9458.png",
+    "name": "KinoMix 2",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-kinomix-2.png"
+  },
+  "name-kinowalk": {
+    "file": "4080e9231a11e23299f3.png",
+    "name": "Kinowalk",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk.png"
+  },
+  "name-kulinar": {
+    "file": "2525640699ffe4a85c35.png",
+    "name": "Kulinar",
+    "source": "https://ngrch.github.io/iptv/logos/kulinar.png"
+  },
+  "name-lifetv": {
+    "file": "64f871a8f51900c8d9d1.png",
+    "name": "Life TV",
+    "source": "https://ngrch.github.io/iptv/logos/life-tv.png"
+  },
+  "name-luxury": {
+    "file": "4c685368f46d3492dfe7.png",
+    "name": "Luxury",
+    "source": "https://ngrch.github.io/iptv/logos/luxury.png"
+  },
+  "name-marvel": {
+    "file": "7772fb5a8a11b52ec7c3.png",
+    "name": "Marvel",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-marvel.png"
+  },
+  "name-movietoper": {
+    "file": "1f4c8280e346c85307f3.png",
+    "name": "MovieToper",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-movietoper.png"
+  },
+  "name-retrovision": {
+    "file": "91178fe722d1707640b9.png",
+    "name": "Retrovision",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-retrovision.png"
+  },
+  "name-retrovisionclassic": {
+    "file": "6786a90cb3c008237352.png",
+    "name": "Retrovision Classic",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-retrovision-classic.png"
+  },
+  "name-retrovisionmotor": {
+    "file": "072f734debaf1c203a6d.png",
+    "name": "Retrovision Motor",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-retrovision-motor.png"
+  },
+  "name-retrovisionmovies": {
+    "file": "52ba651a9b419027d29a.png",
+    "name": "Retrovision Movies",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-retrovision-movies.png"
+  },
+  "name-retrovisionкинопанорама": {
+    "file": "2b0309ee66c0607662fa.png",
+    "name": "Retrovision Кинопанорама",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-retrovision-kinopanorama.png"
+  },
+  "name-rtbalkan": {
+    "file": "6ed4a2aa74f9fbac9f18.png",
+    "name": "RT Balkan",
+    "source": "https://pbs.twimg.com/media/FiHmjBrWIBsN41d.jpg"
+  },
+  "name-rtvius": {
+    "file": "6670a3cf02abcfa0b4c7.png",
+    "name": "RTVi US",
+    "source": "https://www.einpresswire.com/image/large/960869/logo-rtvi-us.png#676x536"
+  },
+  "name-rtд": {
+    "file": "b0a3ec2b1f77b05b11d7.png",
+    "name": "RTД",
+    "source": "https://ngrch.github.io/iptv/logos/rtd.png"
+  },
+  "name-rutube": {
+    "file": "49e4233f3948fd489f00.png",
+    "name": "RuTube",
+    "source": "https://ngrch.github.io/iptv/logos/rutube.png"
+  },
+  "name-selecaotv": {
+    "file": "3c829f90dcf9f5c866ea.png",
+    "name": "SeleCaoTV",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-selecaotv.png"
+  },
+  "name-selecaotv1": {
+    "file": "cef0cb91707b9b2e067a.png",
+    "name": "SeleCaoTV1",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-selecaotv1.png"
+  },
+  "name-serial4u": {
+    "file": "5e62539c035c89f222d4.png",
+    "name": "Serial4u",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-serial4u.png"
+  },
+  "name-serialtv": {
+    "file": "9482eb18f783c452128c.png",
+    "name": "SerialTV",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-serialtv.png"
+  },
+  "name-sochilive": {
+    "file": "b320fde2475160cddd9a.png",
+    "name": "Sochi Live",
+    "source": "https://www.cableman.ru/sites/default/files/sochi_live.png"
+  },
+  "name-starcinema": {
+    "file": "fd95ae433c222696c81d.png",
+    "name": "Star Cinema",
+    "source": "https://ngrch.github.io/iptv/logos/star-cinema.png"
+  },
+  "name-swat2k": {
+    "file": "38ddbe736ab77aee6039.png",
+    "name": "swat2k",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-swat2k.png"
+  },
+  "name-tbnbaltia": {
+    "file": "79b962ded5bfc489c9d0.png",
+    "name": "TBN Baltia",
+    "source": "https://ngrch.github.io/iptv/logos/tbn-baltia.png"
+  },
+  "name-timetohorror": {
+    "file": "e122996d1570c8d86577.png",
+    "name": "TimeToHorror",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-timetohorror.png"
+  },
+  "name-timetomovie": {
+    "file": "4eb2c28f711cfa096974.png",
+    "name": "TimeToMovie",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-timetomovie.png"
+  },
+  "name-topmoment": {
+    "file": "f4a7f5b0a70a3c6d7aab.png",
+    "name": "TopMoment",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-topmoment.png"
+  },
+  "name-topmomentlive": {
+    "file": "27e3bea38e9431334021.png",
+    "name": "TopMoment Live",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-topmoment-live.png"
+  },
+  "name-tvpro": {
+    "file": "a7f42940b9ef3f9900c1.png",
+    "name": "TV Pro",
+    "source": "https://ngrch.github.io/iptv/logos/tv-pro.png"
+  },
+  "name-univerунивер": {
+    "file": "9b929d3f6e701a4c8152.png",
+    "name": "Univer Универ",
+    "source": "https://ngrch.github.io/iptv/logos/univer-univer.png"
+  },
+  "name-utv": {
+    "file": "cd71497ba13a9f8bb320.png",
+    "name": "UTV",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-utv.png"
+  },
+  "name-vhsstore": {
+    "file": "11fb880378df8c6db4dd.png",
+    "name": "VHS Store",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-vhs-store.png"
+  },
+  "name-video_prokat": {
+    "file": "c4fb9c2e08bcaee19f25.png",
+    "name": "Video_Prokat",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-video-prokat.png"
+  },
+  "name-videoarsenal": {
+    "file": "3b735239a93de7a4c931.png",
+    "name": "VideoArsenal",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-videoarsenal.png"
+  },
+  "name-videochannel": {
+    "file": "722029d324f972f95549.png",
+    "name": "Video Channel",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-video-channel.png"
+  },
+  "name-wfliq": {
+    "file": "d89587021a1dea4673f4.png",
+    "name": "Wfliq",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-wfliq.png"
+  },
+  "name-worldfashion": {
+    "file": "23552d3781e5aa5cd3e3.png",
+    "name": "World Fashion",
+    "source": "https://ngrch.github.io/iptv/logos/world-fashion.png"
+  },
+  "name-аpricus": {
+    "file": "f1b22cde14514ce61b67.png",
+    "name": "АPRICUS",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-apricus.png"
+  },
+  "name-азиатскиебоевики": {
+    "file": "2102d6d1ad2eb8939298.png",
+    "name": "Азиатские боевики",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-aziatskie-boeviki.png"
+  },
+  "name-азиатскиеужасы": {
+    "file": "59e6c149cdaf0e08021e.png",
+    "name": "Азиатские ужасы",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-aziatskie-uzhasy.png"
+  },
+  "name-аистиркутскаяобласть": {
+    "file": "22284e757e0f0df1e26b.png",
+    "name": "Аист — Иркутская область",
+    "source": "https://ngrch.github.io/iptv/logos/aist-irkutskaya-oblast.png"
+  },
+  "name-аморал": {
+    "file": "44c4d251e23a80afd08a.png",
+    "name": "Аморал",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-amoral.png"
+  },
+  "name-анимач": {
+    "file": "adccb326251d618b1737.png",
+    "name": "Анимач",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-animach.png"
+  },
+  "name-аниме": {
+    "file": "1bb66b006ba511a063af.png",
+    "name": "Аниме",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-anime.png"
+  },
+  "name-аригус": {
+    "file": "9174adf922f55f974660.png",
+    "name": "Аригус",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-arigus.png"
+  },
+  "name-балабол": {
+    "file": "d32b3d887c6c86642f72.png",
+    "name": "Балабол",
+    "source": "https://cdn2-static.ntv.ru/home/promo/24740/balabol_vse.jpg"
+  },
+  "name-беларусь4": {
+    "file": "9f3409a8fb98707872c2.png",
+    "name": "Беларусь 4",
+    "source": "https://ngrch.github.io/iptv/logos/belarus-4.png"
+  },
+  "name-благаявесть": {
+    "file": "40f770033392684fb0b6.png",
+    "name": "Благая Весть",
+    "source": "https://ngrch.github.io/iptv/logos/blagaya-vest.png"
+  },
+  "name-богблаг": {
+    "file": "cc2c985e71e8b4ed6e25.png",
+    "name": "Бог Благ",
+    "source": "https://ngrch.github.io/iptv/logos/bog-blag.png"
+  },
+  "name-боевики": {
+    "file": "a6ef84ddfde1f6969c9c.png",
+    "name": "Боевики",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-boeviki.png"
+  },
+  "name-боевыеискусства": {
+    "file": "482999a332a0baab4af1.png",
+    "name": "Боевые искусства",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-boevye-iskusstva.png"
+  },
+  "name-буряад": {
+    "file": "af04d926d3bb6c7575a5.png",
+    "name": "Буряад",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-buryaad.png"
+  },
+  "name-великаяотечественная": {
+    "file": "7ce11ccb07aa5d12850c.png",
+    "name": "Великая Отечественная",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-velikaya-otechestvennaya.png"
+  },
+  "name-вестерны": {
+    "file": "2f8e8c4b57c53a35d16a.png",
+    "name": "Вестерны",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-vesterny.png"
+  },
+  "name-вестифм": {
+    "file": "5a9262ffb5b5771daade.png",
+    "name": "Вести ФМ",
+    "source": "https://cdn-st3.smotrim.ru/vh/pictures/r/371/033/8.png"
+  },
+  "name-видеокассета": {
+    "file": "c9761dbbc383dfd52cf8.png",
+    "name": "Видеокассета",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-videokasseta.png"
+  },
+  "name-властелинколец": {
+    "file": "ebeb6763bd8c578dfe2c.png",
+    "name": "Властелин колец",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-vlastelin-kolets.png"
+  },
+  "name-военные": {
+    "file": "19fdd22775666b754198.png",
+    "name": "Военные",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-voennye.png"
+  },
+  "name-восточнаяевропа": {
+    "file": "b021c482bdc6818d637e.png",
+    "name": "Восточная Европа",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-vostochnaya-evropa.png"
+  },
+  "name-всетв": {
+    "file": "986b09d607b8045feaed.png",
+    "name": "Все ТВ",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-vsetv.png"
+  },
+  "name-выживание": {
+    "file": "4bff245bb912c910e87c.png",
+    "name": "Выживание",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-vyzhivanie.png"
+  },
+  "name-высокийрейтинг": {
+    "file": "79db9e20f5049dad9840.png",
+    "name": "Высокий рейтинг",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-vysokiy-reyting.png"
+  },
+  "name-гаррипоттер": {
+    "file": "ccf4462c0d85ae99e54e.png",
+    "name": "Гарри Поттер",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-garri-potter.png"
+  },
+  "name-девятка": {
+    "file": "f14d0bd81216570b7dc4.png",
+    "name": "Девятка",
+    "source": "https://ngrch.github.io/iptv/logos/devyatka-kirov.png"
+  },
+  "name-детективы": {
+    "file": "f7461333451c0b8f448f.png",
+    "name": "Детективы",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-detektivy.png"
+  },
+  "name-димград24": {
+    "file": "26aab85fcc469dc5a14d.png",
+    "name": "ДимГрад 24",
+    "source": "https://ngrch.github.io/iptv/logos/dimgrad-24-ulyanovsk.png"
+  },
+  "name-документалкиишоу": {
+    "file": "79ce748d528b975519db.png",
+    "name": "Документалки и шоу",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-dokumentalki-i-shou.png"
+  },
+  "name-дорамы": {
+    "file": "836d9d089d4441ebeb3b.png",
+    "name": "Дорамы",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-doramy.png"
+  },
+  "name-драматические": {
+    "file": "b51ad535b58a10327e9a.png",
+    "name": "Драматические",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-dramaticheskie.png"
+  },
+  "name-енисейкрасноярск": {
+    "file": "bb0184964ff78e591921.png",
+    "name": "Енисей Красноярск",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-enisey-krasnoyarsk.png"
+  },
+  "name-женское": {
+    "file": "b96bfddf259f9e62fdc7.png",
+    "name": "Женское",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-zhenskoe.png"
+  },
+  "name-зазапорожскаяобласть": {
+    "file": "5930c99debb90ff93c54.png",
+    "name": "За! — Запорожская область",
+    "source": "https://ngrch.github.io/iptv/logos/za-zaporozhskaya-oblast.png"
+  },
+  "name-звездныевойны": {
+    "file": "f0efe79e97fdfcf68926.png",
+    "name": "Звездные войны",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-zvezdnye-voyny.png"
+  },
+  "name-зртк": {
+    "file": "1b943ad489c989031dea.png",
+    "name": "ЗРТК",
+    "source": "https://ngrch.github.io/iptv/logos/zrtk-zabaykalskiy-kray.png"
+  },
+  "name-индийские": {
+    "file": "71c8507d0179c7a89684.png",
+    "name": "Индийские",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-indiyskie.png"
+  },
+  "name-кадрвоенное": {
+    "file": "efe26abc72b9adf978cc.png",
+    "name": "КАДР Военное",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-kadr-voennoe.png"
+  },
+  "name-кадрприрода": {
+    "file": "12800973b6ea64834c9a.png",
+    "name": "КАДР Природа",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-kadr-priroda.png"
+  },
+  "name-кадрродное": {
+    "file": "37bfc22390a2a6a26f6e.png",
+    "name": "КАДР Родное",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-kadr-rodnoe.png"
+  },
+  "name-кадрсемья": {
+    "file": "f046e07af4b6c4e4ee64.png",
+    "name": "КАДР Семья",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-kadr-semya.png"
+  },
+  "name-кадртриллер": {
+    "file": "fa96f2424a0228e39bb5.png",
+    "name": "КАДР Триллер",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-kadr-triller.png"
+  },
+  "name-кадртурция": {
+    "file": "c709c3511a273d732266.png",
+    "name": "КАДР Турция",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-kadr-turtsiya.png"
+  },
+  "name-кадружасы": {
+    "file": "ad0f1a3b6becf35b6db9.png",
+    "name": "КАДР Ужасы",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-kadr-uzhasy.png"
+  },
+  "name-канадаиавстралия": {
+    "file": "6a64c4f157b82819b3e0.png",
+    "name": "Канада и Австралия",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-kanada-i-avstraliya.png"
+  },
+  "name-кино2000-х": {
+    "file": "1f75939fec466547e0a2.png",
+    "name": "Кино 2000-х",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-kino-2000-kh.png"
+  },
+  "name-кинозалы10": {
+    "file": "22f7dea515a7b0e2b3e2.png",
+    "name": "Кинозалы 10",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-10.png"
+  },
+  "name-кинозалы11": {
+    "file": "a1da53bbc9b9ce51e101.png",
+    "name": "Кинозалы 11",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-11.png"
+  },
+  "name-кинозалы12": {
+    "file": "21394df193f69ede06ce.png",
+    "name": "Кинозалы 12",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-12.png"
+  },
+  "name-кинозалы13": {
+    "file": "0eff60b4fe6023590ecb.png",
+    "name": "Кинозалы 13",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-13.png"
+  },
+  "name-кинозалы14": {
+    "file": "f772fdfb7b3e308f21f3.png",
+    "name": "Кинозалы 14",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-14.png"
+  },
+  "name-кинозалы2": {
+    "file": "5f4ad581ead8d35c6fe7.png",
+    "name": "Кинозалы 2",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-02.png"
+  },
+  "name-кинозалы3": {
+    "file": "910e0e2019efb563ce0a.png",
+    "name": "Кинозалы 3",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-03.png"
+  },
+  "name-кинозалы4": {
+    "file": "5b080f417c59367a8635.png",
+    "name": "Кинозалы 4",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-04.png"
+  },
+  "name-кинозалы5": {
+    "file": "3a1b0832c587c21d6dea.png",
+    "name": "Кинозалы 5",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-05.png"
+  },
+  "name-кинозалы6": {
+    "file": "0872e110fb307a0a243b.png",
+    "name": "Кинозалы 6",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-06.png"
+  },
+  "name-кинозалы7": {
+    "file": "76a7731808c1b1671925.png",
+    "name": "Кинозалы 7",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-07.png"
+  },
+  "name-кинозалы9": {
+    "file": "d79d4d3b39f5d2edba01.png",
+    "name": "Кинозалы 9",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-09.png"
+  },
+  "name-киномистика": {
+    "file": "efdacbd591606a4d4e6c.png",
+    "name": "КиноМистика",
+    "source": "https://ngrch.github.io/iptv/logos/catcast-kinomistika.png"
+  },
+  "name-киноэкшен": {
+    "file": "b6c239f37e915e02f45f.png",
+    "name": "КиноЭкшен",
+    "source": "https://ngrch.github.io/iptv/logos/catcast-kinoekshen.png"
+  },
+  "name-китайигонконг": {
+    "file": "e3f100fa7669ac89ef52.png",
+    "name": "Китай и Гонконг",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-kitay-i-gonkong.png"
+  },
+  "name-кладоваяфильмов": {
+    "file": "de4d6eb93c67ef762951.png",
+    "name": "Кладовая Фильмов",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-kladovaya-filmov.png"
+  },
+  "name-комедии": {
+    "file": "a87f1328e887f2a3fe9b.png",
+    "name": "Комедии",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-komedii.png"
+  },
+  "name-комедииужасов": {
+    "file": "70e5d0257f5277f89c95.png",
+    "name": "Комедии ужасов",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-komedii-uzhasov.png"
+  },
+  "name-комедийные": {
+    "file": "58f997744e713db225a0.png",
+    "name": "Комедийные",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-komediynye.png"
+  },
+  "name-комедийныебоевики": {
+    "file": "b313f6c7ba18057ade76.png",
+    "name": "Комедийные боевики",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-komediynye-boeviki.png"
+  },
+  "name-корейское": {
+    "file": "b002f6c6fd21bae6adbc.png",
+    "name": "Корейское",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-koreyskoe.png"
+  },
+  "name-космосибудущее": {
+    "file": "e5a6a5f5800616ebb072.png",
+    "name": "Космос и будущее",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-kosmos-i-budushchee.png"
+  },
+  "name-крик": {
+    "file": "f1e308a271e9c569a3ef.png",
+    "name": "Крик",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-krik.png"
+  },
+  "name-криминал": {
+    "file": "e40bd67689aaf900f6db.png",
+    "name": "Криминал",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-kriminal.png"
+  },
+  "name-криминальные": {
+    "file": "0f91d21674638c0c416f.png",
+    "name": "Криминальные",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-kriminalnye.png"
+  },
+  "name-криминальныекомедии": {
+    "file": "05812fbb0c2abcc69433.png",
+    "name": "Криминальные комедии",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-kriminalnye-komedii.png"
+  },
+  "name-кткказахстан": {
+    "file": "96522616207bc4a80212.png",
+    "name": "КТК — Казахстан",
+    "source": "https://ngrch.github.io/iptv/logos/ktk-kazakhstan.png"
+  },
+  "name-латиноамериканские": {
+    "file": "f675720271346f0fff76.png",
+    "name": "Латиноамериканские",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-latinoamerikanskie.png"
+  },
+  "name-лентв": {
+    "file": "b51596f2e4b506484ce2.png",
+    "name": "Лен ТВ",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-len-tv.png"
+  },
+  "name-мамонт": {
+    "file": "fa3d93d4e00d48d8d69f.png",
+    "name": "Мамонт",
+    "source": "https://ngrch.github.io/iptv/logos/mamont-yakutiya.png"
+  },
+  "name-матчультра": {
+    "file": "e92a013d1bbf62d8bfbe.png",
+    "name": "Матч! Ультра",
+    "source": "https://www.kartina.tv/media/news/images/News/SEO/kanal-match-ultra.jpg"
+  },
+  "name-мафияигангстеры": {
+    "file": "d914db7fcd6511c7004e.png",
+    "name": "Мафия и гангстеры",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-mafiya-i-gangstery.png"
+  },
+  "name-мистербин": {
+    "file": "95c813317cecd48e9145.png",
+    "name": "Мистер Бин",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-mister-bin.png"
+  },
+  "name-мистика": {
+    "file": "74f602bb1605aa6ccc5b.png",
+    "name": "Мистика",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-mistika.png"
+  },
+  "name-монстрыизомбы": {
+    "file": "f42498bb1c5b5c7f815e.png",
+    "name": "Монстры и зомбы",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-monstry-i-zomby.png"
+  },
+  "name-мтрк": {
+    "file": "237c8edc0c7a91e5ba4c.png",
+    "name": "МТРК",
+    "source": "https://ngrch.github.io/iptv/logos/mtrk-kazakhstan.png"
+  },
+  "name-мультаташечки": {
+    "file": "364b50275af304881697.png",
+    "name": "Мультаташечки",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-multatashechki.png"
+  },
+  "name-мультач": {
+    "file": "754d9e0fa2d3722878a9.png",
+    "name": "Мультач",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-multach.png"
+  },
+  "name-мультимания": {
+    "file": "eeba4f515955a6960198.png",
+    "name": "Мультимания",
+    "source": "https://ngrch.github.io/iptv/logos/multimaniya.png"
+  },
+  "name-мультимейшин": {
+    "file": "b5c1931d4a6c6a1fc68d.png",
+    "name": "Мультимейшин",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-multimeyshin.png"
+  },
+  "name-мультфильмы": {
+    "file": "8720d7ee1c09cfeb7707.png",
+    "name": "Мультфильмы",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-multfilmy.png"
+  },
+  "name-мультфильмыvhs": {
+    "file": "2164c9f051d5abaf5563.png",
+    "name": "Мультфильмы VHS",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-multfilmy-vhs.png"
+  },
+  "name-назадвссср": {
+    "file": "37c9f5674c63338d35ea.png",
+    "name": "Назад в СССР",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-nazad-v-sssr.png"
+  },
+  "name-нашеаниме": {
+    "file": "05fc90934a43cda0b786.png",
+    "name": "Наше Аниме",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-nashe-anime.png"
+  },
+  "name-немецкое": {
+    "file": "f4e35aca5aaca2a06efe.png",
+    "name": "Немецкое",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-nemetskoe.png"
+  },
+  "name-ника": {
+    "file": "277fe96608fda76e94a3.png",
+    "name": "Ника",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-nika.png"
+  },
+  "name-новинки": {
+    "file": "b6c2eb1bc5e8fd22a2aa.png",
+    "name": "Новинки",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-novinki.png"
+  },
+  "name-новогоднее": {
+    "file": "9a59838f9e4828ef6f90.png",
+    "name": "Новогоднее",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-novogodnee.png"
+  },
+  "name-новое": {
+    "file": "8e87d4b4f371b39875bc.png",
+    "name": "Новое",
+    "source": "https://ngrch.github.io/iptv/logos/novoe-kazakhstan.png"
+  },
+  "name-нтркмагас": {
+    "file": "6f483b743b1f9e673d29.png",
+    "name": "НТРК Магас",
+    "source": "https://ngrch.github.io/iptv/logos/ntrk-magas-ingushetiya.png"
+  },
+  "name-нуар": {
+    "file": "d44d4982d0e395d00eb6.png",
+    "name": "Нуар",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-nuar.png"
+  },
+  "name-ограбления": {
+    "file": "ab26b1c5b28b0c727215.png",
+    "name": "Ограбления",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-ogrableniya.png"
+  },
+  "name-осн": {
+    "file": "e00a534319d54ad2aea3.png",
+    "name": "ОСН",
+    "source": "https://ngrch.github.io/iptv/logos/osn.png"
+  },
+  "name-оснтв": {
+    "file": "965c988d48a5065885f9.png",
+    "name": "ОСН ТВ",
+    "source": "https://www.osnmedia.ru/wp-content/uploads/2024/11/osn-logo-header.png"
+  },
+  "name-осторожномодерн": {
+    "file": "7335fe50fe79f7f25852.png",
+    "name": "Осторожно Модерн",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-ostorozhno-modern.png"
+  },
+  "name-отвсахалинскаяобласть": {
+    "file": "53e8af69fed264c11c38.png",
+    "name": "ОТВ — Сахалинская область",
+    "source": "https://ngrch.github.io/iptv/logos/otv-sakhalinskaya-oblast.png"
+  },
+  "name-отвсвердловскаяобласть": {
+    "file": "5da71027aa923a70d4b4.png",
+    "name": "ОТВ — Свердловская область",
+    "source": "https://ngrch.github.io/iptv/logos/otv-sverdlovskaya-oblast.png"
+  },
+  "name-отсновосибирск": {
+    "file": "2ec70701584a31bb35ea.png",
+    "name": "ОТС — Новосибирск",
+    "source": "https://ngrch.github.io/iptv/logos/ots-novosibirsk.png"
+  },
+  "name-охотникирыболов": {
+    "file": "14e4ca3ca67e0d5cf687.png",
+    "name": "Охотник и рыболов",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-okhotnik-i-rybolov.png"
+  },
+  "name-паранормальныйархив": {
+    "file": "aeacb06eb57b506ef7c4.png",
+    "name": "Паранормальный архив",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-paranormalnyy-arkhiv.png"
+  },
+  "name-первоуральск": {
+    "file": "2614df376817e5f81846.png",
+    "name": "Первоуральск",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-pervouralsk.png"
+  },
+  "name-первыйбиблиотечный": {
+    "file": "7590b244d17caa298bcc.png",
+    "name": "Первый библиотечный",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-pervyy-bibliotechnyy.png"
+  },
+  "name-первыйреспубликанский": {
+    "file": "a86174387ae85da38835.png",
+    "name": "Первый Республиканский",
+    "source": "https://ngrch.github.io/iptv/logos/pervyy-respublikanskiy-dnr.png"
+  },
+  "name-пореальнымсобытиям": {
+    "file": "808f798d432c94419c68.png",
+    "name": "По реальным событиям",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-po-realnym-sobytiyam.png"
+  },
+  "name-приключенческие": {
+    "file": "ee9980c281ee099e0433.png",
+    "name": "Приключенческие",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-priklyuchencheskie.png"
+  },
+  "name-проживотных": {
+    "file": "cc6c5cfdc852b0cb9dc1.png",
+    "name": "Про животных",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-pro-zhivotnykh.png"
+  },
+  "name-психологическиетриллеры": {
+    "file": "1db404e97a51ffe17075.png",
+    "name": "Психологические триллеры",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-psikhologicheskie-trillery.png"
+  },
+  "name-пятьминуттишины": {
+    "file": "fe2aaad599bdfab69e59.png",
+    "name": "Пять минут тишины",
+    "source": "https://cdn2-static.ntv.ru/home/promo/24740/5minut_live.jpg"
+  },
+  "name-ретроаниме": {
+    "file": "7c3da114be30391ff1ea.png",
+    "name": "Ретро Аниме",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-retro-anime.png"
+  },
+  "name-ретрофантастика": {
+    "file": "369566e0ac43d6ddff13.png",
+    "name": "Ретро-фантастика",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-retro-fantastika.png"
+  },
+  "name-рикиморти": {
+    "file": "4103ee1396233a7dd0d1.png",
+    "name": "Рик и Морти",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-rik-i-morti.png"
+  },
+  "name-рифей": {
+    "file": "618609145a98b29f0123.png",
+    "name": "Рифей",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-rifey.png"
+  },
+  "name-романтическиекомедии": {
+    "file": "3bc07cebe0876430c7bc.png",
+    "name": "Романтические комедии",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-romanticheskie-komedii.png"
+  },
+  "name-российскиекомедии": {
+    "file": "b97ede743e28810db329.png",
+    "name": "Российские комедии",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-rossiyskie-komedii.png"
+  },
+  "name-россияртр": {
+    "file": "1e7245305e432a254107.png",
+    "name": "Россия РТР",
+    "source": "https://ngrch.github.io/iptv/logos/rossiya-rtr.png"
+  },
+  "name-ртвраменск": {
+    "file": "916f629068470cc2a2ba.png",
+    "name": "РТВ — Раменск",
+    "source": "https://ngrch.github.io/iptv/logos/rtv-ramensk.png"
+  },
+  "name-с86сургут": {
+    "file": "d7294d534787ec0f826c.png",
+    "name": "С86 — Сургут",
+    "source": "https://ngrch.github.io/iptv/logos/s86-surgut.png"
+  },
+  "name-самарагис": {
+    "file": "d1cc92d1cc525714e1eb.png",
+    "name": "Самара ГИС",
+    "source": "https://ngrch.github.io/iptv/logos/samara-gis-samarskaya-oblast.png"
+  },
+  "name-сангат": {
+    "file": "e63205b5ec2a93a8c27e.png",
+    "name": "Сангат",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-sangat.png"
+  },
+  "name-сваты": {
+    "file": "989ee275f134dbfcd06f.png",
+    "name": "Сваты",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-svaty.png"
+  },
+  "name-своеставрополь": {
+    "file": "1e31757bad5eba5b2224.png",
+    "name": "Свое Ставрополь",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-svoe-stavropol.png"
+  },
+  "name-сказки": {
+    "file": "fcb6e3addfeaad5e8b66.png",
+    "name": "Сказки",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-skazki.png"
+  },
+  "name-скандинавское": {
+    "file": "1ffaf2d68c3908043a49.png",
+    "name": "Скандинавское",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-skandinavskoe.png"
+  },
+  "name-скораяпомощь": {
+    "file": "5397e7058224731353ac.png",
+    "name": "Скорая помощь",
+    "source": "https://cdn2-static.ntv.ru/home/promo/24740/skoraya_pom_llive.jpg"
+  },
+  "name-следствиевели": {
+    "file": "006b165e5d4db0cfe27e.png",
+    "name": "Следствие вели...",
+    "source": "https://ngrch.github.io/iptv/logos/sledstvie-veli.png"
+  },
+  "name-смайл": {
+    "file": "69aaadb98201e8d27031.png",
+    "name": "Смайл",
+    "source": "https://ngrch.github.io/iptv/logos/smayl.png"
+  },
+  "name-смайлтв": {
+    "file": "88471a1c729e94b2fb02.png",
+    "name": "Смайл ТВ",
+    "source": "https://static.tildacdn.com/tild3936-3138-4234-b536-326531343933/-_13x.png"
+  },
+  "name-смотрим": {
+    "file": "8fb061a04dd4356dbf22.png",
+    "name": "Смотрим",
+    "source": "https://ngrch.github.io/iptv/logos/smotrim.png"
+  },
+  "name-смотрим100к1": {
+    "file": "83fe4c40cefe22a4b102.png",
+    "name": "Смотрим 100% к 1",
+    "source": "https://cdn.smotrim.ru/photobank/prod/large/156/263/96.jpg"
+  },
+  "name-советскиедетективы": {
+    "file": "c7c9a4ab3852021d5acb.png",
+    "name": "Советские детективы",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-sovetskie-detektivy.png"
+  },
+  "name-советскиекомедии": {
+    "file": "88d2f66a136a2905b895.png",
+    "name": "Советские комедии",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-sovetskie-komedii.png"
+  },
+  "name-советское": {
+    "file": "47bae4d7314e23585bf9.png",
+    "name": "Советское",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-sovetskoe.png"
+  },
+  "name-сургут1": {
+    "file": "bee36ecf137e5c6372cc.png",
+    "name": "Сургут 1",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-surgut-1.png"
+  },
+  "name-тасс": {
+    "file": "0ee3a6fe9bab7f73f88c.png",
+    "name": "ТАСС",
+    "source": "https://ngrch.github.io/iptv/logos/tass.png"
+  },
+  "name-тбв": {
+    "file": "b899611ba0559d21e708.png",
+    "name": "ТБВ",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-tbv.png"
+  },
+  "name-твоетв": {
+    "file": "a4e7a8f32d35b7049499.png",
+    "name": "Твоё ТВ",
+    "source": "https://ngrch.github.io/iptv/logos/tvoyo-tv.png"
+  },
+  "name-твоетвюмор": {
+    "file": "2cba654306be3e9a0ffd.png",
+    "name": "Твоё ТВ Юмор",
+    "source": "https://ngrch.github.io/iptv/logos/tvoyo-tv-yumor.png"
+  },
+  "name-твойкинотеатр": {
+    "file": "707cfb8326fd22aca5d3.png",
+    "name": "Твой кинотеатр",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-tvoy-kinoteatr.png"
+  },
+  "name-тмк": {
+    "file": "67049c9356573acf20d4.png",
+    "name": "ТМК",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-tmk.png"
+  },
+  "name-тонус": {
+    "file": "26336d9755e883fbba16.png",
+    "name": "Тонус",
+    "source": "https://ngrch.github.io/iptv/logos/tonus.png"
+  },
+  "name-тохакиноман": {
+    "file": "debd0a3c50edb283033c.png",
+    "name": "Тоха Киноман",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-tokha-kinoman.png"
+  },
+  "name-триллеры": {
+    "file": "395ac547e2a5a6ddcffd.png",
+    "name": "Триллеры",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-trillery.png"
+  },
+  "name-турецкие": {
+    "file": "06521bbe8d7d59eebf75.png",
+    "name": "Турецкие",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-turetskie.png"
+  },
+  "name-турецкое": {
+    "file": "cdf18da005ce5484b566.png",
+    "name": "Турецкое",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-turetskoe.png"
+  },
+  "name-тюрьмаипобег": {
+    "file": "35f5044be29293bc6225.png",
+    "name": "Тюрьма и побег",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-tyurma-i-pobeg.png"
+  },
+  "name-ужасы": {
+    "file": "f81b59c4a6aa9cc62fe2.png",
+    "name": "Ужасы",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-uzhasy.png"
+  },
+  "name-украябездны": {
+    "file": "a465cd3dae5ba30ccced.png",
+    "name": "У края бездны",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-u-kraya-bezdny.png"
+  },
+  "name-учалы": {
+    "file": "02903c9736e9301f65ac.png",
+    "name": "Учалы",
+    "source": "https://ngrch.github.io/iptv/logos/uchaly-bashkortostan.png"
+  },
+  "name-фантастические": {
+    "file": "f8aa65ed900fa313f58e.png",
+    "name": "Фантастические",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-fantasticheskie.png"
+  },
+  "name-фильмоскоп": {
+    "file": "402d421ea64635cea920.png",
+    "name": "Фильмоскоп",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-filmoskop.png"
+  },
+  "name-фильмыкатастрофы": {
+    "file": "9d252310a43b83bcdde2.png",
+    "name": "Фильмы-катастрофы",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-filmy-katastrofy.png"
+  },
+  "name-фэнтези": {
+    "file": "a7e57fb3e19612b70831.png",
+    "name": "Фэнтези",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-fentezi.png"
+  },
+  "name-хузур": {
+    "file": "62242927f20b30468fb9.png",
+    "name": "Хузур",
+    "source": "https://ngrch.github.io/iptv/logos/khuzur.png"
+  },
+  "name-царьград": {
+    "file": "1f4945873670319378df.png",
+    "name": "Царьград",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-tsargrad.png"
+  },
+  "name-шаян": {
+    "file": "6f3d740ae1afd5e0f9d4.png",
+    "name": "Шаян",
+    "source": "https://ngrch.github.io/iptv/logos/shayan.png"
+  },
+  "name-шеф": {
+    "file": "67e8853299e4f82629f6.png",
+    "name": "Шеф",
+    "source": "https://cdn2-static.ntv.ru/home/promo/24740/shef_llive.jpg"
+  },
+  "name-шоубеннихилла": {
+    "file": "4283c895ac3ce41d7d32.png",
+    "name": "Шоу Бенни Хилла",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-shou-benni-khilla.png"
+  },
+  "name-шпионское": {
+    "file": "c778e276fd30e5de62b2.png",
+    "name": "Шпионское",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-shpionskoe.png"
+  },
+  "name-эквилибриум": {
+    "file": "ab86cedbe881b42b82d1.png",
+    "name": "Эквилибриум",
+    "source": "https://ngrch.github.io/iptv/logos/kinowalk-ekvilibrium.png"
+  },
+  "name-экранизации": {
+    "file": "bec4b624b63103565607.png",
+    "name": "Экранизации",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-ekranizatsii.png"
+  },
+  "name-экшн": {
+    "file": "08c9a7877b465ab6758e.png",
+    "name": "Экшн",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-ekshn.png"
+  },
+  "name-эпосыилегенды": {
+    "file": "e8efbedf12692e03c834.png",
+    "name": "Эпосы и легенды",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-eposy-i-legendy.png"
+  },
+  "name-эхо24": {
+    "file": "5f420e27736045f1d54b.png",
+    "name": "Эхо 24",
+    "source": "https://ngrch.github.io/iptv/logos/ekho-24-sverdlovskaya-oblast.png"
+  },
+  "name-юрганкоми": {
+    "file": "43712f13b9e9a765ef31.png",
+    "name": "Юрган Коми",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-yurgan-komi.png"
+  },
+  "name-ютвчувашия": {
+    "file": "be76fa204471de9b955a.png",
+    "name": "ЮТВ — Чувашия",
+    "source": "https://ngrch.github.io/iptv/logos/yutv-chuvashiya.png"
+  },
+  "name-ямал": {
+    "file": "3132941602f8d8410400.png",
+    "name": "Ямал",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-yamal.png"
+  },
+  "name-японское": {
+    "file": "9884d21d3dc5a6ceae93.png",
+    "name": "Японское",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-yaponskoe.png"
+  },
+  "nano-tv": {
+    "file": "847ad7c8eac261a4f9fa.png",
+    "name": "Nano Нано",
+    "source": "https://ngrch.github.io/iptv/logos/nano-nano.png"
+  },
+  "nash-dom": {
+    "file": "fe26355a534a6a91d953.png",
+    "name": "Наш дом",
+    "source": "https://ngrch.github.io/iptv/logos/nash-dom-11-kanal-penza.png"
+  },
+  "neizvestnaya-rosia": {
+    "file": "7987f0574086286be9d7.png",
+    "name": "Неизвестная Россия",
+    "source": "https://ngrch.github.io/iptv/logos/neizvestnaya-rossiya.png"
+  },
+  "niki-junior": {
+    "file": "1ec8d67e19c9ff828554.png",
+    "name": "Niki Junior",
+    "source": "https://abc.doas.top/picons/niki-junior.png"
+  },
+  "nn-24": {
+    "file": "488fc65ad30cabdac92b.png",
+    "name": "Нижний новгород 24",
+    "source": "https://ngrch.github.io/iptv/logos/nizhniy-novgorod-24-nizhniy-novgorod.png"
+  },
+  "nntv": {
+    "file": "d908156fbc3ff6aeb988.png",
+    "name": "ННТВ",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-nntv.png"
+  },
+  "ntm": {
+    "file": "4963841fe0af61da1b8a.png",
+    "name": "НТМ — Мордовия",
+    "source": "https://ngrch.github.io/iptv/logos/ntm-mordoviya.png"
+  },
+  "ntrk-ingushetia": {
+    "file": "8ab54a9af7d980b00083.png",
+    "name": "Магас",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-magas.png"
+  },
+  "nts-irkutsk": {
+    "file": "d329c6f3b148c55fe421.png",
+    "name": "НТС Иркутск",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-nts-irkutsk.png"
+  },
+  "nts-sevastopol": {
+    "file": "02d4024296ac4c25818f.png",
+    "name": "НТС — Севастополь",
+    "source": "https://ngrch.github.io/iptv/logos/nts-sevastopol.png"
+  },
+  "ntv": {
+    "file": "cae2a0bbc1f4029cc4f6.png",
+    "name": "НТВ",
+    "source": "https://ngrch.github.io/iptv/logos/ntv.png"
+  },
+  "ntv-mir": {
+    "file": "1146d9f57d9cc4c94983.png",
+    "name": "НТВ Мир",
+    "source": "https://ngrch.github.io/iptv/logos/ntv-mir.png"
+  },
+  "ntv-xit": {
+    "file": "363b49af75535d826027.png",
+    "name": "НТВ Хит",
+    "source": "https://ngrch.github.io/iptv/logos/ntv_hit.png"
+  },
+  "obkom": {
+    "file": "b9ee281893ef5dc15862.png",
+    "name": "Обком",
+    "source": "https://ngrch.github.io/iptv/logos/obkom-omsk.png"
+  },
+  "omsk-tv": {
+    "file": "1a42efbb1f4694ecb22c.png",
+    "name": "Омск ТВ",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-omsk-tv.png"
+  },
+  "osetia-iryston": {
+    "file": "01a23052cb51b786f061.png",
+    "name": "Осетия Ирыстон",
+    "source": "https://ngrch.github.io/iptv/logos/osetiya-iryston-vladikavkaz.png"
+  },
+  "osh-tv-kg": {
+    "file": "050649cf09ad0af730fe.png",
+    "name": "ОшТВ",
+    "source": "https://ngrch.github.io/iptv/logos/oshtv-kyrgyzstan.png"
+  },
+  "otkryty-mir": {
+    "file": "8e404ecb1774c7bf48f7.png",
+    "name": "Открытый мир",
+    "source": "https://ngrch.github.io/iptv/logos/otkrytyy-mir.png"
+  },
+  "otr": {
+    "file": "6c4e9b6c7489a7546973.png",
+    "name": "ОТР",
+    "source": "https://ngrch.github.io/iptv/logos/otr.png"
+  },
+  "otv-primorie": {
+    "file": "34dda56b0821e1da60e3.png",
+    "name": "ОТВ Приморье",
+    "source": "https://ngrch.github.io/iptv/logos/otv-primore-primorskiy-kray.png"
+  },
+  "oxota-i-rybalka": {
+    "file": "417ba79f530b12799694.png",
+    "name": "Охота и рыбалка",
+    "source": "https://ngrch.github.io/iptv/logos/okhota-i-rybalka.png"
+  },
+  "pervy": {
+    "file": "476dfb00398cfd9bd9b2.png",
+    "name": "Первый",
+    "source": "https://ngrch.github.io/iptv/logos/perviy.png"
+  },
+  "pervy-pskovsky": {
+    "file": "e40ea89b38928d509a88.png",
+    "name": "Первый Псковский",
+    "source": "https://ngrch.github.io/iptv/logos/pervyy-pskovskiy-pskovskaya-oblast.png"
+  },
+  "pervy-rostovsky": {
+    "file": "69ed554bdf6c321ddbdc.png",
+    "name": "Первый Ростовский",
+    "source": "https://ngrch.github.io/iptv/logos/pervyy-rostovskiy-rostov-na-donu.png"
+  },
+  "pervy-yaroslavsky": {
+    "file": "35c725a26744fd372f88.png",
+    "name": "Первый Ярославский",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-pervyy-yaroslavskiy.png"
+  },
+  "pes-ua": {
+    "file": "e661088e804c6a180aee.png",
+    "name": "Пёс",
+    "source": "https://cdn2-static.ntv.ru/home/promo/24740/pes_llive.jpg"
+  },
+  "piatnica": {
+    "file": "f4b586d968435cccf1d5.png",
+    "name": "Пятница",
+    "source": "https://ngrch.github.io/iptv/logos/pyatnica.png"
+  },
+  "pobeda": {
+    "file": "145afbf35ac8be9712ba.png",
+    "name": "Победа",
+    "source": "https://ngrch.github.io/iptv/logos/pobeda.png"
+  },
+  "prima": {
+    "file": "51365d01e295763226b9.png",
+    "name": "Прима",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-prima.png"
+  },
+  "prnk-tv": {
+    "file": "b26266f53e71eb709390.png",
+    "name": "ПРНК",
+    "source": "https://ngrch.github.io/iptv/logos/prnk.png"
+  },
+  "pro-business": {
+    "file": "f001b324a4dfe81bc3ea.png",
+    "name": "Про бизнес",
+    "source": "https://ngrch.github.io/iptv/logos/pro-biznes.png"
+  },
+  "pro-zhizn": {
+    "file": "245d68f44f30a02d6f05.png",
+    "name": "Про жизнь",
+    "source": "https://ngrch.github.io/iptv/logos/pro-zhizn-kemerovskaya-oblast.png"
+  },
+  "prodvizhenie": {
+    "file": "a770d051c02ff7012d70.png",
+    "name": "Продвижение",
+    "source": "https://ngrch.github.io/iptv/logos/prodvizhenie.png"
+  },
+  "prosveschenie": {
+    "file": "8ce354234332f3882e66.png",
+    "name": "Просвещение",
+    "source": "https://ngrch.github.io/iptv/logos/prosveshchenie.png"
+  },
+  "radost-moya": {
+    "file": "4e3623b3aefc94ad2dea.png",
+    "name": "Радость моя",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-radost-moya.png"
+  },
+  "rentv": {
+    "file": "198fe8ebb9d75ff74b6b.png",
+    "name": "РЕН ТВ",
+    "source": "https://ngrch.github.io/iptv/logos/ren_tv.png"
+  },
+  "rentv-istoki": {
+    "file": "39a2557c1e7350354b9a.png",
+    "name": "Истоки",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-istoki.png"
+  },
+  "retro-tv": {
+    "file": "e441b8d3bab105c6a72b.png",
+    "name": "Ретро",
+    "source": "https://ngrch.github.io/iptv/logos/antenna-retro.png"
+  },
+  "rgvk-dagestan": {
+    "file": "62250c8a949609da5e2c.png",
+    "name": "РГВК Дагестан",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-rgvk-dagestan.png"
+  },
+  "rossia-24": {
+    "file": "27c454a528786bc0088c.png",
+    "name": "Россия 24",
+    "source": "https://ngrch.github.io/iptv/logos/rossiya_24.png"
+  },
+  "rossia1": {
+    "file": "7f50ce6c007afed3f5b0.png",
+    "name": "Россия 1",
+    "source": "https://ngrch.github.io/iptv/logos/rossiya_1.png"
+  },
+  "rt-news": {
+    "file": "753058853b32ded7950e.png",
+    "name": "RT News",
+    "source": "https://ngrch.github.io/iptv/logos/rt-news.png"
+  },
+  "rzhd-tv": {
+    "file": "68376d76c876c0b9056f.png",
+    "name": "РЖД",
+    "source": "https://ngrch.github.io/iptv/logos/rzhd.png"
+  },
+  "s1-surgut": {
+    "file": "f96e9fcdd4b1f657423f.png",
+    "name": "С1 — Сургут",
+    "source": "https://ngrch.github.io/iptv/logos/s1-surgut.png"
+  },
+  "salam": {
+    "file": "0582bd2c13fff71d7f40.png",
+    "name": "Салям",
+    "source": "https://ngrch.github.io/iptv/logos/salyam-bashkortostan.png"
+  },
+  "samara24": {
+    "file": "9cb84f3ae37fe5ccb9ea.png",
+    "name": "Самара 24",
+    "source": "https://ngrch.github.io/iptv/logos/samara-24-samarskaya-oblast.png"
+  },
+  "samotlor-nv": {
+    "file": "4c70e2fc8d9d45a4e578.png",
+    "name": "Самотлор Нижневартовск",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-samotlor-nizhnevartovsk.png"
+  },
+  "sankt-peterburg": {
+    "file": "742bff2c93580e3d4061.png",
+    "name": "Санкт-Петербург",
+    "source": "https://ngrch.github.io/iptv/logos/sankt-peterburg.png"
+  },
+  "saratov-24": {
+    "file": "bfa1600ba245d5b3d428.png",
+    "name": "Саратов 24",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-saratov-24.png"
+  },
+  "sarov-24": {
+    "file": "91c78fec9cf7561b75fa.png",
+    "name": "Саров 24",
+    "source": "https://ngrch.github.io/iptv/logos/sarov-24-nizhegorodskaya-oblast.png"
+  },
+  "saxa": {
+    "file": "b47dd8b39dfd8659db27.png",
+    "name": "НВК Саха",
+    "source": "https://ngrch.github.io/iptv/logos/nvk-sakha-yakutiya.png"
+  },
+  "sever": {
+    "file": "da2024b8487147150442.png",
+    "name": "Север",
+    "source": "https://ngrch.github.io/iptv/logos/sever-nenetskiy-ao.png"
+  },
+  "sibir24": {
+    "file": "de2920bcbbb88441224b.png",
+    "name": "Сибирь 24",
+    "source": "https://abc.doas.top/picons/sibir24.png"
+  },
+  "simfer24": {
+    "file": "819b0fd1a8c1b2f51171.png",
+    "name": "Симферополь 24",
+    "source": "https://ngrch.github.io/iptv/logos/simferopol-24-krym.png"
+  },
+  "smotrim-100-detskoe": {
+    "file": "e71014858404aaf7544f.png",
+    "name": "Смотрим 100% Детское",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-100-procent-detskoe.png"
+  },
+  "smotrim-100-fakty": {
+    "file": "ae2f7680483dcefa6143.png",
+    "name": "Смотрим 100% Факты",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-100-procent-fakty.png"
+  },
+  "smotrim-100-gorkogo": {
+    "file": "eb1b7625174fa72d9381.png",
+    "name": "Смотрим 100% Горького",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-100-procent-gorkogo.png"
+  },
+  "smotrim-100-k-odnomu": {
+    "file": "0eabc66b138ea28f71ef.png",
+    "name": "Смотрим 100% К одному",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-100-procent-k-odnomu.png"
+  },
+  "smotrim-100-klassika": {
+    "file": "0594c90470f01aa7a681.png",
+    "name": "Смотрим 100% Классика",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-100-procent-klassika.png"
+  },
+  "smotrim-100-lubov": {
+    "file": "888bd74a49d165b99936.png",
+    "name": "Смотрим 100% Любовь",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-100-procent-lyubov.png"
+  },
+  "smotrim-100-muzhskoe": {
+    "file": "fd4ddff311d477e7612a.png",
+    "name": "Смотрим 100% Мужское",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-100-procent-muzhskoe.png"
+  },
+  "smotrim-100-prazdnik": {
+    "file": "ca82378c56fa4960453e.png",
+    "name": "Смотрим 100% Праздник",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-100-procent-prazdnik.png"
+  },
+  "smotrim-100-serial": {
+    "file": "e9477c4bd8f53c90c51a.png",
+    "name": "Смотрим 100% Сериал",
+    "source": "https://cdn.smotrim.ru/photobank/prod/small/157/380/60.jpg"
+  },
+  "smotrim-100-talkshow": {
+    "file": "4bec66e0aaae9984a53b.png",
+    "name": "Смотрим 100% Ток-шоу",
+    "source": "https://ngrch.github.io/iptv/logos/kinozal-100-procent-tok-shou.png"
+  },
+  "sochi24": {
+    "file": "4928f6d22ba72deeb9a6.png",
+    "name": "Сочи 24",
+    "source": "https://ngrch.github.io/iptv/logos/sochi-24-krasnodarskiy-kray.png"
+  },
+  "sojuzny": {
+    "file": "e566cf3ba3259a87ddaa.png",
+    "name": "Союзный",
+    "source": "https://ngrch.github.io/iptv/logos/soyuznyy.png"
+  },
+  "solnce": {
+    "file": "cd69fe5fbc853c80b6c0.png",
+    "name": "Солнце",
+    "source": "https://ngrch.github.io/iptv/logos/solnce.png"
+  },
+  "solovjinypomiot": {
+    "file": "950fdf7bd21aa52b9b93.png",
+    "name": "Соловьёв Live",
+    "source": "https://images.iptv.rt.ru/images/d7efm08mifeaf9jacb30.png"
+  },
+  "soyuz": {
+    "file": "46f29fb959f06814d4e2.png",
+    "name": "Союз",
+    "source": "https://ngrch.github.io/iptv/logos/soyuz.png"
+  },
+  "spas": {
+    "file": "e96f7b7bbc419129b75c.png",
+    "name": "Спас",
+    "source": "https://ngrch.github.io/iptv/logos/spas.png"
+  },
+  "sreda": {
+    "file": "d15e57e323f19e31fc4e.png",
+    "name": "Среда",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-sreda.png"
+  },
+  "stb-ua": {
+    "file": "8688433fd51d82b995ff.png",
+    "name": "СТБ",
+    "source": "https://abc.doas.top/picons/stb-ua.png"
+  },
+  "sts": {
+    "file": "1e529d2f1ea4b7250d93.png",
+    "name": "СТС",
+    "source": "https://ngrch.github.io/iptv/logos/sts.png"
+  },
+  "sts-love": {
+    "file": "3e771f19b3a295232011.png",
+    "name": "СТС Love",
+    "source": "https://ngrch.github.io/iptv/logos/sts_love.png"
+  },
+  "stv-by": {
+    "file": "fe0eba3ee80e9d5bf2aa.png",
+    "name": "СТВ — Беларусь",
+    "source": "https://ngrch.github.io/iptv/logos/stv-belarus.png"
+  },
+  "super": {
+    "file": "73d1b1b1bc1dabfb97f2.png",
+    "name": "Суббота",
+    "source": "https://ngrch.github.io/iptv/logos/subbota.png"
+  },
+  "surgut-24": {
+    "file": "53f551b42f91c5bf5038.png",
+    "name": "Сургут 24",
+    "source": "https://ngrch.github.io/iptv/logos/surgut-24-surgut.png"
+  },
+  "tamyr": {
+    "file": "17d1c82a5064f1724d4c.png",
+    "name": "Тамыр",
+    "source": "https://ngrch.github.io/iptv/logos/tamyr-bashkortostan.png"
+  },
+  "tavria": {
+    "file": "2e36dd3fc5519f5a733d.png",
+    "name": "Таврия",
+    "source": "https://ngrch.github.io/iptv/logos/tavriya-khersonskaya-oblast.png"
+  },
+  "tayna": {
+    "file": "13916718aafdacb89d85.png",
+    "name": "Тайна",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-tayna.png"
+  },
+  "telemiks": {
+    "file": "f8a6f178e26185891d01.png",
+    "name": "Телемикс",
+    "source": "https://ngrch.github.io/iptv/logos/telemiks-primorskiy-kray.png"
+  },
+  "the-explorers": {
+    "file": "401af5dd829a17ed71e8.png",
+    "name": "The Explorers",
+    "source": "https://www.oreol.tv/img/news/Logo_The_Explorers_Bleu.png"
+  },
+  "tnt": {
+    "file": "48b2769a272c373b8989.png",
+    "name": "ТНТ",
+    "source": "https://ngrch.github.io/iptv/logos/tnt.png"
+  },
+  "tnt4": {
+    "file": "e43fac427d44e4960ee0.png",
+    "name": "ТНТ4",
+    "source": "https://ngrch.github.io/iptv/logos/tnt4.png"
+  },
+  "tnv": {
+    "file": "d8d8a587707c065eea18.png",
+    "name": "ТНВ — Татарстан",
+    "source": "https://ngrch.github.io/iptv/logos/tnv-tatarstan.png"
+  },
+  "tnv-planeta": {
+    "file": "40c8eeaf1d4c9c36ece6.png",
+    "name": "ТНВ Планета",
+    "source": "https://ngrch.github.io/iptv/logos/tnv-planeta-tatarstan.png"
+  },
+  "tolk": {
+    "file": "802273c2423e42a59b3d.png",
+    "name": "Толк",
+    "source": "https://ngrch.github.io/iptv/logos/tolk.png"
+  },
+  "tolyatti24": {
+    "file": "a53d1171ca764aa9898e.png",
+    "name": "Тольятти 24",
+    "source": "https://ngrch.github.io/iptv/logos/tolyatti-24-samarskaya-oblast.png"
+  },
+  "tooku": {
+    "file": "9390ca3ffb45efd0b268.png",
+    "name": "Тооку",
+    "source": "https://ngrch.github.io/iptv/logos/tooku.png"
+  },
+  "tri-angela": {
+    "file": "ff000b8714a8abdd0c60.png",
+    "name": "Три Ангела",
+    "source": "https://ngrch.github.io/iptv/logos/tri-angela.png"
+  },
+  "trk-ryazan": {
+    "file": "d6a940d670197eb2226f.png",
+    "name": "ТКР — Рязань",
+    "source": "https://ngrch.github.io/iptv/logos/tkr-ryazan.png"
+  },
+  "tugan-tel": {
+    "file": "b3f5b76b9ee54196bc8f.png",
+    "name": "Туган Тел",
+    "source": "https://ngrch.github.io/iptv/logos/tugan-tel-bashkortostan.png"
+  },
+  "tumenskoe-vremia": {
+    "file": "7b85c08984ff8c18ee44.png",
+    "name": "Тюменское время",
+    "source": "https://ngrch.github.io/iptv/logos/tyumenskoe-vremya-tyumen.png"
+  },
+  "tv-guberniya": {
+    "file": "a98689dffce856127a90.png",
+    "name": "TV Губерния",
+    "source": "https://ngrch.github.io/iptv/logos/tv-guberniya-voronezh.png"
+  },
+  "tv1000": {
+    "file": "e125b5c4242f5464e2e3.png",
+    "name": "Viju TV1000",
+    "source": "https://ngrch.github.io/iptv/logos/viju_tv1000.png"
+  },
+  "tv1000-action": {
+    "file": "e64410b0e4713a6e987a.png",
+    "name": "Viju TV1000 Action",
+    "source": "https://ngrch.github.io/iptv/logos/viju_action.png"
+  },
+  "tv1000-russkoe-kino": {
+    "file": "6f7a000abc1cd8dcdc62.png",
+    "name": "Viju TV1000 Русское",
+    "source": "https://ngrch.github.io/iptv/logos/viju_russkoe.png"
+  },
+  "tv3-ru": {
+    "file": "aef96eeb7443ba621766.png",
+    "name": "ТВ3",
+    "source": "https://ngrch.github.io/iptv/logos/tv3.png"
+  },
+  "tvcentr": {
+    "file": "87dd030ffa859af8f9c8.png",
+    "name": "ТВ Центр",
+    "source": "https://ngrch.github.io/iptv/logos/tv_tsentr.png"
+  },
+  "tvk-krasnoyarsk": {
+    "file": "7060a620b7b3fd128397.png",
+    "name": "ТВК — Красноярск",
+    "source": "https://ngrch.github.io/iptv/logos/tvk-krasnoyarsk.png"
+  },
+  "utrk-kg": {
+    "file": "5fc5d2fee6ea49a88218.png",
+    "name": "УТРК",
+    "source": "https://i.ibb.co/VJ7cPRH/Xp5clCA.png"
+  },
+  "vetta24": {
+    "file": "08f376648f73484b6fbd.png",
+    "name": "Ветта 24",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-vetta-24.png"
+  },
+  "viasat-history": {
+    "file": "ec82e027f91ecddbc91c.png",
+    "name": "Viju History",
+    "source": "https://ngrch.github.io/iptv/logos/viju_history.png"
+  },
+  "viasat-nature": {
+    "file": "46041884737087e17688.png",
+    "name": "Viju Nature",
+    "source": "https://ngrch.github.io/iptv/logos/viju_nature.png"
+  },
+  "vkus": {
+    "file": "3f4d0dfef494a11736d1.png",
+    "name": "Вкус",
+    "source": "https://www.cableman.ru/sites/default/files/logo%20%287%29%20%281%29.png"
+  },
+  "vmeste-rf": {
+    "file": "34ffa4b708fad7f9859b.png",
+    "name": "Вместе РФ",
+    "source": "https://ngrch.github.io/iptv/logos/vmeste-rf.png"
+  },
+  "voleybol": {
+    "file": "d1fd37ed1099f90f7c32.png",
+    "name": "Волейбол",
+    "source": "https://ngrch.github.io/iptv/logos/voleybol.png"
+  },
+  "volgograd-24": {
+    "file": "a427d81cccf219539721.png",
+    "name": "Волгоград 24",
+    "source": "https://ngrch.github.io/iptv/logos/volgograd-24-volgogradskaya-oblast.png"
+  },
+  "vostok-24": {
+    "file": "62186bf4a92d00db717f.png",
+    "name": "Восток 24",
+    "source": "https://ngrch.github.io/iptv/logos/vostok-24-vladivostok.png"
+  },
+  "vremia-n": {
+    "file": "1d4ad65246bc80a6aed0.png",
+    "name": "Волга 24",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-volga-24.png"
+  },
+  "vsia-ufa": {
+    "file": "fe4d03b7e8d05e1ae9ca.png",
+    "name": "Вся Уфа",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-vsya-ufa.png"
+  },
+  "yakutia24": {
+    "file": "47de534af04ef2098556.png",
+    "name": "Якутия 24",
+    "source": "https://ngrch.github.io/iptv/logos/yakutiya-24-yakutiya.png"
+  },
+  "yu": {
+    "file": "5109f6dc636d70687d8b.png",
+    "name": "Ю",
+    "source": "https://ngrch.github.io/iptv/logos/you.png"
+  },
+  "yugra": {
+    "file": "6afa7f6bb03764591d36.png",
+    "name": "Югра",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-yugra.png"
+  },
+  "zagorodnaya-zhizn": {
+    "file": "37159f92af3aef2a2695.png",
+    "name": "Загородная жизнь",
+    "source": "https://ngrch.github.io/iptv/logos/zagorodnaya-zhizn.png"
+  },
+  "zagorodny": {
+    "file": "283151e931f56b6e0e4a.png",
+    "name": "Загородный",
+    "source": "https://ngrch.github.io/iptv/logos/rutube-zagorodnyy.png"
+  },
+  "zvezda": {
+    "file": "32e905e3121d897049c6.png",
+    "name": "Звезда",
+    "source": "https://ngrch.github.io/iptv/logos/zvezda.png"
+  },
+  "zvezda-plus": {
+    "file": "6b20854b26f0e61dde8f.png",
+    "name": "Звезда Плюс",
+    "source": "https://ngrch.github.io/iptv/logos/zvezda.png"
+  }
+}
