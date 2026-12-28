@@ -86,6 +86,18 @@ class RecoveryTests(unittest.TestCase):
         self.assertFalse(full.excluded_channel('Союзный', 'Новостные'))
         self.assertFalse(full.excluded_channel('Союзмультфильмы', 'Детские'))
 
+    def test_music_manifest_checks_video_without_reading_segments(self):
+        master = 'https://example.com/master.m3u8'
+        with patch.object(full, 'read_manifest', side_effect=[
+            '#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=2000000,RESOLUTION=1280x720\nvideo.m3u8',
+            '#EXTM3U\n#EXTINF:4,\nsegment.ts',
+        ]) as read:
+            self.assertEqual(full.check_music_manifest(master), (720, 1280, 'hls-manifest'))
+            self.assertEqual([call.args[0] for call in read.call_args_list],
+                             [master, 'https://example.com/video.m3u8'])
+        self.assertTrue(full.is_radio('Hit FM', 'Music'))
+        self.assertFalse(full.is_radio('Шансон ТВ', 'Music'))
+
     def test_missing_match(self):
         candidate = dict(self.rows)
         del candidate['match-tv']

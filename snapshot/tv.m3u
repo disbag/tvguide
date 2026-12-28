@@ -445,6 +445,18 @@ http://31.43.48.248:7000/ch8/video.m3u8
 http://iptv.prosto.tv:7000/ch72/video.m3u8
 #EXTINF:-1 tvg-id="stb-ua" tvg-logo="https://disbag.github.io/tvguide/logos/8688433fd51d82b995ff.png" group-title="Украинские",СТБ
 http://31.43.48.248:7000/ch4/video.m3u8
+#EXTINF:-1 tvg-id="muztv" tvg-logo="https://disbag.github.io/tvguide/logos/273e219ba7dbbb463f26.png" group-title="Музыкальные",Муз ТВ
+http://185.121.1.163:8083/MUZTV/index.m3u8
+#EXTINF:-1 tvg-id="baby-time" tvg-logo="https://disbag.github.io/tvguide/logos/66108272acbac16d619b.png" group-title="Музыкальные",Baby Time
+http://178.134.1.158:8081/babytime/index.m3u8
+#EXTINF:-1 tvg-id="bridge-tv-rock" tvg-logo="https://disbag.github.io/tvguide/logos/b670e4baf528bfa3a52f.png" group-title="Музыкальные",BRIDGE Rock
+http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
+#EXTINF:-1 tvg-id="tnt-music" tvg-logo="https://disbag.github.io/tvguide/logos/9a9971ebb5c19c24e4cf.png" group-title="Музыкальные",ТНТ Music
+http://185.121.1.163:8083/THTMusic/index.m3u8
+#EXTINF:-1 tvg-id="maydan" tvg-logo="https://disbag.github.io/tvguide/logos/94f06786fef44fc52d1a.png" group-title="Музыкальные",Майдан
+https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="viva-rus" tvg-logo="https://disbag.github.io/tvguide/logos/f71e343f4e3cc9439feb.png" group-title="Музыкальные",VIVA Russia
+https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
 #EXTINF:-1 tvg-id="name-chassepeche" tvg-logo="https://i.imgur.com/ZIS2ZQ1.png" group-title="Активный отдых",Chasse & Peche
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="name-nashatema" tvg-logo="https://i.imgur.com/67ZVDKW.png" group-title="Активный отдых",Nasha Tema
@@ -1045,8 +1057,6 @@ http://31.131.139.253:9002/oplot_hd/index.m3u8
 https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8
 #EXTINF:-1 tvg-id="name-tolk" tvg-logo="https://i.imgur.com/l7JZ79P.png" group-title="Новостные",Tolk
 http://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="name-vestifm" tvg-logo="https://i.imgur.com/ZBHqSZj.png" group-title="Новостные",Vesti FM
-https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
 #EXTINF:-1 tvg-id="name-осн" tvg-logo="https://disbag.github.io/tvguide/logos/e00a534319d54ad2aea3.png" group-title="Новостные",ОСН
 https://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
 #EXTINF:-1 tvg-id="name-россияртр" tvg-logo="https://disbag.github.io/tvguide/logos/1e7245305e432a254107.png" group-title="Новостные",Россия РТР
@@ -1279,3 +1289,9 @@ https://jmp2.uk/rok-ac0caef9123a35df3b884b139340a597.m3u8
 https://stitch.teletarget.ru/vintera/motodrive/index.m3u8
 #EXTINF:-1 tvg-id="name-спорт" tvg-logo="https://i.imgur.com/ORCu0w0.png" group-title="Спортивные",Спорт
 http://live-3.otcnet.ru/sportivny/index.m3u8
+#EXTINF:-1 tvg-id="name-bridge" tvg-logo="https://disbag.github.io/tvguide/logos/c652513d4ab12c713f46.png" group-title="Музыкальные",BRIDGE
+http://178.134.1.158:8081/BRIDGE/index.m3u8
+#EXTINF:-1 tvg-id="name-рутв" tvg-logo="https://disbag.github.io/tvguide/logos/9b3f9c74cf03703f7277.png" group-title="Музыкальные",РУ.ТВ
+https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
+#EXTINF:-1 tvg-id="name-шансонтв" tvg-logo="https://disbag.github.io/tvguide/logos/f728baa01f0fbbdbcfa3.png" group-title="Музыкальные",Шансон ТВ
+http://catchup.videoline.ru/shanson/index.m3u8

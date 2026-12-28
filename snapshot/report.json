@@ -3,10 +3,10 @@
   "stats": {
     "checked": 1526,
     "working": 848,
-    "channels": 640,
-    "epg": 223,
-    "reserves": 109,
-    "with_reserves": 89
+    "channels": 648,
+    "epg": 229,
+    "reserves": 111,
+    "with_reserves": 91
   },
   "channels": {
     "pervy": {
@@ -4943,6 +4943,112 @@
       "sources": [
         "boxer",
         "snapshot"
+      ],
+      "reserves": []
+    },
+    "muztv": {
+      "name": "Муз ТВ",
+      "group": "Музыкальные",
+      "epg": true,
+      "selected": "http://185.121.1.163:8083/MUZTV/index.m3u8",
+      "quality": [
+        576,
+        1024,
+        "hls-manifest"
+      ],
+      "logo": "https://disbag.github.io/tvguide/logos/273e219ba7dbbb463f26.png",
+      "sources": [
+        "atlas"
+      ],
+      "reserves": []
+    },
+    "baby-time": {
+      "name": "Baby Time",
+      "group": "Музыкальные",
+      "epg": true,
+      "selected": "http://178.134.1.158:8081/babytime/index.m3u8",
+      "quality": [
+        576,
+        1024,
+        "hls-manifest"
+      ],
+      "logo": "https://disbag.github.io/tvguide/logos/66108272acbac16d619b.png",
+      "sources": [
+        "atlas",
+        "iptv-org",
+        "rus"
+      ],
+      "reserves": []
+    },
+    "bridge-tv-rock": {
+      "name": "BRIDGE Rock",
+      "group": "Музыкальные",
+      "epg": true,
+      "selected": "http://178.134.1.158:8081/BRIDGEROCK/index.m3u8",
+      "quality": [
+        576,
+        1024,
+        "hls-manifest"
+      ],
+      "logo": "https://disbag.github.io/tvguide/logos/b670e4baf528bfa3a52f.png",
+      "sources": [
+        "atlas",
+        "iptv-org",
+        "rus"
+      ],
+      "reserves": []
+    },
+    "tnt-music": {
+      "name": "ТНТ Music",
+      "group": "Музыкальные",
+      "epg": true,
+      "selected": "http://185.121.1.163:8083/THTMusic/index.m3u8",
+      "quality": [
+        576,
+        1024,
+        "hls-manifest"
+      ],
+      "logo": "https://disbag.github.io/tvguide/logos/9a9971ebb5c19c24e4cf.png",
+      "sources": [
+        "atlas",
+        "iptv-org",
+        "rus"
+      ],
+      "reserves": []
+    },
+    "maydan": {
+      "name": "Майдан",
+      "group": "Музыкальные",
+      "epg": true,
+      "selected": "https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8",
+      "quality": [
+        720,
+        1280,
+        "hls-manifest"
+      ],
+      "logo": "https://disbag.github.io/tvguide/logos/94f06786fef44fc52d1a.png",
+      "sources": [
+        "atlas",
+        "iptv-org",
+        "rus"
+      ],
+      "reserves": []
+    },
+    "viva-rus": {
+      "name": "VIVA Russia",
+      "group": "Музыкальные",
+      "epg": true,
+      "selected": "https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8",
+      "quality": [
+        1080,
+        1920,
+        "hls-manifest"
+      ],
+      "logo": "https://disbag.github.io/tvguide/logos/f71e343f4e3cc9439feb.png",
+      "sources": [
+        "atlas",
+        "iptv-org",
+        "rus"
       ],
       "reserves": []
     },
@@ -10379,25 +10485,6 @@
       ],
       "reserves": []
     },
-    "name-vestifm": {
-      "name": "Vesti FM",
-      "group": "Новостные",
-      "epg": false,
-      "selected": "https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8",
-      "logo": "https://i.imgur.com/ZBHqSZj.png",
-      "quality": [
-        720,
-        1280,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "iptv-org",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
     "name-осн": {
       "name": "ОСН",
       "group": "Новостные",
@@ -12658,6 +12745,82 @@
         "snapshot"
       ],
       "reserves": []
+    },
+    "name-bridge": {
+      "name": "BRIDGE",
+      "group": "Музыкальные",
+      "epg": false,
+      "selected": "http://178.134.1.158:8081/BRIDGE/index.m3u8",
+      "quality": [
+        576,
+        1024,
+        "hls-manifest"
+      ],
+      "logo": "https://disbag.github.io/tvguide/logos/c652513d4ab12c713f46.png",
+      "sources": [
+        "atlas"
+      ],
+      "reserves": []
+    },
+    "name-рутв": {
+      "name": "РУ.ТВ",
+      "group": "Музыкальные",
+      "epg": false,
+      "selected": "https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https",
+      "quality": [
+        1080,
+        1920,
+        "hls-manifest"
+      ],
+      "logo": "https://disbag.github.io/tvguide/logos/9b3f9c74cf03703f7277.png",
+      "sources": [
+        "atlas",
+        "iptv-org",
+        "rus"
+      ],
+      "reserves": [
+        {
+          "url": "http://185.121.1.163:8083/RuTV/index.m3u8",
+          "quality": [
+            1080,
+            1920,
+            "hls-manifest"
+          ],
+          "sources": [
+            "atlas"
+          ]
+        }
+      ]
+    },
+    "name-шансонтв": {
+      "name": "Шансон ТВ",
+      "group": "Музыкальные",
+      "epg": false,
+      "selected": "http://catchup.videoline.ru/shanson/index.m3u8",
+      "quality": [
+        576,
+        1024,
+        "hls-manifest"
+      ],
+      "logo": "https://disbag.github.io/tvguide/logos/f728baa01f0fbbdbcfa3.png",
+      "sources": [
+        "atlas",
+        "iptv-org",
+        "rus"
+      ],
+      "reserves": [
+        {
+          "url": "https://hls-shansontv.cdnvideo.ru/shansontv/smil:shansontv.smil/playlist.m3u8",
+          "quality": [
+            512,
+            640,
+            "hls-manifest"
+          ],
+          "sources": [
+            "atlas"
+          ]
+        }
+      ]
     }
   },
   "missing_logos": [
@@ -12665,5 +12828,6 @@
     "kinoteatr-uz",
     "name-ntv",
     "name-mma"
-  ]
+  ],
+  "music_manifest_utc": "2026-12-28T12:18:35.946588+00:00"
 }

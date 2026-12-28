@@ -137,19 +137,73 @@ def filter_channels(rows):
             and row[0].get('tvg-id', '').partition('@')[0] not in excluded_ids]
 
 
-def candidates(rows):
-    music={s.url for a,n,g,s in rows if MUSIC.search(' '.join([n,g,a.get('tvg-id','')]))}
-    return sorted({s.url for a,n,g,s in rows if s.url not in music and allowed(s.url)})
+def is_radio(name, group, channel_id=''):
+    tags = {tag.strip().casefold() for tag in group.split(';')}
+    return bool(tags & {'radio', 'радио', 'радиостанции'}) or bool(
+        re.search(r'\bradio|\bрадио|vestifm|europaplusfm|hit[ -]?fm|страна[ -]?fm|strana[ -]?fm', f'{name} {channel_id}', re.I)
+    )
 
-def check(u):
+
+def music_urls(rows):
+    return {stream.url for attrs, name, group, stream in rows
+            if MUSIC.search(' '.join([name, group, attrs.get('tvg-id', '')]))
+            and norm(name) not in {'мтвволгоград', 'mtvvolgograd'}}
+
+
+def candidates(rows):
+    radio = {stream.url for attrs, name, group, stream in rows
+             if is_radio(name, group, attrs.get('tvg-id', ''))}
+    mislabeled = {stream.url for _, name, _, stream in rows
+                  if norm(name) == 'bridge' and '/rt_doc/' in urlsplit(stream.url).path.casefold()}
+    return sorted({stream.url for _, _, _, stream in rows
+                   if stream.url not in radio | mislabeled and allowed(stream.url)})
+
+
+def read_manifest(url):
+    from urllib.request import urlopen
+    with urlopen(url, timeout=8) as response:
+        content_type = response.headers.get_content_type()
+        if 'mpegurl' not in content_type and content_type != 'text/plain' and not (
+                content_type == 'application/octet-stream' and urlsplit(url).path.endswith('.m3u8')):
+            return ''
+        return response.read(256 << 10).decode('utf-8-sig')
+
+
+def check_music_manifest(url):
+    from urllib.parse import urljoin
+    manifest = read_manifest(url)
+    if not manifest.startswith('#EXTM3U'):
+        return None
+    lines = manifest.splitlines()
+    variants = []
+    for line, address in zip(lines, lines[1:]):
+        if not line.startswith('#EXT-X-STREAM-INF:') or address.startswith('#') or not address:
+            continue
+        size = re.search(r'RESOLUTION=(\d+)x(\d+)', line)
+        if size:
+            width, height = map(int, size.groups())
+            variants.append((height, width, urljoin(url, address)))
+    for height, width, address in sorted(variants, reverse=True)[:2]:
+        if not allowed(address):
+            continue
+        try:
+            media = read_manifest(address)
+        except DATA_ERRORS:
+            continue
+        if media.startswith('#EXTM3U') and '#EXTINF:' in media and '#EXT-X-ENDLIST' not in media:
+            return height, width, 'hls-manifest'
+    return None
+
+
+def check(u, music=False):
     start=time.monotonic()
     try:
-        q=b.probe(b.Stream(u,'full'),FF)
-    except (OSError, ValueError):
+        q=check_music_manifest(u) if music else b.probe(b.Stream(u,'full'),FF)
+    except DATA_ERRORS:
         q=None
     return dict(url=u,quality=q,seconds=round(time.monotonic()-start,2),at=int(time.time()))
 
-def scan(urls,workers,resume):
+def scan(urls,workers,resume,music):
     file=OUT/'checks.jsonl'
     done={j['url'] for j in results() if time.time()-j['at']<3600} if resume else set()
     queue=defaultdict(list)
@@ -164,7 +218,8 @@ def scan(urls,workers,resume):
             for host in sorted(queue,key=lambda h:-len(queue[h])):
                 if len(jobs)>=workers:break
                 if active[host]>=3:continue
-                jobs[pool.submit(check,queue[host].pop())]=host
+                url = queue[host].pop()
+                jobs[pool.submit(check, url, url in music)] = host
                 active[host]+=1
                 if not queue[host]:del queue[host]
             for f in cf.wait(jobs,return_when=cf.FIRST_COMPLETED).done:
@@ -386,6 +441,7 @@ GROUP_ALIASES = {
     'outdoor': 'Активный отдых',
     'relax': 'Релакс',
     'shop': 'Телемагазины',
+    'music': 'Музыкальные',
     'uncategorized': 'Другие',
 }
 
@@ -505,8 +561,9 @@ def render(rows, base_url='', previous=None, checks=None):
     if 'rbk' in selected and 'rbk' in previous:
         channels['rbk'].name = 'РБК'
         channels['rbk'].group = previous['rbk'].get('group', channels['rbk'].group)
-    for channel in channels.values():
-        channel.group = normalized_group(channel.group)
+    for cid, channel in channels.items():
+        channel.group = ('Музыкальные' if cid in selected and good[selected[cid][0]][-1] == 'hls-manifest'
+                         else normalized_group(channel.group))
     ids=sorted(selected,key=lambda k:(k not in with_guide,priority(k),channels[k].group,channels[k].name.casefold()))
     sync_logos([channels[k] for k in ids], guide, base_url, previous=previous,
                selected={k: selected[k][0] for k in ids})
@@ -585,13 +642,14 @@ def main():
     if not args.render:
         FF=shutil.which(args.ffmpeg)
         if not FF:raise SystemExit('Нужен ffmpeg')
-        scan(candidates(rows),args.workers,args.resume)
+        music = music_urls(rows)
+        scan(candidates(rows),args.workers,args.resume,music)
         last={j['url']:j for j in results()}
         baseline=previous or json.loads((b.ROOT/'snapshot/report.json').read_text())['channels']
         primary={v['selected'] for v in baseline.values()}
         retry=[u for u,j in last.items() if not j['quality'] and (u in primary or j['seconds']>=20) and allowed(u)]
         with (OUT/'checks.jsonl').open('a') as log, cf.ThreadPoolExecutor(4) as pool:
-            for item in pool.map(check,retry):
+            for item in pool.map(lambda url: check(url, url in music), retry):
                 print(json.dumps(item),file=log,flush=True)
     checks=json.loads(args.checked_file.read_text()) if args.checked_file else None
     render(rows,args.base_url,previous,checks)

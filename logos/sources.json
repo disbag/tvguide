@@ -94,6 +94,11 @@
     "name": "Авто 24",
     "source": "https://ngrch.github.io/iptv/logos/avto-24.png"
   },
+  "baby-time": {
+    "file": "66108272acbac16d619b.png",
+    "name": "Baby Time",
+    "source": "https://abc.doas.top/picons/baby-time.png"
+  },
   "bashkortostan24": {
     "file": "04de1c880a27852feb02.png",
     "name": "Башкортостан 24",
@@ -118,6 +123,11 @@
     "file": "396b23d29fb64d49be0e.png",
     "name": "Большая Азия",
     "source": "https://ngrch.github.io/iptv/logos/bolshaya-aziya.png"
+  },
+  "bridge-tv-rock": {
+    "file": "b670e4baf528bfa3a52f.png",
+    "name": "BRIDGE Rock",
+    "source": "https://abc.doas.top/picons/bridge-tv-rock.png"
   },
   "bst": {
     "file": "346cd2b49312f2f785fe.png",
@@ -364,6 +374,11 @@
     "name": "Матч!",
     "source": "https://ngrch.github.io/iptv/logos/match.png"
   },
+  "maydan": {
+    "file": "94f06786fef44fc52d1a.png",
+    "name": "Майдан",
+    "source": "https://abc.doas.top/picons/maydan.png"
+  },
   "megapolis": {
     "file": "709eec412021fa275f36.png",
     "name": "Мегаполис",
@@ -408,6 +423,11 @@
     "file": "807b679714f4bdf58db6.png",
     "name": "Мужское кино",
     "source": "https://ngrch.github.io/iptv/logos/muzhskoe.png"
+  },
+  "muztv": {
+    "file": "273e219ba7dbbb463f26.png",
+    "name": "Муз ТВ",
+    "source": "https://abc.doas.top/picons/muztv.png"
   },
   "myy": {
     "file": "47c365d05e85fcd45609.png",
@@ -528,6 +548,11 @@
     "file": "b8183d26bccec0cf34e0.png",
     "name": "BRICS",
     "source": "https://ngrch.github.io/iptv/logos/brics.png"
+  },
+  "name-bridge": {
+    "file": "c652513d4ab12c713f46.png",
+    "name": "BRIDGE",
+    "source": "https://abc.doas.top/picons/bridge-tv.png"
   },
   "name-chowamigo": {
     "file": "f31ef297e545d0a81264.png",
@@ -1399,6 +1424,11 @@
     "name": "РТВ — Раменск",
     "source": "https://ngrch.github.io/iptv/logos/rtv-ramensk.png"
   },
+  "name-рутв": {
+    "file": "9b3f9c74cf03703f7277.png",
+    "name": "РУ.ТВ",
+    "source": "https://abc.doas.top/picons/ru-tv.png"
+  },
   "name-с86сургут": {
     "file": "d7294d534787ec0f826c.png",
     "name": "С86 — Сургут",
@@ -1588,6 +1618,11 @@
     "file": "1f4945873670319378df.png",
     "name": "Царьград",
     "source": "https://ngrch.github.io/iptv/logos/rutube-tsargrad.png"
+  },
+  "name-шансонтв": {
+    "file": "f728baa01f0fbbdbcfa3.png",
+    "name": "Шансон ТВ",
+    "source": "https://abc.doas.top/picons/shanson-tv.png"
   },
   "name-шаян": {
     "file": "6f3d740ae1afd5e0f9d4.png",
@@ -2069,6 +2104,11 @@
     "name": "ТНТ",
     "source": "https://ngrch.github.io/iptv/logos/tnt.png"
   },
+  "tnt-music": {
+    "file": "9a9971ebb5c19c24e4cf.png",
+    "name": "ТНТ Music",
+    "source": "https://abc.doas.top/picons/tnt-music.png"
+  },
   "tnt4": {
     "file": "e43fac427d44e4960ee0.png",
     "name": "ТНТ4",
@@ -2173,6 +2213,11 @@
     "file": "46041884737087e17688.png",
     "name": "Viju Nature",
     "source": "https://ngrch.github.io/iptv/logos/viju_nature.png"
+  },
+  "viva-rus": {
+    "file": "f71e343f4e3cc9439feb.png",
+    "name": "VIVA Russia",
+    "source": "https://abc.doas.top/picons/viva-rus.png"
   },
   "vkus": {
     "file": "3f4d0dfef494a11736d1.png",
