@@ -1,0 +1,236 @@
+{
+  "antenna": {
+    "name-азиатскиебоевики": {
+      "id": "antenna-aziatskie-boeviki",
+      "stream": "live.antenna-tv.com/aziatskie-boeviki/index.m3u8"
+    },
+    "name-азиатскиеужасы": {
+      "id": "antenna-aziatskie-uzhasy",
+      "stream": "live.antenna-tv.com/aziatskie-uzhasy/index.m3u8"
+    },
+    "name-аморал": {
+      "id": "antenna-amoral",
+      "stream": "live.antenna-tv.com/amoral/index.m3u8"
+    },
+    "name-аниме": {
+      "id": "antenna-anime",
+      "stream": "live.antenna-tv.com/anime/index.m3u8"
+    },
+    "name-боевики": {
+      "id": "antenna-boeviki",
+      "stream": "live.antenna-tv.com/boeviki/index.m3u8"
+    },
+    "name-боевыеискусства": {
+      "id": "antenna-boevye-iskusstva",
+      "stream": "live.antenna-tv.com/boevye-iskusstva/index.m3u8"
+    },
+    "name-великаяотечественная": {
+      "id": "antenna-velikaya-otechestvennaya",
+      "stream": "live.antenna-tv.com/vov/index.m3u8"
+    },
+    "name-вестерны": {
+      "id": "antenna-vesterny",
+      "stream": "live.antenna-tv.com/vesterny/index.m3u8"
+    },
+    "name-военные": {
+      "id": "antenna-voennye",
+      "stream": "live.antenna-tv.com/voennye/index.m3u8"
+    },
+    "name-восточнаяевропа": {
+      "id": "antenna-vostochnaya-evropa",
+      "stream": "live.antenna-tv.com/vostochnaya-evropa/index.m3u8"
+    },
+    "name-выживание": {
+      "id": "antenna-vyzhivanie",
+      "stream": "live.antenna-tv.com/vyzhivanie/index.m3u8"
+    },
+    "name-высокийрейтинг": {
+      "id": "antenna-vysokiy-reyting",
+      "stream": "live.antenna-tv.com/top-rating/index.m3u8"
+    },
+    "name-голливудскаяклассика": {
+      "id": "antenna-gollivudskaya-klassika",
+      "stream": "live.antenna-tv.com/gollivud-klassika/index.m3u8"
+    },
+    "name-детективы": {
+      "id": "antenna-detektivy",
+      "stream": "live.antenna-tv.com/detektivy/index.m3u8"
+    },
+    "name-длявсейсемьи": {
+      "id": "antenna-dlya-vsey-semi",
+      "stream": "live.antenna-tv.com/dlya-semi/index.m3u8"
+    },
+    "name-канадаиавстралия": {
+      "id": "antenna-kanada-i-avstraliya",
+      "stream": "live.antenna-tv.com/kanada-avstraliya/index.m3u8"
+    },
+    "name-кино2000-х": {
+      "id": "antenna-kino-2000-h",
+      "stream": "live.antenna-tv.com/2000s/index.m3u8"
+    },
+    "name-кино70-х": {
+      "id": "antenna-kino-70-h",
+      "stream": "live.antenna-tv.com/70s/index.m3u8"
+    },
+    "name-кино80-х": {
+      "id": "antenna-kino-80-h",
+      "stream": "live.antenna-tv.com/80s/index.m3u8"
+    },
+    "name-китайигонконг": {
+      "id": "antenna-kitay-i-gonkong",
+      "stream": "live.antenna-tv.com/kitay/index.m3u8"
+    },
+    "name-комедииужасов": {
+      "id": "antenna-komedii-uzhasov",
+      "stream": "live.antenna-tv.com/komedii-uzhasov/index.m3u8"
+    },
+    "name-комедийныебоевики": {
+      "id": "antenna-komediynye-boeviki",
+      "stream": "live.antenna-tv.com/komedii-boeviki/index.m3u8"
+    },
+    "name-космосибудущее": {
+      "id": "antenna-kosmos-i-buduschee",
+      "stream": "live.antenna-tv.com/kosmos/index.m3u8"
+    },
+    "name-криминал": {
+      "id": "antenna-kriminal",
+      "stream": "live.antenna-tv.com/kriminal-film/index.m3u8"
+    },
+    "name-криминальныекомедии": {
+      "id": "antenna-kriminalnye-komedii",
+      "stream": "live.antenna-tv.com/krimkom/index.m3u8"
+    },
+    "name-мафияигангстеры": {
+      "id": "antenna-mafiya-i-gangstery",
+      "stream": "live.antenna-tv.com/mafiya/index.m3u8"
+    },
+    "name-мистика": {
+      "id": "antenna-mistika",
+      "stream": "live.antenna-tv.com/mistika/index.m3u8"
+    },
+    "name-новинки": {
+      "id": "antenna-novinki",
+      "stream": "live.antenna-tv.com/novinki/index.m3u8"
+    },
+    "name-нуар": {
+      "id": "antenna-nuar",
+      "stream": "live.antenna-tv.com/noir/index.m3u8"
+    },
+    "name-ограбления": {
+      "id": "antenna-ogrableniya",
+      "stream": "live.antenna-tv.com/ogrableniya/index.m3u8"
+    },
+    "name-пореальнымсобытиям": {
+      "id": "antenna-po-realnym-sobytiyam",
+      "stream": "live.antenna-tv.com/realnye-sobytiya/index.m3u8"
+    },
+    "name-проживотных": {
+      "id": "antenna-pro-zhivotnyh",
+      "stream": "live.antenna-tv.com/pro-zhivotnyh/index.m3u8"
+    },
+    "name-психологическиетриллеры": {
+      "id": "antenna-psihologicheskie-trillery",
+      "stream": "live.antenna-tv.com/psy-trillery/index.m3u8"
+    },
+    "name-ретрофантастика": {
+      "id": "antenna-retro-fantastika",
+      "stream": "live.antenna-tv.com/retro-fantastika/index.m3u8"
+    },
+    "name-романтическиекомедии": {
+      "id": "antenna-romanticheskie-komedii",
+      "stream": "live.antenna-tv.com/romkom/index.m3u8"
+    },
+    "name-российскиекомедии": {
+      "id": "antenna-rossiyskie-komedii",
+      "stream": "live.antenna-tv.com/russkie-komedii/index.m3u8"
+    },
+    "name-семейныекомедии": {
+      "id": "antenna-semeynye-komedii",
+      "stream": "live.antenna-tv.com/semeynye-komedii/index.m3u8"
+    },
+    "name-сказки": {
+      "id": "antenna-skazki",
+      "stream": "live.antenna-tv.com/skazki/index.m3u8"
+    },
+    "name-советскиедетективы": {
+      "id": "antenna-sovetskie-detektivy",
+      "stream": "live.antenna-tv.com/sovetskie-detektivy/index.m3u8"
+    },
+    "name-советскиекомедии": {
+      "id": "antenna-sovetskie-komedii",
+      "stream": "live.antenna-tv.com/sovetskie-komedii/index.m3u8"
+    },
+    "name-тюрьмаипобег": {
+      "id": "antenna-tyurma-i-pobeg",
+      "stream": "live.antenna-tv.com/tyurma/index.m3u8"
+    },
+    "name-фильмыкатастрофы": {
+      "id": "antenna-filmy-katastrofy",
+      "stream": "live.antenna-tv.com/katastrofy/index.m3u8"
+    },
+    "name-экранизации": {
+      "id": "antenna-ekranizatsii",
+      "stream": "live.antenna-tv.com/ekranizacii/index.m3u8"
+    },
+    "name-эпосыилегенды": {
+      "id": "antenna-eposy-i-legendy",
+      "stream": "live.antenna-tv.com/epos/index.m3u8"
+    }
+  },
+  "lite": {
+    "btvmd": {
+      "id": "btvmd",
+      "stream": "bl.rutube.ru/livestream/671239d68ada3000a154a68efa0c7813/index.m3u8"
+    },
+    "name-78санктпетербург": {
+      "id": "78kanal",
+      "stream": "bl.rutube.ru/livestream/bbf23277dbd0dd0e6a623526d4c3f8c9/index.m3u8"
+    },
+    "name-starfamily": {
+      "id": "star-family",
+      "stream": "dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8"
+    },
+    "name-шансонтв": {
+      "id": "shanson-tv",
+      "stream": "catchup.videoline.ru/shanson/index.m3u8"
+    },
+    "tavria": {
+      "id": "tavria",
+      "stream": "streaming.televizor-24-tochka.ru/live/24.m3u8"
+    }
+  },
+  "one": {
+    "name-360": {
+      "id": "2265",
+      "stream": "cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8"
+    },
+    "name-bollywood": {
+      "id": "1395",
+      "stream": "185.121.1.163:8083/Bollywood/index.m3u8"
+    },
+    "name-fontv": {
+      "id": "7635",
+      "stream": "fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8"
+    },
+    "name-rtdocumentary": {
+      "id": "2295",
+      "stream": "rt-doc.rttv.com/dvr/rtdru/playlist.m3u8"
+    },
+    "name-охотникирыболов": {
+      "id": "1681",
+      "stream": "bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8"
+    },
+    "name-рутв": {
+      "id": "2277",
+      "stream": "bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8"
+    },
+    "name-твоетв": {
+      "id": "5441",
+      "stream": "tvoetv.space/tvoetv/index.m3u8"
+    },
+    "name-шансонтв": {
+      "id": "2278",
+      "stream": "catchup.videoline.ru/shanson/index.m3u8"
+    }
+  }
+}

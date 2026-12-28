@@ -134,6 +134,20 @@ class RecoveryTests(unittest.TestCase):
                     daily.main()
         self.assertEqual(output.read_text(), 'mode=skip\n')
 
+    def test_antenna_epg_page_and_time_binding(self):
+        import epg_extra
+        page = 'https://antenna-tv.com/ru/channel/antenna-test'
+        now = daily.datetime.fromisoformat('2026-12-28T07:00:00+00:00')
+        matching = {'@type': 'BroadcastEvent', 'name': 'Program',
+                    'startDate': '2026-12-28T10:00:00+03:00', 'endDate': '2026-12-28T11:00:00+03:00',
+                    'publishedOn': {'@id': page+'#service'}}
+        other = dict(matching, name='Other', publishedOn={'@id': page+'2#service'})
+        payload = json.dumps({'@graph': [matching, matching, other]}).encode()
+        html = b'<script type="application/ld+json">'+payload+b'</script>'
+        events = epg_extra.fresh_events(epg_extra.antenna_events(html, page), now)
+        self.assertEqual(len(events), 1)
+        self.assertEqual(events[0][0].isoformat(), '2026-12-28T07:00:00+00:00')
+
     def test_bad_guide(self):
         with patch.object(full, 'CACHE', self.root):
             for data in (b'broken', gzip.compress(b'<tv/>')):

@@ -44,6 +44,10 @@ jobs:
           for logo in logos/*.png; do
             if [ -f "$logo" ]; then cp "$logo" public/logos/; fi
           done
+      - name: Add schedules from Antenna and XMLTV sources
+        if: ${{ inputs.publish_snapshot != true && (steps.daily.outputs.mode == 'full' || steps.daily.outputs.mode == 'guide') }}
+        timeout-minutes: 8
+        run: python3 epg_extra.py public
       - name: Build channel directory
         if: ${{ inputs.publish_snapshot == true || steps.daily.outputs.mode == 'full' || steps.daily.outputs.mode == 'guide' }}
         run: python3 -c 'from pathlib import Path; from full import write_index; write_index(Path("public"))'

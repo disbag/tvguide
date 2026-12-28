@@ -30,6 +30,10 @@ python3 full.py --refresh --base-url https://disbag.github.io/tvguide --previous
 
 Локальные тесты без сетевых запросов запускаются командой `python3 -m unittest -v`.
 
+## Дополнительный телегид
+
+После сборки `epg_extra.py` заполняет пропуски в основном XMLTV. Привязки хранятся в `epg-mappings.json` и действуют, пока сервер и путь выбранного потока совпадают. Для кинозалов Antenna расписание берётся из событий BroadcastEvent на публичных страницах программы. Для других каналов используются подтверждённые ID в IPTVX и EPG.ONE. Сборка берёт только названия и время начала и окончания, приводит время к UTC и отбрасывает просроченные события, дубли и сетки с пересечениями. Источник дополнения виден в `epg_sources` в отчёте. Все расписания публикуются по прежней ссылке `guide.xml.gz`.
+
 ## Источники и ограничения
 
 Восемь списков дают [ngrch](https://ngrch.github.io/iptv/ru_full.m3u), [Open TV Atlas](https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u), [iptv-org по стране](https://iptv-org.github.io/iptv/countries/ru.m3u) и [по языку](https://iptv-org.github.io/iptv/languages/rus.m3u), [m3u.su](https://m3u.su/tru), [Free-TV](https://github.com/Free-TV/IPTV), [IPTV-Global](https://github.com/Televison/IPTV-Global) и [RUSSIA_TV](https://github.com/boxer180/RUSSIA_TV). Для сопоставления названий используются [iptv-org/database](https://github.com/iptv-org/database) и [EPG Lite](https://iptvx.one/EPG_LITE).

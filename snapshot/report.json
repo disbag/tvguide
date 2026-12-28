@@ -4,7 +4,7 @@
     "checked": 1526,
     "working": 848,
     "channels": 628,
-    "epg": 220,
+    "epg": 276,
     "reserves": 110,
     "with_reserves": 90
   },
@@ -4896,6 +4896,1084 @@
       ],
       "reserves": []
     },
+    "name-bollywood": {
+      "name": "Bollywood",
+      "group": "Кино и сериалы",
+      "epg": true,
+      "selected": "http://185.121.1.163:8083/Bollywood/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/7c2fd9e5b2d0f1b3a31c.png",
+      "quality": [
+        576,
+        720,
+        "h264"
+      ],
+      "sources": [
+        "atlas",
+        "iptv-org",
+        "ngrch",
+        "rus",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-starfamily": {
+      "name": "Star Family",
+      "group": "Кино и сериалы",
+      "epg": true,
+      "selected": "https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8",
+      "logo": "https://i.imgur.com/eGuGHnZ.png",
+      "quality": [
+        1080,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "atlas",
+        "iptv-org",
+        "rus",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-азиатскиебоевики": {
+      "name": "Азиатские боевики",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/aziatskie-boeviki/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/2102d6d1ad2eb8939298.png",
+      "quality": [
+        1080,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-азиатскиеужасы": {
+      "name": "Азиатские ужасы",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/aziatskie-uzhasy/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/59e6c149cdaf0e08021e.png",
+      "quality": [
+        806,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-аморал": {
+      "name": "Аморал",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/amoral/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/44c4d251e23a80afd08a.png",
+      "quality": [
+        1076,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "atlas",
+        "ngrch",
+        "rus",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-аниме": {
+      "name": "Аниме",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/anime/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/1bb66b006ba511a063af.png",
+      "quality": [
+        1080,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "atlas",
+        "ngrch",
+        "rus",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-боевики": {
+      "name": "Боевики",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/boeviki/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/a6ef84ddfde1f6969c9c.png",
+      "quality": [
+        1080,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-боевыеискусства": {
+      "name": "Боевые искусства",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/boevye-iskusstva/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/482999a332a0baab4af1.png",
+      "quality": [
+        814,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "atlas",
+        "ngrch",
+        "rus",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-великаяотечественная": {
+      "name": "Великая Отечественная",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/vov/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/7ce11ccb07aa5d12850c.png",
+      "quality": [
+        804,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-вестерны": {
+      "name": "Вестерны",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/vesterny/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/2f8e8c4b57c53a35d16a.png",
+      "quality": [
+        1080,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "atlas",
+        "ngrch",
+        "rus",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-военные": {
+      "name": "Военные",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/voennye/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/19fdd22775666b754198.png",
+      "quality": [
+        1040,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "atlas",
+        "ngrch",
+        "rus",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-восточнаяевропа": {
+      "name": "Восточная Европа",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/vostochnaya-evropa/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/b021c482bdc6818d637e.png",
+      "quality": [
+        804,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-выживание": {
+      "name": "Выживание",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/vyzhivanie/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/4bff245bb912c910e87c.png",
+      "quality": [
+        1036,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-высокийрейтинг": {
+      "name": "Высокий рейтинг",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/top-rating/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/79db9e20f5049dad9840.png",
+      "quality": [
+        1080,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-голливудскаяклассика": {
+      "name": "Голливудская классика",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/gollivud-klassika/index.m3u8",
+      "logo": "https://ngrch.github.io/iptv/logos/antenna-gollivudskaya-klassika.png",
+      "quality": [
+        1080,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "atlas",
+        "ngrch",
+        "rus"
+      ],
+      "reserves": []
+    },
+    "name-детективы": {
+      "name": "Детективы",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/detektivy/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/f7461333451c0b8f448f.png",
+      "quality": [
+        816,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "atlas",
+        "ngrch",
+        "rus",
+        "snapshot"
+      ],
+      "reserves": [
+        {
+          "url": "https://bl.rutube.ru/livestream/e05401be60a9cc719fa7075b6e77b86d/index.m3u8?s=BGS5CKV4OuYPbYa96L75ag&e=2097192839",
+          "quality": [
+            720,
+            1280,
+            "h264"
+          ],
+          "sources": [
+            "ngrch",
+            "snapshot"
+          ]
+        }
+      ]
+    },
+    "name-длявсейсемьи": {
+      "name": "Для всей семьи",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/dlya-semi/index.m3u8",
+      "logo": "https://ngrch.github.io/iptv/logos/antenna-dlya-vsey-semi.png",
+      "quality": [
+        816,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "atlas",
+        "ngrch",
+        "rus"
+      ],
+      "reserves": []
+    },
+    "name-канадаиавстралия": {
+      "name": "Канада и Австралия",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/kanada-avstraliya/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/6a64c4f157b82819b3e0.png",
+      "quality": [
+        1080,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-кино2000-х": {
+      "name": "Кино 2000-х",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/2000s/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/1f75939fec466547e0a2.png",
+      "quality": [
+        1080,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "atlas",
+        "ngrch",
+        "rus",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-кино70-х": {
+      "name": "Кино 70-х",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/70s/index.m3u8",
+      "logo": "https://ngrch.github.io/iptv/logos/antenna-kino-70-kh.png",
+      "quality": [
+        1080,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "atlas",
+        "ngrch",
+        "rus"
+      ],
+      "reserves": []
+    },
+    "name-кино80-х": {
+      "name": "Кино 80-х",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/80s/index.m3u8",
+      "logo": "https://ngrch.github.io/iptv/logos/antenna-kino-80-kh.png",
+      "quality": [
+        1080,
+        1454,
+        "h264"
+      ],
+      "sources": [
+        "atlas",
+        "ngrch",
+        "rus"
+      ],
+      "reserves": []
+    },
+    "name-китайигонконг": {
+      "name": "Китай и Гонконг",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/kitay/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/e3f100fa7669ac89ef52.png",
+      "quality": [
+        804,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "atlas",
+        "ngrch",
+        "rus",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-комедииужасов": {
+      "name": "Комедии ужасов",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/komedii-uzhasov/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/70e5d0257f5277f89c95.png",
+      "quality": [
+        804,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "atlas",
+        "ngrch",
+        "rus",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-комедийныебоевики": {
+      "name": "Комедийные боевики",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/komedii-boeviki/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/b313f6c7ba18057ade76.png",
+      "quality": [
+        800,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "atlas",
+        "ngrch",
+        "rus",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-космосибудущее": {
+      "name": "Космос и будущее",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/kosmos/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/e5a6a5f5800616ebb072.png",
+      "quality": [
+        804,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-криминал": {
+      "name": "Криминал",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/kriminal-film/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/e40bd67689aaf900f6db.png",
+      "quality": [
+        1038,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "atlas",
+        "ngrch",
+        "rus",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-криминальныекомедии": {
+      "name": "Криминальные комедии",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/krimkom/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/05812fbb0c2abcc69433.png",
+      "quality": [
+        1036,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-мафияигангстеры": {
+      "name": "Мафия и гангстеры",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/mafiya/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/d914db7fcd6511c7004e.png",
+      "quality": [
+        1080,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "atlas",
+        "ngrch",
+        "rus",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-мистика": {
+      "name": "Мистика",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/mistika/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/74f602bb1605aa6ccc5b.png",
+      "quality": [
+        800,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-новинки": {
+      "name": "Новинки",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/novinki/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/b6c2eb1bc5e8fd22a2aa.png",
+      "quality": [
+        1080,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "atlas",
+        "ngrch",
+        "rus",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-нуар": {
+      "name": "Нуар",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/noir/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/d44d4982d0e395d00eb6.png",
+      "quality": [
+        1080,
+        1888,
+        "h264"
+      ],
+      "sources": [
+        "atlas",
+        "ngrch",
+        "rus",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-ограбления": {
+      "name": "Ограбления",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/ogrableniya/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/ab26b1c5b28b0c727215.png",
+      "quality": [
+        1080,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-пореальнымсобытиям": {
+      "name": "По реальным событиям",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/realnye-sobytiya/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/808f798d432c94419c68.png",
+      "quality": [
+        1080,
+        1440,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-проживотных": {
+      "name": "Про животных",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/pro-zhivotnyh/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/cc6c5cfdc852b0cb9dc1.png",
+      "quality": [
+        1080,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-психологическиетриллеры": {
+      "name": "Психологические триллеры",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/psy-trillery/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/1db404e97a51ffe17075.png",
+      "quality": [
+        800,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-ретрофантастика": {
+      "name": "Ретро-фантастика",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/retro-fantastika/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/369566e0ac43d6ddff13.png",
+      "quality": [
+        1040,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-романтическиекомедии": {
+      "name": "Романтические комедии",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/romkom/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/3bc07cebe0876430c7bc.png",
+      "quality": [
+        1080,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-российскиекомедии": {
+      "name": "Российские комедии",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/russkie-komedii/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/b97ede743e28810db329.png",
+      "quality": [
+        800,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-семейныекомедии": {
+      "name": "Семейные комедии",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/semeynye-komedii/index.m3u8",
+      "logo": "https://ngrch.github.io/iptv/logos/antenna-semeynye-komedii.png",
+      "quality": [
+        802,
+        1916,
+        "h264"
+      ],
+      "sources": [
+        "ngrch"
+      ],
+      "reserves": []
+    },
+    "name-сказки": {
+      "name": "Сказки",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/skazki/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/fcb6e3addfeaad5e8b66.png",
+      "quality": [
+        804,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-советскиедетективы": {
+      "name": "Советские детективы",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/sovetskie-detektivy/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/c7c9a4ab3852021d5acb.png",
+      "quality": [
+        1080,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-советскиекомедии": {
+      "name": "Советские комедии",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/sovetskie-komedii/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/88d2f66a136a2905b895.png",
+      "quality": [
+        1080,
+        1488,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-тюрьмаипобег": {
+      "name": "Тюрьма и побег",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/tyurma/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/35f5044be29293bc6225.png",
+      "quality": [
+        1036,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-фильмыкатастрофы": {
+      "name": "Фильмы-катастрофы",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/katastrofy/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/9d252310a43b83bcdde2.png",
+      "quality": [
+        1080,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "atlas",
+        "ngrch",
+        "rus",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-экранизации": {
+      "name": "Экранизации",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/ekranizacii/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/bec4b624b63103565607.png",
+      "quality": [
+        804,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-эпосыилегенды": {
+      "name": "Эпосы и легенды",
+      "group": "Кинозалы Antenna",
+      "epg": true,
+      "selected": "https://live.antenna-tv.com/epos/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/e8efbedf12692e03c834.png",
+      "quality": [
+        800,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "atlas",
+        "ngrch",
+        "rus",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-78санктпетербург": {
+      "name": "78 Санкт-Петербург",
+      "group": "Кинозалы Rutube",
+      "epg": true,
+      "selected": "https://bl.rutube.ru/livestream/bbf23277dbd0dd0e6a623526d4c3f8c9/index.m3u8?s=CxmCR-oF7gbAov_ctRHFUQ&e=2097192853",
+      "logo": "https://disbag.github.io/tvguide/logos/10b0c04f8645ff5ad7cc.png",
+      "quality": [
+        1080,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "btvmd": {
+      "name": "БТВ",
+      "group": "Кинозалы Rutube",
+      "epg": true,
+      "selected": "https://bl.rutube.ru/livestream/671239d68ada3000a154a68efa0c7813/index.m3u8?s=mCsC8-hQMnCSpeY7U1v8GQ&e=2097192866",
+      "logo": "https://disbag.github.io/tvguide/logos/96c7d0609f0f55f8de4d.png",
+      "quality": [
+        1080,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-охотникирыболов": {
+      "name": "Охотник и рыболов",
+      "group": "Кинозалы Rutube",
+      "epg": true,
+      "selected": "https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=QzqPo5cuxaeOJDvPy-nBvg&e=2070623488",
+      "logo": "https://disbag.github.io/tvguide/logos/14e4ca3ca67e0d5cf687.png",
+      "quality": [
+        360,
+        640,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-360": {
+      "name": "360",
+      "group": "Новостные",
+      "epg": true,
+      "selected": "https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/de8aeb1215e9a97c0f19.png",
+      "quality": [
+        1080,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "atlas",
+        "iptv-org",
+        "ngrch",
+        "rus",
+        "snapshot"
+      ],
+      "reserves": [
+        {
+          "url": "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8",
+          "quality": [
+            1080,
+            1920,
+            "h264"
+          ],
+          "sources": [
+            "atlas",
+            "free",
+            "ngrch",
+            "snapshot"
+          ]
+        },
+        {
+          "url": "https://bl.rutube.ru/livestream/07beff61e617797db550cc3a5f6ad92b/index.m3u8?s=umfgJRJqY7cuZ5Z1h4bw1g&e=2097192868",
+          "quality": [
+            720,
+            1280,
+            "h264"
+          ],
+          "sources": [
+            "ngrch"
+          ]
+        },
+        {
+          "url": "https://streaming.thestream.cyou/live/7000.m3u8",
+          "quality": [
+            576,
+            1024,
+            "h264"
+          ],
+          "sources": [
+            "atlas",
+            "snapshot"
+          ]
+        }
+      ]
+    },
+    "name-rtdocumentary": {
+      "name": "RT Documentary",
+      "group": "Познавательные",
+      "epg": true,
+      "selected": "https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8",
+      "logo": "https://i.imgur.com/aeu5zIC.png",
+      "quality": [
+        720,
+        1280,
+        "h264"
+      ],
+      "sources": [
+        "atlas",
+        "iptv-org",
+        "rus"
+      ],
+      "reserves": []
+    },
+    "name-твоетв": {
+      "name": "Твоё ТВ",
+      "group": "Развлекательные",
+      "epg": true,
+      "selected": "https://tvoetv.space/tvoetv/index.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/a4e7a8f32d35b7049499.png",
+      "quality": [
+        1080,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "ngrch",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "tavria": {
+      "name": "Таврия",
+      "group": "Региональные",
+      "epg": true,
+      "selected": "https://streaming.televizor-24-tochka.ru/live/24.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/2e36dd3fc5519f5a733d.png",
+      "quality": [
+        576,
+        1024,
+        "h264"
+      ],
+      "sources": [
+        "atlas",
+        "iptv-org",
+        "ngrch",
+        "rus",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-fontv": {
+      "name": "FON TV",
+      "group": "Спортивные",
+      "epg": true,
+      "selected": "https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8",
+      "logo": "https://disbag.github.io/tvguide/logos/59b717ded2a593744d51.png",
+      "quality": [
+        1080,
+        1920,
+        "h264"
+      ],
+      "sources": [
+        "atlas",
+        "iptv-org",
+        "rus",
+        "snapshot"
+      ],
+      "reserves": []
+    },
+    "name-рутв": {
+      "name": "РУ.ТВ",
+      "group": "Музыкальные",
+      "epg": true,
+      "selected": "https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https",
+      "quality": [
+        1080,
+        1920,
+        "hls-manifest"
+      ],
+      "logo": "https://disbag.github.io/tvguide/logos/9b3f9c74cf03703f7277.png",
+      "sources": [
+        "atlas",
+        "iptv-org",
+        "rus"
+      ],
+      "reserves": [
+        {
+          "url": "http://185.121.1.163:8083/RuTV/index.m3u8",
+          "quality": [
+            1080,
+            1920,
+            "hls-manifest"
+          ],
+          "sources": [
+            "atlas"
+          ]
+        }
+      ]
+    },
+    "name-шансонтв": {
+      "name": "Шансон ТВ",
+      "group": "Музыкальные",
+      "epg": true,
+      "selected": "http://catchup.videoline.ru/shanson/index.m3u8",
+      "quality": [
+        576,
+        1024,
+        "hls-manifest"
+      ],
+      "logo": "https://disbag.github.io/tvguide/logos/f728baa01f0fbbdbcfa3.png",
+      "sources": [
+        "atlas",
+        "iptv-org",
+        "rus"
+      ],
+      "reserves": [
+        {
+          "url": "https://hls-shansontv.cdnvideo.ru/shansontv/smil:shansontv.smil/playlist.m3u8",
+          "quality": [
+            512,
+            640,
+            "hls-manifest"
+          ],
+          "sources": [
+            "atlas"
+          ]
+        }
+      ]
+    },
     "name-chassepeche": {
       "name": "Chasse & Peche",
       "group": "Активный отдых",
@@ -5653,26 +6731,6 @@
       ],
       "reserves": []
     },
-    "name-bollywood": {
-      "name": "Bollywood",
-      "group": "Кино и сериалы",
-      "epg": false,
-      "selected": "http://185.121.1.163:8083/Bollywood/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/7c2fd9e5b2d0f1b3a31c.png",
-      "quality": [
-        576,
-        720,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "iptv-org",
-        "ngrch",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
     "name-horosheekino": {
       "name": "Horoshee Kino",
       "group": "Кино и сериалы",
@@ -5968,25 +7026,6 @@
           ]
         }
       ]
-    },
-    "name-starfamily": {
-      "name": "Star Family",
-      "group": "Кино и сериалы",
-      "epg": false,
-      "selected": "https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8",
-      "logo": "https://i.imgur.com/eGuGHnZ.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "iptv-org",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
     },
     "name-tvpro": {
       "name": "TV Pro",
@@ -6431,270 +7470,6 @@
       ],
       "reserves": []
     },
-    "name-азиатскиебоевики": {
-      "name": "Азиатские боевики",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/aziatskie-boeviki/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/2102d6d1ad2eb8939298.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-азиатскиеужасы": {
-      "name": "Азиатские ужасы",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/aziatskie-uzhasy/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/59e6c149cdaf0e08021e.png",
-      "quality": [
-        806,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-аморал": {
-      "name": "Аморал",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/amoral/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/44c4d251e23a80afd08a.png",
-      "quality": [
-        1076,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "ngrch",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-аниме": {
-      "name": "Аниме",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/anime/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/1bb66b006ba511a063af.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "ngrch",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-боевики": {
-      "name": "Боевики",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/boeviki/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/a6ef84ddfde1f6969c9c.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-боевыеискусства": {
-      "name": "Боевые искусства",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/boevye-iskusstva/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/482999a332a0baab4af1.png",
-      "quality": [
-        814,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "ngrch",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-великаяотечественная": {
-      "name": "Великая Отечественная",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/vov/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/7ce11ccb07aa5d12850c.png",
-      "quality": [
-        804,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-вестерны": {
-      "name": "Вестерны",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/vesterny/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/2f8e8c4b57c53a35d16a.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "ngrch",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-военные": {
-      "name": "Военные",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/voennye/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/19fdd22775666b754198.png",
-      "quality": [
-        1040,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "ngrch",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-восточнаяевропа": {
-      "name": "Восточная Европа",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/vostochnaya-evropa/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/b021c482bdc6818d637e.png",
-      "quality": [
-        804,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-выживание": {
-      "name": "Выживание",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/vyzhivanie/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/4bff245bb912c910e87c.png",
-      "quality": [
-        1036,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-высокийрейтинг": {
-      "name": "Высокий рейтинг",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/top-rating/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/79db9e20f5049dad9840.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-голливудскаяклассика": {
-      "name": "Голливудская классика",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/gollivud-klassika/index.m3u8",
-      "logo": "https://ngrch.github.io/iptv/logos/antenna-gollivudskaya-klassika.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "ngrch",
-        "rus"
-      ],
-      "reserves": []
-    },
-    "name-детективы": {
-      "name": "Детективы",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/detektivy/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/f7461333451c0b8f448f.png",
-      "quality": [
-        816,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "ngrch",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": [
-        {
-          "url": "https://bl.rutube.ru/livestream/e05401be60a9cc719fa7075b6e77b86d/index.m3u8?s=BGS5CKV4OuYPbYa96L75ag&e=2097192839",
-          "quality": [
-            720,
-            1280,
-            "h264"
-          ],
-          "sources": [
-            "ngrch",
-            "snapshot"
-          ]
-        }
-      ]
-    },
     "name-детское": {
       "name": "Детское",
       "group": "Кинозалы Antenna",
@@ -6703,24 +7478,6 @@
       "logo": "https://ngrch.github.io/iptv/logos/antenna-detskoe.png",
       "quality": [
         1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "ngrch",
-        "rus"
-      ],
-      "reserves": []
-    },
-    "name-длявсейсемьи": {
-      "name": "Для всей семьи",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/dlya-semi/index.m3u8",
-      "logo": "https://ngrch.github.io/iptv/logos/antenna-dlya-vsey-semi.png",
-      "quality": [
-        816,
         1920,
         "h264"
       ],
@@ -7203,213 +7960,12 @@
       ],
       "reserves": []
     },
-    "name-канадаиавстралия": {
-      "name": "Канада и Австралия",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/kanada-avstraliya/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/6a64c4f157b82819b3e0.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-кино2000-х": {
-      "name": "Кино 2000-х",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/2000s/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/1f75939fec466547e0a2.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "ngrch",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-кино70-х": {
-      "name": "Кино 70-х",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/70s/index.m3u8",
-      "logo": "https://ngrch.github.io/iptv/logos/antenna-kino-70-kh.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "ngrch",
-        "rus"
-      ],
-      "reserves": []
-    },
-    "name-кино80-х": {
-      "name": "Кино 80-х",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/80s/index.m3u8",
-      "logo": "https://ngrch.github.io/iptv/logos/antenna-kino-80-kh.png",
-      "quality": [
-        1080,
-        1454,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "ngrch",
-        "rus"
-      ],
-      "reserves": []
-    },
-    "name-китайигонконг": {
-      "name": "Китай и Гонконг",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/kitay/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/e3f100fa7669ac89ef52.png",
-      "quality": [
-        804,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "ngrch",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-комедииужасов": {
-      "name": "Комедии ужасов",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/komedii-uzhasov/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/70e5d0257f5277f89c95.png",
-      "quality": [
-        804,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "ngrch",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-комедийныебоевики": {
-      "name": "Комедийные боевики",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/komedii-boeviki/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/b313f6c7ba18057ade76.png",
-      "quality": [
-        800,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "ngrch",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
     "name-корейское": {
       "name": "Корейское",
       "group": "Кинозалы Antenna",
       "epg": false,
       "selected": "https://live.antenna-tv.com/koreyskoe/index.m3u8",
       "logo": "https://disbag.github.io/tvguide/logos/b002f6c6fd21bae6adbc.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "ngrch",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-космосибудущее": {
-      "name": "Космос и будущее",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/kosmos/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/e5a6a5f5800616ebb072.png",
-      "quality": [
-        804,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-криминал": {
-      "name": "Криминал",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/kriminal-film/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/e40bd67689aaf900f6db.png",
-      "quality": [
-        1038,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "ngrch",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-криминальныекомедии": {
-      "name": "Криминальные комедии",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/krimkom/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/05812fbb0c2abcc69433.png",
-      "quality": [
-        1036,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-мафияигангстеры": {
-      "name": "Мафия и гангстеры",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/mafiya/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/d914db7fcd6511c7004e.png",
       "quality": [
         1080,
         1920,
@@ -7451,23 +8007,6 @@
         }
       ]
     },
-    "name-мистика": {
-      "name": "Мистика",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/mistika/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/74f602bb1605aa6ccc5b.png",
-      "quality": [
-        800,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
     "name-монстрыизомбы": {
       "name": "Монстры и зомбы",
       "group": "Кинозалы Antenna",
@@ -7506,25 +8045,6 @@
       ],
       "reserves": []
     },
-    "name-новинки": {
-      "name": "Новинки",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/novinki/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/b6c2eb1bc5e8fd22a2aa.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "ngrch",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
     "name-новогоднее": {
       "name": "Новогоднее",
       "group": "Кинозалы Antenna",
@@ -7534,59 +8054,6 @@
       "quality": [
         800,
         1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-нуар": {
-      "name": "Нуар",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/noir/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/d44d4982d0e395d00eb6.png",
-      "quality": [
-        1080,
-        1888,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "ngrch",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-ограбления": {
-      "name": "Ограбления",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/ogrableniya/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/ab26b1c5b28b0c727215.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-пореальнымсобытиям": {
-      "name": "По реальным событиям",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/realnye-sobytiya/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/808f798d432c94419c68.png",
-      "quality": [
-        1080,
-        1440,
         "h264"
       ],
       "sources": [
@@ -7608,91 +8075,6 @@
       ],
       "sources": [
         "ngrch"
-      ],
-      "reserves": []
-    },
-    "name-проживотных": {
-      "name": "Про животных",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/pro-zhivotnyh/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/cc6c5cfdc852b0cb9dc1.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-психологическиетриллеры": {
-      "name": "Психологические триллеры",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/psy-trillery/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/1db404e97a51ffe17075.png",
-      "quality": [
-        800,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-ретрофантастика": {
-      "name": "Ретро-фантастика",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/retro-fantastika/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/369566e0ac43d6ddff13.png",
-      "quality": [
-        1040,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-романтическиекомедии": {
-      "name": "Романтические комедии",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/romkom/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/3bc07cebe0876430c7bc.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-российскиекомедии": {
-      "name": "Российские комедии",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/russkie-komedii/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/b97ede743e28810db329.png",
-      "quality": [
-        800,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
       ],
       "reserves": []
     },
@@ -7729,39 +8111,6 @@
       ],
       "reserves": []
     },
-    "name-семейныекомедии": {
-      "name": "Семейные комедии",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/semeynye-komedii/index.m3u8",
-      "logo": "https://ngrch.github.io/iptv/logos/antenna-semeynye-komedii.png",
-      "quality": [
-        802,
-        1916,
-        "h264"
-      ],
-      "sources": [
-        "ngrch"
-      ],
-      "reserves": []
-    },
-    "name-сказки": {
-      "name": "Сказки",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/skazki/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/fcb6e3addfeaad5e8b66.png",
-      "quality": [
-        804,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
     "name-скандинавское": {
       "name": "Скандинавское",
       "group": "Кинозалы Antenna",
@@ -7771,40 +8120,6 @@
       "quality": [
         1080,
         1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-советскиедетективы": {
-      "name": "Советские детективы",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/sovetskie-detektivy/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/c7c9a4ab3852021d5acb.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-советскиекомедии": {
-      "name": "Советские комедии",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/sovetskie-komedii/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/88d2f66a136a2905b895.png",
-      "quality": [
-        1080,
-        1488,
         "h264"
       ],
       "sources": [
@@ -7847,23 +8162,6 @@
       ],
       "reserves": []
     },
-    "name-тюрьмаипобег": {
-      "name": "Тюрьма и побег",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/tyurma/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/35f5044be29293bc6225.png",
-      "quality": [
-        1036,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
     "name-ужасы": {
       "name": "Ужасы",
       "group": "Кинозалы Antenna",
@@ -7894,25 +8192,6 @@
           ]
         }
       ]
-    },
-    "name-фильмыкатастрофы": {
-      "name": "Фильмы-катастрофы",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/katastrofy/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/9d252310a43b83bcdde2.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "ngrch",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
     },
     "name-фэнтези": {
       "name": "Фэнтези",
@@ -7958,42 +8237,6 @@
       ],
       "sources": [
         "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-экранизации": {
-      "name": "Экранизации",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/ekranizacii/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/bec4b624b63103565607.png",
-      "quality": [
-        804,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-эпосыилегенды": {
-      "name": "Эпосы и легенды",
-      "group": "Кинозалы Antenna",
-      "epg": false,
-      "selected": "https://live.antenna-tv.com/epos/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/e8efbedf12692e03c834.png",
-      "quality": [
-        800,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "ngrch",
-        "rus",
         "snapshot"
       ],
       "reserves": []
@@ -8955,23 +9198,6 @@
       ],
       "reserves": []
     },
-    "name-78санктпетербург": {
-      "name": "78 Санкт-Петербург",
-      "group": "Кинозалы Rutube",
-      "epg": false,
-      "selected": "https://bl.rutube.ru/livestream/bbf23277dbd0dd0e6a623526d4c3f8c9/index.m3u8?s=CxmCR-oF7gbAov_ctRHFUQ&e=2097192853",
-      "logo": "https://disbag.github.io/tvguide/logos/10b0c04f8645ff5ad7cc.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
     "name-amazonprimemansclub": {
       "name": "Amazon Prime Mans Club",
       "group": "Кинозалы Rutube",
@@ -9096,23 +9322,6 @@
       "epg": false,
       "selected": "https://bl.rutube.ru/livestream/b3019a8983105f5e33f038246f860c32/index.m3u8?s=ZuJleoGubSKY3TuSmH3gKA&e=2097407852",
       "logo": "https://disbag.github.io/tvguide/logos/adccb326251d618b1737.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "btvmd": {
-      "name": "БТВ",
-      "group": "Кинозалы Rutube",
-      "epg": false,
-      "selected": "https://bl.rutube.ru/livestream/671239d68ada3000a154a68efa0c7813/index.m3u8?s=mCsC8-hQMnCSpeY7U1v8GQ&e=2097192866",
-      "logo": "https://disbag.github.io/tvguide/logos/96c7d0609f0f55f8de4d.png",
       "quality": [
         1080,
         1920,
@@ -9491,23 +9700,6 @@
           ]
         }
       ]
-    },
-    "name-охотникирыболов": {
-      "name": "Охотник и рыболов",
-      "group": "Кинозалы Rutube",
-      "epg": false,
-      "selected": "https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=QzqPo5cuxaeOJDvPy-nBvg&e=2070623488",
-      "logo": "https://disbag.github.io/tvguide/logos/14e4ca3ca67e0d5cf687.png",
-      "quality": [
-        360,
-        640,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
     },
     "name-первоуральск": {
       "name": "Первоуральск",
@@ -9952,64 +10144,6 @@
         "rus"
       ],
       "reserves": []
-    },
-    "name-360": {
-      "name": "360",
-      "group": "Новостные",
-      "epg": false,
-      "selected": "https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/de8aeb1215e9a97c0f19.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "iptv-org",
-        "ngrch",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": [
-        {
-          "url": "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8",
-          "quality": [
-            1080,
-            1920,
-            "h264"
-          ],
-          "sources": [
-            "atlas",
-            "free",
-            "ngrch",
-            "snapshot"
-          ]
-        },
-        {
-          "url": "https://bl.rutube.ru/livestream/07beff61e617797db550cc3a5f6ad92b/index.m3u8?s=umfgJRJqY7cuZ5Z1h4bw1g&e=2097192868",
-          "quality": [
-            720,
-            1280,
-            "h264"
-          ],
-          "sources": [
-            "ngrch"
-          ]
-        },
-        {
-          "url": "https://streaming.thestream.cyou/live/7000.m3u8",
-          "quality": [
-            576,
-            1024,
-            "h264"
-          ],
-          "sources": [
-            "atlas",
-            "snapshot"
-          ]
-        }
-      ]
     },
     "name-cgtnrussian": {
       "name": "CGTN Russian",
@@ -11102,24 +11236,6 @@
       ],
       "reserves": []
     },
-    "name-rtdocumentary": {
-      "name": "RT Documentary",
-      "group": "Познавательные",
-      "epg": false,
-      "selected": "https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8",
-      "logo": "https://i.imgur.com/aeu5zIC.png",
-      "quality": [
-        720,
-        1280,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "iptv-org",
-        "rus"
-      ],
-      "reserves": []
-    },
     "name-rtд": {
       "name": "RTД",
       "group": "Познавательные",
@@ -11425,23 +11541,6 @@
         "iptv-org",
         "ngrch",
         "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-твоетв": {
-      "name": "Твоё ТВ",
-      "group": "Развлекательные",
-      "epg": false,
-      "selected": "https://tvoetv.space/tvoetv/index.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/a4e7a8f32d35b7049499.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
         "snapshot"
       ],
       "reserves": []
@@ -12084,26 +12183,6 @@
       ],
       "reserves": []
     },
-    "tavria": {
-      "name": "Таврия",
-      "group": "Региональные",
-      "epg": false,
-      "selected": "https://streaming.televizor-24-tochka.ru/live/24.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/2e36dd3fc5519f5a733d.png",
-      "quality": [
-        576,
-        1024,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "iptv-org",
-        "ngrch",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
     "tamyr": {
       "name": "Тамыр",
       "group": "Региональные",
@@ -12218,25 +12297,6 @@
         "atlas",
         "iptv-org",
         "rus"
-      ],
-      "reserves": []
-    },
-    "name-fontv": {
-      "name": "FON TV",
-      "group": "Спортивные",
-      "epg": false,
-      "selected": "https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8",
-      "logo": "https://disbag.github.io/tvguide/logos/59b717ded2a593744d51.png",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "iptv-org",
-        "rus",
-        "snapshot"
       ],
       "reserves": []
     },
@@ -12394,66 +12454,6 @@
         "atlas"
       ],
       "reserves": []
-    },
-    "name-рутв": {
-      "name": "РУ.ТВ",
-      "group": "Музыкальные",
-      "epg": false,
-      "selected": "https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https",
-      "quality": [
-        1080,
-        1920,
-        "hls-manifest"
-      ],
-      "logo": "https://disbag.github.io/tvguide/logos/9b3f9c74cf03703f7277.png",
-      "sources": [
-        "atlas",
-        "iptv-org",
-        "rus"
-      ],
-      "reserves": [
-        {
-          "url": "http://185.121.1.163:8083/RuTV/index.m3u8",
-          "quality": [
-            1080,
-            1920,
-            "hls-manifest"
-          ],
-          "sources": [
-            "atlas"
-          ]
-        }
-      ]
-    },
-    "name-шансонтв": {
-      "name": "Шансон ТВ",
-      "group": "Музыкальные",
-      "epg": false,
-      "selected": "http://catchup.videoline.ru/shanson/index.m3u8",
-      "quality": [
-        576,
-        1024,
-        "hls-manifest"
-      ],
-      "logo": "https://disbag.github.io/tvguide/logos/f728baa01f0fbbdbcfa3.png",
-      "sources": [
-        "atlas",
-        "iptv-org",
-        "rus"
-      ],
-      "reserves": [
-        {
-          "url": "https://hls-shansontv.cdnvideo.ru/shansontv/smil:shansontv.smil/playlist.m3u8",
-          "quality": [
-            512,
-            640,
-            "hls-manifest"
-          ],
-          "sources": [
-            "atlas"
-          ]
-        }
-      ]
     }
   },
   "missing_logos": [
@@ -12462,5 +12462,64 @@
     "name-ntv",
     "name-mma"
   ],
-  "music_manifest_utc": "2026-12-28T12:18:35.946588+00:00"
+  "music_manifest_utc": "2026-12-28T12:18:35.946588+00:00",
+  "epg_sources": {
+    "name-азиатскиебоевики": "antenna",
+    "name-азиатскиеужасы": "antenna",
+    "name-аморал": "antenna",
+    "name-аниме": "antenna",
+    "name-боевики": "antenna",
+    "name-боевыеискусства": "antenna",
+    "name-великаяотечественная": "antenna",
+    "name-вестерны": "antenna",
+    "name-военные": "antenna",
+    "name-восточнаяевропа": "antenna",
+    "name-выживание": "antenna",
+    "name-высокийрейтинг": "antenna",
+    "name-голливудскаяклассика": "antenna",
+    "name-детективы": "antenna",
+    "name-длявсейсемьи": "antenna",
+    "name-канадаиавстралия": "antenna",
+    "name-кино2000-х": "antenna",
+    "name-кино70-х": "antenna",
+    "name-кино80-х": "antenna",
+    "name-китайигонконг": "antenna",
+    "name-комедииужасов": "antenna",
+    "name-комедийныебоевики": "antenna",
+    "name-космосибудущее": "antenna",
+    "name-криминал": "antenna",
+    "name-криминальныекомедии": "antenna",
+    "name-мафияигангстеры": "antenna",
+    "name-мистика": "antenna",
+    "name-новинки": "antenna",
+    "name-нуар": "antenna",
+    "name-ограбления": "antenna",
+    "name-пореальнымсобытиям": "antenna",
+    "name-проживотных": "antenna",
+    "name-психологическиетриллеры": "antenna",
+    "name-ретрофантастика": "antenna",
+    "name-романтическиекомедии": "antenna",
+    "name-российскиекомедии": "antenna",
+    "name-семейныекомедии": "antenna",
+    "name-сказки": "antenna",
+    "name-советскиедетективы": "antenna",
+    "name-советскиекомедии": "antenna",
+    "name-тюрьмаипобег": "antenna",
+    "name-фильмыкатастрофы": "antenna",
+    "name-экранизации": "antenna",
+    "name-эпосыилегенды": "antenna",
+    "btvmd": "lite",
+    "name-78санктпетербург": "lite",
+    "name-starfamily": "lite",
+    "name-шансонтв": "lite",
+    "tavria": "lite",
+    "name-360": "one",
+    "name-bollywood": "one",
+    "name-fontv": "one",
+    "name-rtdocumentary": "one",
+    "name-охотникирыболов": "one",
+    "name-рутв": "one",
+    "name-твоетв": "one"
+  },
+  "guide_utc": "2026-12-28T13:08:00.360425+00:00"
 }

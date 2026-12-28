@@ -77,6 +77,7 @@ def refresh_schedule(base, old, channels, target):
                  with_reserves=sum(bool(row['reserves']) for row in rows.values()))
     doc = dict(old, channels=rows, guide_utc=now.isoformat(), stats=stats,
                missing_logos=[c.id for c in channels if not c.logo])
+    doc.pop('epg_sources', None)
     lines = [(c, build.Stream(rows[c.id]['selected'], 'pages')) for c in channels]
     (target/'tv.m3u').write_text(build.playlist(lines, base+'/guide.xml.gz'), encoding='utf8')
     (target/'guide.xml.gz').write_bytes(gzip.compress(ET.tostring(guide, encoding='utf-8',

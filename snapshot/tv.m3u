@@ -439,6 +439,118 @@ http://185.121.1.163:8083/THTMusic/index.m3u8
 https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="viva-rus" tvg-logo="https://disbag.github.io/tvguide/logos/f71e343f4e3cc9439feb.png" group-title="Музыкальные",VIVA Russia
 https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
+#EXTINF:-1 tvg-id="name-bollywood" tvg-logo="https://disbag.github.io/tvguide/logos/7c2fd9e5b2d0f1b3a31c.png" group-title="Кино и сериалы",Bollywood
+http://185.121.1.163:8083/Bollywood/index.m3u8
+#EXTINF:-1 tvg-id="name-starfamily" tvg-logo="https://i.imgur.com/eGuGHnZ.png" group-title="Кино и сериалы",Star Family
+https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
+#EXTINF:-1 tvg-id="name-азиатскиебоевики" tvg-logo="https://disbag.github.io/tvguide/logos/2102d6d1ad2eb8939298.png" group-title="Кинозалы Antenna",Азиатские боевики
+https://live.antenna-tv.com/aziatskie-boeviki/index.m3u8
+#EXTINF:-1 tvg-id="name-азиатскиеужасы" tvg-logo="https://disbag.github.io/tvguide/logos/59e6c149cdaf0e08021e.png" group-title="Кинозалы Antenna",Азиатские ужасы
+https://live.antenna-tv.com/aziatskie-uzhasy/index.m3u8
+#EXTINF:-1 tvg-id="name-аморал" tvg-logo="https://disbag.github.io/tvguide/logos/44c4d251e23a80afd08a.png" group-title="Кинозалы Antenna",Аморал
+https://live.antenna-tv.com/amoral/index.m3u8
+#EXTINF:-1 tvg-id="name-аниме" tvg-logo="https://disbag.github.io/tvguide/logos/1bb66b006ba511a063af.png" group-title="Кинозалы Antenna",Аниме
+https://live.antenna-tv.com/anime/index.m3u8
+#EXTINF:-1 tvg-id="name-боевики" tvg-logo="https://disbag.github.io/tvguide/logos/a6ef84ddfde1f6969c9c.png" group-title="Кинозалы Antenna",Боевики
+https://live.antenna-tv.com/boeviki/index.m3u8
+#EXTINF:-1 tvg-id="name-боевыеискусства" tvg-logo="https://disbag.github.io/tvguide/logos/482999a332a0baab4af1.png" group-title="Кинозалы Antenna",Боевые искусства
+https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
+#EXTINF:-1 tvg-id="name-великаяотечественная" tvg-logo="https://disbag.github.io/tvguide/logos/7ce11ccb07aa5d12850c.png" group-title="Кинозалы Antenna",Великая Отечественная
+https://live.antenna-tv.com/vov/index.m3u8
+#EXTINF:-1 tvg-id="name-вестерны" tvg-logo="https://disbag.github.io/tvguide/logos/2f8e8c4b57c53a35d16a.png" group-title="Кинозалы Antenna",Вестерны
+https://live.antenna-tv.com/vesterny/index.m3u8
+#EXTINF:-1 tvg-id="name-военные" tvg-logo="https://disbag.github.io/tvguide/logos/19fdd22775666b754198.png" group-title="Кинозалы Antenna",Военные
+https://live.antenna-tv.com/voennye/index.m3u8
+#EXTINF:-1 tvg-id="name-восточнаяевропа" tvg-logo="https://disbag.github.io/tvguide/logos/b021c482bdc6818d637e.png" group-title="Кинозалы Antenna",Восточная Европа
+https://live.antenna-tv.com/vostochnaya-evropa/index.m3u8
+#EXTINF:-1 tvg-id="name-выживание" tvg-logo="https://disbag.github.io/tvguide/logos/4bff245bb912c910e87c.png" group-title="Кинозалы Antenna",Выживание
+https://live.antenna-tv.com/vyzhivanie/index.m3u8
+#EXTINF:-1 tvg-id="name-высокийрейтинг" tvg-logo="https://disbag.github.io/tvguide/logos/79db9e20f5049dad9840.png" group-title="Кинозалы Antenna",Высокий рейтинг
+https://live.antenna-tv.com/top-rating/index.m3u8
+#EXTINF:-1 tvg-id="name-голливудскаяклассика" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-gollivudskaya-klassika.png" group-title="Кинозалы Antenna",Голливудская классика
+https://live.antenna-tv.com/gollivud-klassika/index.m3u8
+#EXTINF:-1 tvg-id="name-детективы" tvg-logo="https://disbag.github.io/tvguide/logos/f7461333451c0b8f448f.png" group-title="Кинозалы Antenna",Детективы
+https://live.antenna-tv.com/detektivy/index.m3u8
+#EXTINF:-1 tvg-id="name-длявсейсемьи" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-dlya-vsey-semi.png" group-title="Кинозалы Antenna",Для всей семьи
+https://live.antenna-tv.com/dlya-semi/index.m3u8
+#EXTINF:-1 tvg-id="name-канадаиавстралия" tvg-logo="https://disbag.github.io/tvguide/logos/6a64c4f157b82819b3e0.png" group-title="Кинозалы Antenna",Канада и Австралия
+https://live.antenna-tv.com/kanada-avstraliya/index.m3u8
+#EXTINF:-1 tvg-id="name-кино2000-х" tvg-logo="https://disbag.github.io/tvguide/logos/1f75939fec466547e0a2.png" group-title="Кинозалы Antenna",Кино 2000-х
+https://live.antenna-tv.com/2000s/index.m3u8
+#EXTINF:-1 tvg-id="name-кино70-х" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kino-70-kh.png" group-title="Кинозалы Antenna",Кино 70-х
+https://live.antenna-tv.com/70s/index.m3u8
+#EXTINF:-1 tvg-id="name-кино80-х" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kino-80-kh.png" group-title="Кинозалы Antenna",Кино 80-х
+https://live.antenna-tv.com/80s/index.m3u8
+#EXTINF:-1 tvg-id="name-китайигонконг" tvg-logo="https://disbag.github.io/tvguide/logos/e3f100fa7669ac89ef52.png" group-title="Кинозалы Antenna",Китай и Гонконг
+https://live.antenna-tv.com/kitay/index.m3u8
+#EXTINF:-1 tvg-id="name-комедииужасов" tvg-logo="https://disbag.github.io/tvguide/logos/70e5d0257f5277f89c95.png" group-title="Кинозалы Antenna",Комедии ужасов
+https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
+#EXTINF:-1 tvg-id="name-комедийныебоевики" tvg-logo="https://disbag.github.io/tvguide/logos/b313f6c7ba18057ade76.png" group-title="Кинозалы Antenna",Комедийные боевики
+https://live.antenna-tv.com/komedii-boeviki/index.m3u8
+#EXTINF:-1 tvg-id="name-космосибудущее" tvg-logo="https://disbag.github.io/tvguide/logos/e5a6a5f5800616ebb072.png" group-title="Кинозалы Antenna",Космос и будущее
+https://live.antenna-tv.com/kosmos/index.m3u8
+#EXTINF:-1 tvg-id="name-криминал" tvg-logo="https://disbag.github.io/tvguide/logos/e40bd67689aaf900f6db.png" group-title="Кинозалы Antenna",Криминал
+https://live.antenna-tv.com/kriminal-film/index.m3u8
+#EXTINF:-1 tvg-id="name-криминальныекомедии" tvg-logo="https://disbag.github.io/tvguide/logos/05812fbb0c2abcc69433.png" group-title="Кинозалы Antenna",Криминальные комедии
+https://live.antenna-tv.com/krimkom/index.m3u8
+#EXTINF:-1 tvg-id="name-мафияигангстеры" tvg-logo="https://disbag.github.io/tvguide/logos/d914db7fcd6511c7004e.png" group-title="Кинозалы Antenna",Мафия и гангстеры
+https://live.antenna-tv.com/mafiya/index.m3u8
+#EXTINF:-1 tvg-id="name-мистика" tvg-logo="https://disbag.github.io/tvguide/logos/74f602bb1605aa6ccc5b.png" group-title="Кинозалы Antenna",Мистика
+https://live.antenna-tv.com/mistika/index.m3u8
+#EXTINF:-1 tvg-id="name-новинки" tvg-logo="https://disbag.github.io/tvguide/logos/b6c2eb1bc5e8fd22a2aa.png" group-title="Кинозалы Antenna",Новинки
+https://live.antenna-tv.com/novinki/index.m3u8
+#EXTINF:-1 tvg-id="name-нуар" tvg-logo="https://disbag.github.io/tvguide/logos/d44d4982d0e395d00eb6.png" group-title="Кинозалы Antenna",Нуар
+https://live.antenna-tv.com/noir/index.m3u8
+#EXTINF:-1 tvg-id="name-ограбления" tvg-logo="https://disbag.github.io/tvguide/logos/ab26b1c5b28b0c727215.png" group-title="Кинозалы Antenna",Ограбления
+https://live.antenna-tv.com/ogrableniya/index.m3u8
+#EXTINF:-1 tvg-id="name-пореальнымсобытиям" tvg-logo="https://disbag.github.io/tvguide/logos/808f798d432c94419c68.png" group-title="Кинозалы Antenna",По реальным событиям
+https://live.antenna-tv.com/realnye-sobytiya/index.m3u8
+#EXTINF:-1 tvg-id="name-проживотных" tvg-logo="https://disbag.github.io/tvguide/logos/cc6c5cfdc852b0cb9dc1.png" group-title="Кинозалы Antenna",Про животных
+https://live.antenna-tv.com/pro-zhivotnyh/index.m3u8
+#EXTINF:-1 tvg-id="name-психологическиетриллеры" tvg-logo="https://disbag.github.io/tvguide/logos/1db404e97a51ffe17075.png" group-title="Кинозалы Antenna",Психологические триллеры
+https://live.antenna-tv.com/psy-trillery/index.m3u8
+#EXTINF:-1 tvg-id="name-ретрофантастика" tvg-logo="https://disbag.github.io/tvguide/logos/369566e0ac43d6ddff13.png" group-title="Кинозалы Antenna",Ретро-фантастика
+https://live.antenna-tv.com/retro-fantastika/index.m3u8
+#EXTINF:-1 tvg-id="name-романтическиекомедии" tvg-logo="https://disbag.github.io/tvguide/logos/3bc07cebe0876430c7bc.png" group-title="Кинозалы Antenna",Романтические комедии
+https://live.antenna-tv.com/romkom/index.m3u8
+#EXTINF:-1 tvg-id="name-российскиекомедии" tvg-logo="https://disbag.github.io/tvguide/logos/b97ede743e28810db329.png" group-title="Кинозалы Antenna",Российские комедии
+https://live.antenna-tv.com/russkie-komedii/index.m3u8
+#EXTINF:-1 tvg-id="name-семейныекомедии" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-semeynye-komedii.png" group-title="Кинозалы Antenna",Семейные комедии
+https://live.antenna-tv.com/semeynye-komedii/index.m3u8
+#EXTINF:-1 tvg-id="name-сказки" tvg-logo="https://disbag.github.io/tvguide/logos/fcb6e3addfeaad5e8b66.png" group-title="Кинозалы Antenna",Сказки
+https://live.antenna-tv.com/skazki/index.m3u8
+#EXTINF:-1 tvg-id="name-советскиедетективы" tvg-logo="https://disbag.github.io/tvguide/logos/c7c9a4ab3852021d5acb.png" group-title="Кинозалы Antenna",Советские детективы
+https://live.antenna-tv.com/sovetskie-detektivy/index.m3u8
+#EXTINF:-1 tvg-id="name-советскиекомедии" tvg-logo="https://disbag.github.io/tvguide/logos/88d2f66a136a2905b895.png" group-title="Кинозалы Antenna",Советские комедии
+https://live.antenna-tv.com/sovetskie-komedii/index.m3u8
+#EXTINF:-1 tvg-id="name-тюрьмаипобег" tvg-logo="https://disbag.github.io/tvguide/logos/35f5044be29293bc6225.png" group-title="Кинозалы Antenna",Тюрьма и побег
+https://live.antenna-tv.com/tyurma/index.m3u8
+#EXTINF:-1 tvg-id="name-фильмыкатастрофы" tvg-logo="https://disbag.github.io/tvguide/logos/9d252310a43b83bcdde2.png" group-title="Кинозалы Antenna",Фильмы-катастрофы
+https://live.antenna-tv.com/katastrofy/index.m3u8
+#EXTINF:-1 tvg-id="name-экранизации" tvg-logo="https://disbag.github.io/tvguide/logos/bec4b624b63103565607.png" group-title="Кинозалы Antenna",Экранизации
+https://live.antenna-tv.com/ekranizacii/index.m3u8
+#EXTINF:-1 tvg-id="name-эпосыилегенды" tvg-logo="https://disbag.github.io/tvguide/logos/e8efbedf12692e03c834.png" group-title="Кинозалы Antenna",Эпосы и легенды
+https://live.antenna-tv.com/epos/index.m3u8
+#EXTINF:-1 tvg-id="name-78санктпетербург" tvg-logo="https://disbag.github.io/tvguide/logos/10b0c04f8645ff5ad7cc.png" group-title="Кинозалы Rutube",78 Санкт-Петербург
+https://bl.rutube.ru/livestream/bbf23277dbd0dd0e6a623526d4c3f8c9/index.m3u8?s=CxmCR-oF7gbAov_ctRHFUQ&e=2097192853
+#EXTINF:-1 tvg-id="btvmd" tvg-logo="https://disbag.github.io/tvguide/logos/96c7d0609f0f55f8de4d.png" group-title="Кинозалы Rutube",БТВ
+https://bl.rutube.ru/livestream/671239d68ada3000a154a68efa0c7813/index.m3u8?s=mCsC8-hQMnCSpeY7U1v8GQ&e=2097192866
+#EXTINF:-1 tvg-id="name-охотникирыболов" tvg-logo="https://disbag.github.io/tvguide/logos/14e4ca3ca67e0d5cf687.png" group-title="Кинозалы Rutube",Охотник и рыболов
+https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=QzqPo5cuxaeOJDvPy-nBvg&e=2070623488
+#EXTINF:-1 tvg-id="name-360" tvg-logo="https://disbag.github.io/tvguide/logos/de8aeb1215e9a97c0f19.png" group-title="Новостные",360
+https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8
+#EXTINF:-1 tvg-id="name-rtdocumentary" tvg-logo="https://i.imgur.com/aeu5zIC.png" group-title="Познавательные",RT Documentary
+https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
+#EXTINF:-1 tvg-id="name-твоетв" tvg-logo="https://disbag.github.io/tvguide/logos/a4e7a8f32d35b7049499.png" group-title="Развлекательные",Твоё ТВ
+https://tvoetv.space/tvoetv/index.m3u8
+#EXTINF:-1 tvg-id="tavria" tvg-logo="https://disbag.github.io/tvguide/logos/2e36dd3fc5519f5a733d.png" group-title="Региональные",Таврия
+https://streaming.televizor-24-tochka.ru/live/24.m3u8
+#EXTINF:-1 tvg-id="name-fontv" tvg-logo="https://disbag.github.io/tvguide/logos/59b717ded2a593744d51.png" group-title="Спортивные",FON TV
+https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8
+#EXTINF:-1 tvg-id="name-рутв" tvg-logo="https://disbag.github.io/tvguide/logos/9b3f9c74cf03703f7277.png" group-title="Музыкальные",РУ.ТВ
+https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
+#EXTINF:-1 tvg-id="name-шансонтв" tvg-logo="https://disbag.github.io/tvguide/logos/f728baa01f0fbbdbcfa3.png" group-title="Музыкальные",Шансон ТВ
+http://catchup.videoline.ru/shanson/index.m3u8
 #EXTINF:-1 tvg-id="name-chassepeche" tvg-logo="https://i.imgur.com/ZIS2ZQ1.png" group-title="Активный отдых",Chasse & Peche
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="name-nashatema" tvg-logo="https://i.imgur.com/67ZVDKW.png" group-title="Активный отдых",Nasha Tema
@@ -521,8 +633,6 @@ https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v
 https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8
 #EXTINF:-1 tvg-id="name-balabol" tvg-logo="https://disbag.github.io/tvguide/logos/d32b3d887c6c86642f72.png" group-title="Кино и сериалы",Balabol
 https://cdn-dvr.ntv.ru/Balabol/index.m3u8
-#EXTINF:-1 tvg-id="name-bollywood" tvg-logo="https://disbag.github.io/tvguide/logos/7c2fd9e5b2d0f1b3a31c.png" group-title="Кино и сериалы",Bollywood
-http://185.121.1.163:8083/Bollywood/index.m3u8
 #EXTINF:-1 tvg-id="name-horosheekino" tvg-logo="https://i.imgur.com/ZbOqfy4.png" group-title="Кино и сериалы",Horoshee Kino
 https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
 #EXTINF:-1 tvg-id="name-indiyskoyekino" tvg-logo="https://i.imgur.com/LL8GyCh.png" group-title="Кино и сериалы",Indiyskoye Kino
@@ -553,8 +663,6 @@ https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8
 https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8
 #EXTINF:-1 tvg-id="name-starcinema" tvg-logo="https://disbag.github.io/tvguide/logos/fd95ae433c222696c81d.png" group-title="Кино и сериалы",Star Cinema
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4158
-#EXTINF:-1 tvg-id="name-starfamily" tvg-logo="https://i.imgur.com/eGuGHnZ.png" group-title="Кино и сериалы",Star Family
-https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="name-tvpro" tvg-logo="https://disbag.github.io/tvguide/logos/a7f42940b9ef3f9900c1.png" group-title="Кино и сериалы",TV Pro
 http://rtmp.tvpro-online.ru/hls/ch1.m3u8
 #EXTINF:-1 tvg-id="name-tv1000russiankinoglobal" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TV1000_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE_2014.png/1280px-TV1000_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE_2014.png" group-title="Кино и сериалы",TV1000 Russian Kino Global
@@ -607,38 +715,8 @@ https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-i/index.m3u8
 https://rpn3.bozztv.com/dvrfl07/ushba45/index.m3u8
 #EXTINF:-1 tvg-id="name-шоубеннихилла" tvg-logo="https://disbag.github.io/tvguide/logos/4283c895ac3ce41d7d32.png" group-title="Кинозалы",Шоу Бенни Хилла
 https://rpn3.bozztv.com/dvrfl07/ushba62/index.m3u8
-#EXTINF:-1 tvg-id="name-азиатскиебоевики" tvg-logo="https://disbag.github.io/tvguide/logos/2102d6d1ad2eb8939298.png" group-title="Кинозалы Antenna",Азиатские боевики
-https://live.antenna-tv.com/aziatskie-boeviki/index.m3u8
-#EXTINF:-1 tvg-id="name-азиатскиеужасы" tvg-logo="https://disbag.github.io/tvguide/logos/59e6c149cdaf0e08021e.png" group-title="Кинозалы Antenna",Азиатские ужасы
-https://live.antenna-tv.com/aziatskie-uzhasy/index.m3u8
-#EXTINF:-1 tvg-id="name-аморал" tvg-logo="https://disbag.github.io/tvguide/logos/44c4d251e23a80afd08a.png" group-title="Кинозалы Antenna",Аморал
-https://live.antenna-tv.com/amoral/index.m3u8
-#EXTINF:-1 tvg-id="name-аниме" tvg-logo="https://disbag.github.io/tvguide/logos/1bb66b006ba511a063af.png" group-title="Кинозалы Antenna",Аниме
-https://live.antenna-tv.com/anime/index.m3u8
-#EXTINF:-1 tvg-id="name-боевики" tvg-logo="https://disbag.github.io/tvguide/logos/a6ef84ddfde1f6969c9c.png" group-title="Кинозалы Antenna",Боевики
-https://live.antenna-tv.com/boeviki/index.m3u8
-#EXTINF:-1 tvg-id="name-боевыеискусства" tvg-logo="https://disbag.github.io/tvguide/logos/482999a332a0baab4af1.png" group-title="Кинозалы Antenna",Боевые искусства
-https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
-#EXTINF:-1 tvg-id="name-великаяотечественная" tvg-logo="https://disbag.github.io/tvguide/logos/7ce11ccb07aa5d12850c.png" group-title="Кинозалы Antenna",Великая Отечественная
-https://live.antenna-tv.com/vov/index.m3u8
-#EXTINF:-1 tvg-id="name-вестерны" tvg-logo="https://disbag.github.io/tvguide/logos/2f8e8c4b57c53a35d16a.png" group-title="Кинозалы Antenna",Вестерны
-https://live.antenna-tv.com/vesterny/index.m3u8
-#EXTINF:-1 tvg-id="name-военные" tvg-logo="https://disbag.github.io/tvguide/logos/19fdd22775666b754198.png" group-title="Кинозалы Antenna",Военные
-https://live.antenna-tv.com/voennye/index.m3u8
-#EXTINF:-1 tvg-id="name-восточнаяевропа" tvg-logo="https://disbag.github.io/tvguide/logos/b021c482bdc6818d637e.png" group-title="Кинозалы Antenna",Восточная Европа
-https://live.antenna-tv.com/vostochnaya-evropa/index.m3u8
-#EXTINF:-1 tvg-id="name-выживание" tvg-logo="https://disbag.github.io/tvguide/logos/4bff245bb912c910e87c.png" group-title="Кинозалы Antenna",Выживание
-https://live.antenna-tv.com/vyzhivanie/index.m3u8
-#EXTINF:-1 tvg-id="name-высокийрейтинг" tvg-logo="https://disbag.github.io/tvguide/logos/79db9e20f5049dad9840.png" group-title="Кинозалы Antenna",Высокий рейтинг
-https://live.antenna-tv.com/top-rating/index.m3u8
-#EXTINF:-1 tvg-id="name-голливудскаяклассика" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-gollivudskaya-klassika.png" group-title="Кинозалы Antenna",Голливудская классика
-https://live.antenna-tv.com/gollivud-klassika/index.m3u8
-#EXTINF:-1 tvg-id="name-детективы" tvg-logo="https://disbag.github.io/tvguide/logos/f7461333451c0b8f448f.png" group-title="Кинозалы Antenna",Детективы
-https://live.antenna-tv.com/detektivy/index.m3u8
 #EXTINF:-1 tvg-id="name-детское" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-detskoe.png" group-title="Кинозалы Antenna",Детское
 https://live.antenna-tv.com/detskoe/index.m3u8
-#EXTINF:-1 tvg-id="name-длявсейсемьи" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-dlya-vsey-semi.png" group-title="Кинозалы Antenna",Для всей семьи
-https://live.antenna-tv.com/dlya-semi/index.m3u8
 #EXTINF:-1 tvg-id="name-женское" tvg-logo="https://disbag.github.io/tvguide/logos/b96bfddf259f9e62fdc7.png" group-title="Кинозалы Antenna",Женское
 https://live.antenna-tv.com/zhenskoe/index.m3u8
 #EXTINF:-1 tvg-id="name-индийское" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-indiyskoe.png" group-title="Кинозалы Antenna",Индийское
@@ -697,92 +775,34 @@ https://live.antenna-tv.com/kadr-uzhasy/index.m3u8
 https://live.antenna-tv.com/kadr-fantastika/index.m3u8
 #EXTINF:-1 tvg-id="name-кадрхиты" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kadr-khity.png" group-title="Кинозалы Antenna",КАДР Хиты
 https://live.antenna-tv.com/kadr-hity/index.m3u8
-#EXTINF:-1 tvg-id="name-канадаиавстралия" tvg-logo="https://disbag.github.io/tvguide/logos/6a64c4f157b82819b3e0.png" group-title="Кинозалы Antenna",Канада и Австралия
-https://live.antenna-tv.com/kanada-avstraliya/index.m3u8
-#EXTINF:-1 tvg-id="name-кино2000-х" tvg-logo="https://disbag.github.io/tvguide/logos/1f75939fec466547e0a2.png" group-title="Кинозалы Antenna",Кино 2000-х
-https://live.antenna-tv.com/2000s/index.m3u8
-#EXTINF:-1 tvg-id="name-кино70-х" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kino-70-kh.png" group-title="Кинозалы Antenna",Кино 70-х
-https://live.antenna-tv.com/70s/index.m3u8
-#EXTINF:-1 tvg-id="name-кино80-х" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kino-80-kh.png" group-title="Кинозалы Antenna",Кино 80-х
-https://live.antenna-tv.com/80s/index.m3u8
-#EXTINF:-1 tvg-id="name-китайигонконг" tvg-logo="https://disbag.github.io/tvguide/logos/e3f100fa7669ac89ef52.png" group-title="Кинозалы Antenna",Китай и Гонконг
-https://live.antenna-tv.com/kitay/index.m3u8
-#EXTINF:-1 tvg-id="name-комедииужасов" tvg-logo="https://disbag.github.io/tvguide/logos/70e5d0257f5277f89c95.png" group-title="Кинозалы Antenna",Комедии ужасов
-https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
-#EXTINF:-1 tvg-id="name-комедийныебоевики" tvg-logo="https://disbag.github.io/tvguide/logos/b313f6c7ba18057ade76.png" group-title="Кинозалы Antenna",Комедийные боевики
-https://live.antenna-tv.com/komedii-boeviki/index.m3u8
 #EXTINF:-1 tvg-id="name-корейское" tvg-logo="https://disbag.github.io/tvguide/logos/b002f6c6fd21bae6adbc.png" group-title="Кинозалы Antenna",Корейское
 https://live.antenna-tv.com/koreyskoe/index.m3u8
-#EXTINF:-1 tvg-id="name-космосибудущее" tvg-logo="https://disbag.github.io/tvguide/logos/e5a6a5f5800616ebb072.png" group-title="Кинозалы Antenna",Космос и будущее
-https://live.antenna-tv.com/kosmos/index.m3u8
-#EXTINF:-1 tvg-id="name-криминал" tvg-logo="https://disbag.github.io/tvguide/logos/e40bd67689aaf900f6db.png" group-title="Кинозалы Antenna",Криминал
-https://live.antenna-tv.com/kriminal-film/index.m3u8
-#EXTINF:-1 tvg-id="name-криминальныекомедии" tvg-logo="https://disbag.github.io/tvguide/logos/05812fbb0c2abcc69433.png" group-title="Кинозалы Antenna",Криминальные комедии
-https://live.antenna-tv.com/krimkom/index.m3u8
-#EXTINF:-1 tvg-id="name-мафияигангстеры" tvg-logo="https://disbag.github.io/tvguide/logos/d914db7fcd6511c7004e.png" group-title="Кинозалы Antenna",Мафия и гангстеры
-https://live.antenna-tv.com/mafiya/index.m3u8
 #EXTINF:-1 tvg-id="name-мелодрамы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-melodramy.png" group-title="Кинозалы Antenna",Мелодрамы
 https://bl.rutube.ru/livestream/73cbe695b3c624629c2ff056e38ead75/index.m3u8?s=jUGTOQmp5gh8dKvo_8cYiw&e=2097192835
-#EXTINF:-1 tvg-id="name-мистика" tvg-logo="https://disbag.github.io/tvguide/logos/74f602bb1605aa6ccc5b.png" group-title="Кинозалы Antenna",Мистика
-https://live.antenna-tv.com/mistika/index.m3u8
 #EXTINF:-1 tvg-id="name-монстрыизомбы" tvg-logo="https://disbag.github.io/tvguide/logos/f42498bb1c5b5c7f815e.png" group-title="Кинозалы Antenna",Монстры и зомбы
 https://live.antenna-tv.com/monstry/index.m3u8
 #EXTINF:-1 tvg-id="name-немецкое" tvg-logo="https://disbag.github.io/tvguide/logos/f4e35aca5aaca2a06efe.png" group-title="Кинозалы Antenna",Немецкое
 https://live.antenna-tv.com/nemeckoe/index.m3u8
-#EXTINF:-1 tvg-id="name-новинки" tvg-logo="https://disbag.github.io/tvguide/logos/b6c2eb1bc5e8fd22a2aa.png" group-title="Кинозалы Antenna",Новинки
-https://live.antenna-tv.com/novinki/index.m3u8
 #EXTINF:-1 tvg-id="name-новогоднее" tvg-logo="https://disbag.github.io/tvguide/logos/9a59838f9e4828ef6f90.png" group-title="Кинозалы Antenna",Новогоднее
 https://live.antenna-tv.com/novogodnee/index.m3u8
-#EXTINF:-1 tvg-id="name-нуар" tvg-logo="https://disbag.github.io/tvguide/logos/d44d4982d0e395d00eb6.png" group-title="Кинозалы Antenna",Нуар
-https://live.antenna-tv.com/noir/index.m3u8
-#EXTINF:-1 tvg-id="name-ограбления" tvg-logo="https://disbag.github.io/tvguide/logos/ab26b1c5b28b0c727215.png" group-title="Кинозалы Antenna",Ограбления
-https://live.antenna-tv.com/ogrableniya/index.m3u8
-#EXTINF:-1 tvg-id="name-пореальнымсобытиям" tvg-logo="https://disbag.github.io/tvguide/logos/808f798d432c94419c68.png" group-title="Кинозалы Antenna",По реальным событиям
-https://live.antenna-tv.com/realnye-sobytiya/index.m3u8
 #EXTINF:-1 tvg-id="name-подростковое" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-podrostkovoe.png" group-title="Кинозалы Antenna",Подростковое
 https://live.antenna-tv.com/podrostki/index.m3u8
-#EXTINF:-1 tvg-id="name-проживотных" tvg-logo="https://disbag.github.io/tvguide/logos/cc6c5cfdc852b0cb9dc1.png" group-title="Кинозалы Antenna",Про животных
-https://live.antenna-tv.com/pro-zhivotnyh/index.m3u8
-#EXTINF:-1 tvg-id="name-психологическиетриллеры" tvg-logo="https://disbag.github.io/tvguide/logos/1db404e97a51ffe17075.png" group-title="Кинозалы Antenna",Психологические триллеры
-https://live.antenna-tv.com/psy-trillery/index.m3u8
-#EXTINF:-1 tvg-id="name-ретрофантастика" tvg-logo="https://disbag.github.io/tvguide/logos/369566e0ac43d6ddff13.png" group-title="Кинозалы Antenna",Ретро-фантастика
-https://live.antenna-tv.com/retro-fantastika/index.m3u8
-#EXTINF:-1 tvg-id="name-романтическиекомедии" tvg-logo="https://disbag.github.io/tvguide/logos/3bc07cebe0876430c7bc.png" group-title="Кинозалы Antenna",Романтические комедии
-https://live.antenna-tv.com/romkom/index.m3u8
-#EXTINF:-1 tvg-id="name-российскиекомедии" tvg-logo="https://disbag.github.io/tvguide/logos/b97ede743e28810db329.png" group-title="Кинозалы Antenna",Российские комедии
-https://live.antenna-tv.com/russkie-komedii/index.m3u8
 #EXTINF:-1 tvg-id="name-российское" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-rossiyskoe.png" group-title="Кинозалы Antenna",Российское
 https://live.antenna-tv.com/rossiyskoe/index.m3u8
 #EXTINF:-1 tvg-id="name-сваты" tvg-logo="https://disbag.github.io/tvguide/logos/989ee275f134dbfcd06f.png" group-title="Кинозалы Antenna",Сваты
 https://live.antenna-tv.com/eshe-svaty/index.m3u8
-#EXTINF:-1 tvg-id="name-семейныекомедии" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-semeynye-komedii.png" group-title="Кинозалы Antenna",Семейные комедии
-https://live.antenna-tv.com/semeynye-komedii/index.m3u8
-#EXTINF:-1 tvg-id="name-сказки" tvg-logo="https://disbag.github.io/tvguide/logos/fcb6e3addfeaad5e8b66.png" group-title="Кинозалы Antenna",Сказки
-https://live.antenna-tv.com/skazki/index.m3u8
 #EXTINF:-1 tvg-id="name-скандинавское" tvg-logo="https://disbag.github.io/tvguide/logos/1ffaf2d68c3908043a49.png" group-title="Кинозалы Antenna",Скандинавское
 https://live.antenna-tv.com/skandinavskoe/index.m3u8
-#EXTINF:-1 tvg-id="name-советскиедетективы" tvg-logo="https://disbag.github.io/tvguide/logos/c7c9a4ab3852021d5acb.png" group-title="Кинозалы Antenna",Советские детективы
-https://live.antenna-tv.com/sovetskie-detektivy/index.m3u8
-#EXTINF:-1 tvg-id="name-советскиекомедии" tvg-logo="https://disbag.github.io/tvguide/logos/88d2f66a136a2905b895.png" group-title="Кинозалы Antenna",Советские комедии
-https://live.antenna-tv.com/sovetskie-komedii/index.m3u8
 #EXTINF:-1 tvg-id="name-советское" tvg-logo="https://disbag.github.io/tvguide/logos/47bae4d7314e23585bf9.png" group-title="Кинозалы Antenna",Советское
 https://live.antenna-tv.com/sovetskoe/index.m3u8
 #EXTINF:-1 tvg-id="name-турецкое" tvg-logo="https://disbag.github.io/tvguide/logos/cdf18da005ce5484b566.png" group-title="Кинозалы Antenna",Турецкое
 https://live.antenna-tv.com/tureckoe/index.m3u8
-#EXTINF:-1 tvg-id="name-тюрьмаипобег" tvg-logo="https://disbag.github.io/tvguide/logos/35f5044be29293bc6225.png" group-title="Кинозалы Antenna",Тюрьма и побег
-https://live.antenna-tv.com/tyurma/index.m3u8
 #EXTINF:-1 tvg-id="name-ужасы" tvg-logo="https://disbag.github.io/tvguide/logos/f81b59c4a6aa9cc62fe2.png" group-title="Кинозалы Antenna",Ужасы
 https://bl.rutube.ru/livestream/1e74326173960505fb60f107e132fe6f/index.m3u8?s=ng8Jm6ShNeAwOG-DHvHlHQ&e=2097192836
-#EXTINF:-1 tvg-id="name-фильмыкатастрофы" tvg-logo="https://disbag.github.io/tvguide/logos/9d252310a43b83bcdde2.png" group-title="Кинозалы Antenna",Фильмы-катастрофы
-https://live.antenna-tv.com/katastrofy/index.m3u8
 #EXTINF:-1 tvg-id="name-фэнтези" tvg-logo="https://disbag.github.io/tvguide/logos/a7e57fb3e19612b70831.png" group-title="Кинозалы Antenna",Фэнтези
 https://bl.rutube.ru/livestream/40fce8bc38735c864c0369228a72e59b/index.m3u8?s=ObNaen1EwL-_0h97xteiEw&e=2097192835
 #EXTINF:-1 tvg-id="name-шпионское" tvg-logo="https://disbag.github.io/tvguide/logos/c778e276fd30e5de62b2.png" group-title="Кинозалы Antenna",Шпионское
 https://live.antenna-tv.com/shpionskoe/index.m3u8
-#EXTINF:-1 tvg-id="name-экранизации" tvg-logo="https://disbag.github.io/tvguide/logos/bec4b624b63103565607.png" group-title="Кинозалы Antenna",Экранизации
-https://live.antenna-tv.com/ekranizacii/index.m3u8
-#EXTINF:-1 tvg-id="name-эпосыилегенды" tvg-logo="https://disbag.github.io/tvguide/logos/e8efbedf12692e03c834.png" group-title="Кинозалы Antenna",Эпосы и легенды
-https://live.antenna-tv.com/epos/index.m3u8
 #EXTINF:-1 tvg-id="name-японское" tvg-logo="https://disbag.github.io/tvguide/logos/9884d21d3dc5a6ceae93.png" group-title="Кинозалы Antenna",Японское
 https://live.antenna-tv.com/yaponskoe/index.m3u8
 #EXTINF:-1 tvg-id="name-андийцы" tvg-logo="https://ngrch.github.io/iptv/logos/catcast-andiytsy.png" group-title="Кинозалы Catcast",Андийцы
@@ -895,8 +915,6 @@ https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?s=cT
 https://bl.rutube.ru/livestream/7d6d8c8fc5c6e02d9c0b78eb451f3bd0/index.m3u8?s=6LcSIrNzlP2JtqdreRvZnw&e=2097192870
 #EXTINF:-1 tvg-id="name-4екатеринбург" tvg-logo="https://disbag.github.io/tvguide/logos/76b5509e81b6ea0f4989.png" group-title="Кинозалы Rutube",4 Екатеринбург
 https://bl.rutube.ru/livestream/c6f66b644424c117f41e48062719ceed/index.m3u8?s=Wnh3wL2YwGJKpi2P6wcjYA&e=2097192848
-#EXTINF:-1 tvg-id="name-78санктпетербург" tvg-logo="https://disbag.github.io/tvguide/logos/10b0c04f8645ff5ad7cc.png" group-title="Кинозалы Rutube",78 Санкт-Петербург
-https://bl.rutube.ru/livestream/bbf23277dbd0dd0e6a623526d4c3f8c9/index.m3u8?s=CxmCR-oF7gbAov_ctRHFUQ&e=2097192853
 #EXTINF:-1 tvg-id="name-amazonprimemansclub" tvg-logo="https://disbag.github.io/tvguide/logos/ffdf7cbd857fb7ba33f9.png" group-title="Кинозалы Rutube",Amazon Prime Mans Club
 https://bl.rutube.ru/livestream/99f8f1d827641b766de62fe9023642fa/index.m3u8?s=EUAHxY5TgUVa7N9t7lIb-g&e=2097192841
 #EXTINF:-1 tvg-id="name-appletv+actiontime" tvg-logo="https://disbag.github.io/tvguide/logos/bffd2bf893136f848793.png" group-title="Кинозалы Rutube",Apple TV + Action Time
@@ -913,8 +931,6 @@ https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=19
 https://bl.rutube.ru/livestream/673b559e08f8b99d65a4e8fbbceb911b/index.m3u8?s=sNVLQn9H5pMiBWGPSUUPKQ&e=2097192851
 #EXTINF:-1 tvg-id="name-анимач" tvg-logo="https://disbag.github.io/tvguide/logos/adccb326251d618b1737.png" group-title="Кинозалы Rutube",Анимач
 https://bl.rutube.ru/livestream/b3019a8983105f5e33f038246f860c32/index.m3u8?s=ZuJleoGubSKY3TuSmH3gKA&e=2097407852
-#EXTINF:-1 tvg-id="btvmd" tvg-logo="https://disbag.github.io/tvguide/logos/96c7d0609f0f55f8de4d.png" group-title="Кинозалы Rutube",БТВ
-https://bl.rutube.ru/livestream/671239d68ada3000a154a68efa0c7813/index.m3u8?s=mCsC8-hQMnCSpeY7U1v8GQ&e=2097192866
 #EXTINF:-1 tvg-id="name-буряад" tvg-logo="https://disbag.github.io/tvguide/logos/af04d926d3bb6c7575a5.png" group-title="Кинозалы Rutube",Буряад
 https://bl.rutube.ru/livestream/55fec7f2c11f4decc66568fca39f26b2/index.m3u8?s=JZHjLQHO5XUyMEbTo9eMqg&e=2097192844
 #EXTINF:-1 tvg-id="name-властелинколец" tvg-logo="https://disbag.github.io/tvguide/logos/ebeb6763bd8c578dfe2c.png" group-title="Кинозалы Rutube",Властелин колец
@@ -955,8 +971,6 @@ https://bl.rutube.ru/livestream/bc2933d28daf33f5a68257ebc72787cd/index.m3u8?s=fF
 https://bl.rutube.ru/livestream/ec5267347fa50d03edba227906eba679/index.m3u8?s=xnLCaCP1x_dY6PgDuaR9wg&e=2095679016
 #EXTINF:-1 tvg-id="name-ника" tvg-logo="https://disbag.github.io/tvguide/logos/277fe96608fda76e94a3.png" group-title="Кинозалы Rutube",Ника
 https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="name-охотникирыболов" tvg-logo="https://disbag.github.io/tvguide/logos/14e4ca3ca67e0d5cf687.png" group-title="Кинозалы Rutube",Охотник и рыболов
-https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=QzqPo5cuxaeOJDvPy-nBvg&e=2070623488
 #EXTINF:-1 tvg-id="name-первоуральск" tvg-logo="https://disbag.github.io/tvguide/logos/2614df376817e5f81846.png" group-title="Кинозалы Rutube",Первоуральск
 https://bl.rutube.ru/livestream/59e0373a9aa587e06aeaf9009f86ded1/index.m3u8?s=RqQza13Ro4UeKu7IwmQbHA&e=2070623502
 #EXTINF:-1 tvg-id="name-первыйбиблиотечный" tvg-logo="https://disbag.github.io/tvguide/logos/7590b244d17caa298bcc.png" group-title="Кинозалы Rutube",Первый библиотечный
@@ -1005,8 +1019,6 @@ https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
 https://stream.utrk.kg/tv/madanyat/playlist.m3u8
 #EXTINF:-1 tvg-id="name-ministerstvoidey" tvg-logo="https://minidey.ru/media/images/minidey_banner.png" group-title="Культура",Ministerstvo idey
 https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
-#EXTINF:-1 tvg-id="name-360" tvg-logo="https://disbag.github.io/tvguide/logos/de8aeb1215e9a97c0f19.png" group-title="Новостные",360
-https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8
 #EXTINF:-1 tvg-id="name-cgtnrussian" tvg-logo="https://i.imgur.com/nDWkCmL.png" group-title="Новостные",CGTN Russian
 https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
 #EXTINF:-1 tvg-id="name-channel9" tvg-logo="https://i.imgur.com/pttM3KQ.png" group-title="Новостные",Channel 9
@@ -1113,8 +1125,6 @@ http://178.134.1.158:8081/doktor/index.m3u8
 https://api.alpaca.t62a.com/hls/9110/index.m3u8
 #EXTINF:-1 tvg-id="name-nauka" tvg-logo="https://i.imgur.com/ZZxzueO.png" group-title="Познавательные",Nauka
 https://vod.tuva.ru/nauka2/index.m3u8
-#EXTINF:-1 tvg-id="name-rtdocumentary" tvg-logo="https://i.imgur.com/aeu5zIC.png" group-title="Познавательные",RT Documentary
-https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
 #EXTINF:-1 tvg-id="name-rtд" tvg-logo="https://disbag.github.io/tvguide/logos/b0a3ec2b1f77b05b11d7.png" group-title="Познавательные",RTД
 https://rt-rtd.rttv.com/live/rtdoc/playlist.m3u8
 #EXTINF:-1 tvg-id="name-smotrim100fakty" tvg-logo="https://i.imgur.com/dB3cJzO.png" group-title="Познавательные",Smotrim 100% Fakty
@@ -1149,8 +1159,6 @@ https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8
 http://tvoetv.space:8080/tvoetv/index.m3u8
 #EXTINF:-1 tvg-id="name-смотрим" tvg-logo="https://disbag.github.io/tvguide/logos/8fb061a04dd4356dbf22.png" group-title="Развлекательные",Смотрим
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="name-твоетв" tvg-logo="https://disbag.github.io/tvguide/logos/a4e7a8f32d35b7049499.png" group-title="Развлекательные",Твоё ТВ
-https://tvoetv.space/tvoetv/index.m3u8
 #EXTINF:-1 tvg-id="name-твоетвюмор" tvg-logo="https://disbag.github.io/tvguide/logos/2cba654306be3e9a0ffd.png" group-title="Развлекательные",Твоё ТВ Юмор
 http://tvoetv.space:8080/tvoetv_humor/index.m3u8
 #EXTINF:-1 tvg-id="name-тысупер" tvg-logo="https://disbag.github.io/tvguide/logos/084423420664261b7562.png" group-title="Развлекательные",Ты супер!
@@ -1219,8 +1227,6 @@ https://e10-ll.facecast.net/rtv/index.m3u8
 https://sitv.ru/hls/s86.m3u8
 #EXTINF:-1 tvg-id="name-самарагис" tvg-logo="https://disbag.github.io/tvguide/logos/d1cc92d1cc525714e1eb.png" group-title="Региональные",Самара ГИС
 https://tv.samaragis.ru/new/new/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="tavria" tvg-logo="https://disbag.github.io/tvguide/logos/2e36dd3fc5519f5a733d.png" group-title="Региональные",Таврия
-https://streaming.televizor-24-tochka.ru/live/24.m3u8
 #EXTINF:-1 tvg-id="tamyr" tvg-logo="https://disbag.github.io/tvguide/logos/17d1c82a5064f1724d4c.png" group-title="Региональные",Тамыр
 https://bsttv.bonus-tv.ru/cdn/tamyr/index.m3u8
 #EXTINF:-1 tvg-id="name-учалы" tvg-logo="https://disbag.github.io/tvguide/logos/02903c9736e9301f65ac.png" group-title="Региональные",Учалы
@@ -1233,8 +1239,6 @@ https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
 http://178.134.1.158:8081/eurosport/index.m3u8
 #EXTINF:-1 tvg-id="name-eurosport2" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Спортивные",Eurosport 2
 https://s7.iptv-24.net/1452/playlist.m3u8
-#EXTINF:-1 tvg-id="name-fontv" tvg-logo="https://disbag.github.io/tvguide/logos/59b717ded2a593744d51.png" group-title="Спортивные",FON TV
-https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8
 #EXTINF:-1 tvg-id="name-matchpremier" tvg-logo="https://i.imgur.com/GQPyHYK.png" group-title="Спортивные",Match! Premier
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 #EXTINF:-1 tvg-id="name-matchultra" tvg-logo="https://disbag.github.io/tvguide/logos/e92a013d1bbf62d8bfbe.png" group-title="Спортивные",Match! Ultra
@@ -1251,7 +1255,3 @@ https://stitch.teletarget.ru/vintera/motodrive/index.m3u8
 http://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 tvg-id="name-bridge" tvg-logo="https://disbag.github.io/tvguide/logos/c652513d4ab12c713f46.png" group-title="Музыкальные",BRIDGE
 http://178.134.1.158:8081/BRIDGE/index.m3u8
-#EXTINF:-1 tvg-id="name-рутв" tvg-logo="https://disbag.github.io/tvguide/logos/9b3f9c74cf03703f7277.png" group-title="Музыкальные",РУ.ТВ
-https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
-#EXTINF:-1 tvg-id="name-шансонтв" tvg-logo="https://disbag.github.io/tvguide/logos/f728baa01f0fbbdbcfa3.png" group-title="Музыкальные",Шансон ТВ
-http://catchup.videoline.ru/shanson/index.m3u8
