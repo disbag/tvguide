@@ -100,7 +100,9 @@ class RecoveryTests(unittest.TestCase):
             doc = daily.report((target/'report.json').read_bytes())
             self.assertEqual(doc['utc'], self.old['utc'])
             self.assertEqual({k: {field: value for field, value in row.items() if field != 'logo'}
-                              for k, row in doc['channels'].items()}, self.rows)
+                              for k, row in doc['channels'].items()},
+                         {k: {field: value for field, value in row.items() if field != 'logo'}
+                          for k, row in self.rows.items()})
             self.assertIn('guide_utc', doc)
 
     def test_skip_external_failure_only(self):

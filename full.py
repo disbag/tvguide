@@ -426,6 +426,14 @@ def sync_logos(channels, guide, base_url, directory=None, previous=None, selecte
         assets = [logo_dir / (hashlib.sha256(cid.encode('utf8')).hexdigest()[:20] + '.png')
                   for cid in ids]
         fallback = next((path for path in assets if path.is_file()), None)
+        if fallback is None and base_url:
+            for url in (channel.logo, previous.get(channel.id, {}).get('logo'), snapshot.get(channel.id, {}).get('logo')):
+                if not isinstance(url, str) or not url.startswith(own_prefix):
+                    continue
+                filename = url.removeprefix(own_prefix)
+                if re.fullmatch(r'[a-f0-9]{20}\.png', filename) and (logo_dir / filename).is_file():
+                    fallback = logo_dir / filename
+                    break
         if fallback:
             destination = output_logos / fallback.name
             shutil.copyfile(fallback, destination)
