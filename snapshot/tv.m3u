@@ -471,14 +471,6 @@ http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 http://176.100.46.245:90/matchfootball3/index.m3u8
 #EXTINF:-1 tvg-id="sportivny" tvg-logo="https://i.imgur.com/ujS6mMo.png" group-title="Спортивные",Спортивный
 https://live-3.otcnet.ru/sportivny/index.m3u8
-#EXTINF:-1 tvg-id="shop24" tvg-logo="https://i.imgur.com/qU9ohQu.png" group-title="Телемагазины",Leomax 24
-https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8
-#EXTINF:-1 tvg-id="magnat" tvg-logo="https://i.imgur.com/r485aZL.png" group-title="Телемагазины",Magnat
-https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8
-#EXTINF:-1 tvg-id="shopping-live" tvg-logo="https://i.imgur.com/EMmGnjV.png" group-title="Телемагазины",Shopping Live
-https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="yuvelirochka" tvg-logo="https://i.imgur.com/IcWtXCZ.png" group-title="Телемагазины",Ювелирочка
-https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8
 #EXTINF:-1 tvg-id="2plus2" tvg-logo="https://abc.doas.top/picons/2plus2.png" group-title="Украинские",2+2
 http://31.43.48.248:7000/ch8/video.m3u8
 #EXTINF:-1 tvg-id="niki-junior" tvg-logo="https://abc.doas.top/picons/niki-junior.png" group-title="Украинские",Niki Junior
@@ -915,8 +907,6 @@ https://dash2.antik.sk/live/test_uatv/playlist.m3u8
 https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8
 #EXTINF:-1 tvg-id="name-говоритмосква" tvg-logo="https://i.imgur.com/z2mxf3E.png" group-title="Новостные",Говорит Москва
 https://video.govoritmoskva.ru/rufm/index.m3u8
-#EXTINF:-1 tvg-id="name-магнат" tvg-logo="https://disbag.github.io/tvguide/logos/c843a345386d3cce1576.png" group-title="Новостные",Магнат
-https://s1.tv-nano.com/Magnat/index.m3u8
 #EXTINF:-1 tvg-id="name-общественноенезависимоетелевидение" tvg-logo="https://i.imgur.com/jFP50g2.png" group-title="Новостные",Общественное Независимое Телевидение
 http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8
 #EXTINF:-1 tvg-id="name-оплоттв" tvg-logo="https://i.imgur.com/RvUkId2.png" group-title="Новостные",Оплот ТВ
@@ -1099,5 +1089,3 @@ https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
 http://tv.tuva.ru/machtv/index.m3u8
 #EXTINF:-1 tvg-id="name-спорт" tvg-logo="https://i.imgur.com/ORCu0w0.png" group-title="Спортивные",Спорт
 http://live-3.otcnet.ru/sportivny/index.m3u8
-#EXTINF:-1 tvg-id="name-витринатв" tvg-logo="https://i.imgur.com/lzQsVfn.png" group-title="Телемагазины",Витрина ТВ
-https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8

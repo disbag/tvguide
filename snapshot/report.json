@@ -3,8 +3,8 @@
   "stats": {
     "checked": 717,
     "working": 663,
-    "channels": 551,
-    "epg": 242,
+    "channels": 545,
+    "epg": 238,
     "reserves": 100,
     "with_reserves": 84
   },
@@ -5067,78 +5067,6 @@
       ],
       "reserves": []
     },
-    "shop24": {
-      "name": "Leomax 24",
-      "group": "Телемагазины",
-      "epg": true,
-      "selected": "https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "iptv-org",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "magnat": {
-      "name": "Magnat",
-      "group": "Телемагазины",
-      "epg": true,
-      "selected": "https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "iptv-org",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "shopping-live": {
-      "name": "Shopping Live",
-      "group": "Телемагазины",
-      "epg": true,
-      "selected": "https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "iptv-org",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "yuvelirochka": {
-      "name": "Ювелирочка",
-      "group": "Телемагазины",
-      "epg": true,
-      "selected": "https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "iptv-org",
-        "rus",
-        "snapshot"
-      ],
-      "reserves": []
-    },
     "2plus2": {
       "name": "2+2",
       "group": "Украинские",
@@ -8905,22 +8833,6 @@
       ],
       "reserves": []
     },
-    "name-магнат": {
-      "name": "Магнат",
-      "group": "Новостные",
-      "epg": false,
-      "selected": "https://s1.tv-nano.com/Magnat/index.m3u8",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
     "name-общественноенезависимоетелевидение": {
       "name": "Общественное Независимое Телевидение",
       "group": "Новостные",
@@ -10549,24 +10461,6 @@
       ],
       "sources": [
         "ngrch",
-        "snapshot"
-      ],
-      "reserves": []
-    },
-    "name-витринатв": {
-      "name": "Витрина ТВ",
-      "group": "Телемагазины",
-      "epg": false,
-      "selected": "https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8",
-      "quality": [
-        1080,
-        1920,
-        "h264"
-      ],
-      "sources": [
-        "atlas",
-        "iptv-org",
-        "rus",
         "snapshot"
       ],
       "reserves": []

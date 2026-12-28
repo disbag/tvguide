@@ -114,6 +114,24 @@ def moscow_rows(rows):
     return [row for row in rows if row[3].url not in excluded]
 
 
+SHOP_GROUPS = {'shop', 'shopping', 'teleshopping', 'телемагазин', 'телемагазины'}
+SHOP_NAMES = {
+    'leomax24', 'леомакс24', 'shop24', 'magnat', 'магнат', 'shoppinglive',
+    'шопинглайв', 'ювелирочка', 'yuvelirochka', 'витринатв', 'vitrinatv',
+}
+
+
+def is_teleshop(name, group):
+    tags = {tag.strip().casefold() for tag in group.split(';')}
+    name = re.sub(r'(?:[ -]+)(?:fullhd|fhd|hd|sd)$', '', name, flags=re.I)
+    return bool(tags & SHOP_GROUPS) or norm(name) in SHOP_NAMES
+
+
+def without_teleshops(rows):
+    excluded = {stream.url for _, name, group, stream in rows if is_teleshop(name, group)}
+    return [row for row in rows if row[3].url not in excluded]
+
+
 def candidates(rows):
     music={s.url for a,n,g,s in rows if MUSIC.search(' '.join([n,g,a.get('tvg-id','')]))}
     return sorted({s.url for a,n,g,s in rows if s.url not in music and allowed(s.url)})
@@ -550,7 +568,7 @@ def main():
     if args.refresh:
         refresh()
 
-    rows=moscow_rows(read_rows(previous,args.refresh))
+    rows=moscow_rows(without_teleshops(read_rows(previous,args.refresh)))
     if not args.render:
         FF=shutil.which(args.ffmpeg)
         if not FF:raise SystemExit('Нужен ffmpeg')

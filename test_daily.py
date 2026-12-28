@@ -70,6 +70,15 @@ class RecoveryTests(unittest.TestCase):
             self.assertEqual(daily.stage(BASE, self.old, self.rows, self.root/'public'), 'full')
         self.assertIn('pervy', notify.call_args_list[0].args[0])
 
+    def test_teleshop_alias_and_mislabeled_stream(self):
+        shop = build.Stream('https://example.com/shop.m3u8', 'a')
+        news = build.Stream('https://example.com/news.m3u8', 'b')
+        rows = [({}, 'Another name', 'Lifestyle;Shop', shop),
+                ({}, 'Unknown name', 'General', shop),
+                ({}, 'Leomax 24-HD', '', news),
+                ({}, 'Magnat News', 'News', build.Stream('https://example.com/tv.m3u8', 'b'))]
+        self.assertEqual(full.without_teleshops(rows), rows[-1:])
+
     def test_missing_match(self):
         candidate = dict(self.rows)
         del candidate['match-tv']

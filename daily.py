@@ -62,12 +62,16 @@ def old_channels(data, previous):
 
 def refresh_schedule(base, old, channels, target):
     now = datetime.now(timezone.utc)
+    channels = [c for c in channels if not full.is_teleshop(c.name, c.group)]
     guide, ids = full.current_guide(channels, now)
     # Keep the original stream check timestamp and all reserve metadata.
     channels.sort(key=lambda c: c.id not in ids)
     full.sync_logos(channels, guide, base, target)
     rows = {c.id: dict(old['channels'][c.id], epg=c.id in ids, logo=c.logo) for c in channels}
-    doc = dict(old, channels=rows, guide_utc=now.isoformat(), stats=dict(old['stats'], epg=len(ids)),
+    stats = dict(old['stats'], channels=len(rows), epg=len(ids),
+                 reserves=sum(len(row['reserves']) for row in rows.values()),
+                 with_reserves=sum(bool(row['reserves']) for row in rows.values()))
+    doc = dict(old, channels=rows, guide_utc=now.isoformat(), stats=stats,
                missing_logos=[c.id for c in channels if not c.logo])
     lines = [(c, build.Stream(rows[c.id]['selected'], 'pages')) for c in channels]
     (target/'tv.m3u').write_text(build.playlist(lines, base+'/guide.xml.gz'), encoding='utf8')
