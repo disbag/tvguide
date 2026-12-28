@@ -17,6 +17,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    outputs:
+      publish: ${{ steps.upload.outcome == 'success' }}
     permissions:
       contents: read
       pages: read
@@ -31,31 +33,8 @@ jobs:
         if: ${{ inputs.publish_snapshot != true }}
         env:
           PAGES_URL: ${{ steps.pages.outputs.base_url }}
-        run: |
-          previous=()
-          code=$(curl -sS -o previous.json -w '%{http_code}' --max-time 25 "${PAGES_URL%/}/report.json")
-          case "$code" in
-            200) previous=(--previous-report previous.json) ;;
-            404) ;;
-            *) echo "Unexpected status reading the previous playlist report: $code"; exit 1 ;;
-          esac
-          python3 full.py --refresh --base-url "$PAGES_URL" "${previous[@]}"
-          python3 - <<'PYTHON'
-          import json
-          with open("out/full/report.json") as report:
-              channels = json.load(report)["channels"]
-          available = {channel_id for channel_id, channel in channels.items() if channel["selected"]}
-          from pathlib import Path
-          baseline = Path("previous.json") if Path("previous.json").exists() and Path("previous.json").read_text().lstrip().startswith("{") else Path("snapshot/report.json")
-          old = json.loads(baseline.read_text())["channels"]
-          required = {"pervy", "match-tv", "sts", "rentv"}
-          minimum = 0.75 * max(len(old), len(json.loads(Path("snapshot/report.json").read_text())["channels"]))
-          if len(available) < minimum or not required <= available:
-              raise SystemExit("Недостаточно проверенных каналов. Сохранена предыдущая публикация.")
-          PYTHON
-          mkdir -p public
-          cp out/full/tv.m3u out/full/guide.xml.gz out/full/report.json public/
-          cp -R out/full/logos public/
+        id: daily
+        run: python3 daily.py
       - name: Stage home-network snapshot
         if: ${{ inputs.publish_snapshot == true }}
         run: |
@@ -66,17 +45,23 @@ jobs:
             if [ -f "$logo" ]; then cp "$logo" public/logos/; fi
           done
       - uses: actions/upload-pages-artifact@v3
+        id: upload
+        if: ${{ inputs.publish_snapshot == true || steps.daily.outputs.mode == 'full' || steps.daily.outputs.mode == 'guide' }}
         with:
           path: public
       - uses: actions/upload-artifact@v4
+        continue-on-error: true
         if: ${{ always() && inputs.publish_snapshot != true }}
         with:
           name: iptv-diagnostics
+          if-no-files-found: warn
           path: out/full/report.json
           retention-days: 7
 
   deploy:
     needs: build
+    if: needs.build.outputs.publish == 'true'
+    timeout-minutes: 15
     runs-on: ubuntu-latest
     permissions:
       pages: write

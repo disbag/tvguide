@@ -5,6 +5,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
 import build as b
+from resilience import DATA_ERRORS, Unavailable, event, fetch
 
 OUT = b.ROOT / 'out/full'
 CACHE = OUT / 'cache'
@@ -16,25 +17,48 @@ SOURCES = {**b.CONFIG['sources'],
 MUSIC = re.compile(r'music|муз|караоке|шансон|хит тв|танцпол|radio|радио|mtv\b|bridge tv|мтв hits|клип|дискотека|chanson|europa plus|песни|шлягер',re.I)
 BAD = re.compile(r'htlive\.cdn\.ngenix|hls\.cn\.ru|peers\.tv|/udp/|[?&](?:password|username|token|key)=|/iptv/|[\x00-\x20]|\\',re.I)
 
+def validate_source(data):
+    if not data.decode('utf-8-sig').lstrip().startswith('#EXTM3U'):
+        raise ValueError('M3U')
+    return data
+
+
+def validate_database(data):
+    reader = csv.DictReader(data.decode('utf-8-sig').splitlines())
+    if not {'id', 'alt_names'} <= set(reader.fieldnames or []):
+        raise ValueError('CSV')
+    return data
+
+
 def refresh():
-    def download(pair):
-        k,url=pair
-        p=CACHE/('guide.gz' if k=='guide' else k+'.m3u')
-        data=b.read_source(url,None,60<<20)
-        if k!='guide' and not data.lstrip(b'\xef\xbb\xbf \r\n').startswith(b'#EXTM3U'):
-            raise ValueError(k)
-        p.with_suffix('.tmp').write_bytes(data)
-        p.with_suffix('.tmp').replace(p)
+    def download(key, url):
+        path = CACHE / (key + '.m3u')
+        try:
+            data = fetch(key, url, 60 << 20, validate_source)
+        except Unavailable as error:
+            event(f'{error}. Использую кэш, если он есть.')
+            if path.exists():
+                return
+            data = b'#EXTM3U\n'
+        tmp = path.with_suffix('.tmp')
+        tmp.write_bytes(data)
+        tmp.replace(path)
+
     with cf.ThreadPoolExecutor(5) as pool:
-        jobs={pool.submit(download,item):item[0] for item in SOURCES.items()}
-        download(('guide',b.CONFIG['guide']))
-        for job,src in jobs.items():
-            try:
-                job.result()
-            except (OSError,ValueError) as error:
-                print(src,error)
-                path=CACHE/(src+'.m3u')
-                if not path.exists():path.write_text('#EXTM3U\n')
+        jobs = [pool.submit(download, key, url) for key, url in SOURCES.items()]
+        guide = fetch('XMLTV', b.CONFIG['guide'], 60 << 20)
+        (CACHE / 'guide.gz').write_bytes(guide)
+        for job in jobs:
+            job.result()
+    try:
+        database = fetch('iptv-org', DATABASE, 16 << 20, validate_database)
+    except Unavailable as error:
+        event(f'{error}. Продолжаю без обновления справочника.')
+        if (CACHE / 'channels.csv').exists():
+            return
+        database = b'id,alt_names\n'
+    (CACHE / 'channels.csv').write_bytes(database)
+
 
 def allowed(u):
     if 'req_offset_' in u or '/CH_R01_NEXTTV/' in u or not b.valid_url(u) or BAD.search(u) or u in b.CONFIG['blocked_streams']:return False
@@ -61,8 +85,8 @@ def read_rows(previous=None, update=False):
             try:
                 for stream in b.rutube_streams(video):
                     rows.append(({'tvg-id':cid},snapshot[cid]['name'],'Основные',stream))
-            except (OSError,ValueError):
-                print('Не удалось обновить Rutube',cid)
+            except DATA_ERRORS + (AttributeError, TypeError):
+                event(f'Не удалось обновить Rutube для {cid}. Проверяю известные адреса.')
     return rows
 
 def regional_copy(cid, name, url):
@@ -96,7 +120,10 @@ def candidates(rows):
 
 def check(u):
     start=time.monotonic()
-    q=b.probe(b.Stream(u,'full'),FF)
+    try:
+        q=b.probe(b.Stream(u,'full'),FF)
+    except (OSError, ValueError):
+        q=None
     return dict(url=u,quality=q,seconds=round(time.monotonic()-start,2),at=int(time.time()))
 
 def scan(urls,workers,resume):
@@ -226,6 +253,13 @@ def norm(n):
             'ktk':'ктк','матчтв':'матч','бстбашкортостан':'бст','nanoнано':'нано','аисттв':'аист','отввладивосток':'отвприморье','камчатка':'камчатка1'}.get(k,k)
 
 def guide_index():
+    try:
+        return read_index()
+    except DATA_ERRORS as error:
+        raise Unavailable('Не удалось прочитать XMLTV') from error
+
+
+def read_index():
     names=defaultdict(set)
     with gzip.open(CACHE/'guide.gz') as stream:
         for _,node in ET.iterparse(stream):
@@ -268,7 +302,7 @@ def identify(rows):
             raw=''
         if not n or (s.url in shifted and not re.search(r' [+-]\d+$',n)):continue
         if code in db and variant in ('','SD','HD','4K'):
-            translated=next((x for x in db[code]['alt_names'].split(';') if re.search('[А-Яа-я]',x)),None)
+            translated=next((x for x in (db[code]['alt_names'] or '').split(';') if re.search('[А-Яа-я]',x)),None)
             if translated and not re.search(r'[+-]\d+$',n):n=translated
         regional=re.search(r'/vgtrk/([^/]+)/(?:russia(1|24|k)|kultura)-',s.url,re.I)
         if regional:
@@ -330,11 +364,11 @@ def normalized_group(group):
     return GROUP_ALIASES.get(labels[0].casefold(), labels[0]) if labels else 'Другие'
 
 
-def sync_logos(channels, guide, base_url):
+def sync_logos(channels, guide, base_url, directory=None):
     logo_dir = b.ROOT / 'logos'
     overrides_file = logo_dir / 'overrides.json'
     overrides = json.loads(overrides_file.read_text(encoding='utf-8')) if overrides_file.exists() else {}
-    output_logos = OUT / 'logos'
+    output_logos = (directory or OUT).resolve() / 'logos'
     output_logos.mkdir(exist_ok=True)
     nodes = {node.get('id'): node for node in guide.findall('channel')}
     for channel in channels:
@@ -365,6 +399,16 @@ def sync_logos(channels, guide, base_url):
         node.insert(index, ET.Element('icon', src=channel.logo))
 
 
+def current_guide(channels, now):
+    try:
+        guide, ids = b.filtered_guide((CACHE/'guide.gz').read_bytes(), channels, now)
+    except DATA_ERRORS as error:
+        raise Unavailable('Повреждён XMLTV') from error
+    if not ids:
+        raise Unavailable('Нет актуальных передач XMLTV')
+    return guide, ids
+
+
 def render(rows, base_url='', previous=None, checks=None):
     channels,sources=identify(rows)
     checked={x['url']:x for x in (results() if checks is None else checks)}
@@ -392,7 +436,9 @@ def render(rows, base_url='', previous=None, checks=None):
         seen.add(norm(c.name))
         selected[k]=urls
     now=datetime.now(timezone.utc)
-    guide,with_guide=b.filtered_guide((CACHE/'guide.gz').read_bytes(),[channels[k] for k in selected],now)
+    if not selected:
+        raise Unavailable('Нет доступных потоков')
+    guide,with_guide=current_guide([channels[k] for k in selected],now)
     if 'rbk' in selected and 'rbk' in previous:
         channels['rbk'].name = 'РБК'
         channels['rbk'].group = previous['rbk'].get('group', channels['rbk'].group)
@@ -408,7 +454,6 @@ def render(rows, base_url='', previous=None, checks=None):
         lines.append((c,b.Stream(u,'full')))
         report[k]=dict(name=c.name,group=c.group,epg=k in with_guide,selected=u,quality=good[u],sources=sorted(sources[u]),
                        reserves=[dict(url=x,quality=good[x],sources=sorted(sources[x])) for x in reserves])
-    if not ids or not with_guide:raise ValueError('Пустой результат')
     guide_url=base_url.rstrip('/')+'/guide.xml.gz' if base_url else (OUT/'guide.xml.gz').as_uri()
     m3u=b.playlist(lines,guide_url)
     (OUT/'tv.m3u').write_text(m3u,encoding='utf8')
@@ -423,15 +468,16 @@ def render(rows, base_url='', previous=None, checks=None):
     print(stats)
 
 
-def verify_outputs():
-    report=json.loads((OUT/'report.json').read_text(encoding='utf8'))['channels']
-    guide=ET.parse(gzip.open(OUT/'guide.xml.gz')).getroot()
+def verify_outputs(directory=None):
+    directory = directory or OUT
+    report=json.loads((directory/'report.json').read_text(encoding='utf8'))['channels']
+    guide=ET.parse(gzip.open(directory/'guide.xml.gz')).getroot()
     ids={node.get('channel') for node in guide.findall('programme')}
     nodes = {node.get('id'): node for node in guide.findall('channel')}
     assert ids <= nodes.keys() <= report.keys()
     assert ids=={k for k,v in report.items() if v['epg']}
     urls=set()
-    entries=list(b.parse_m3u((OUT/'tv.m3u').read_text(encoding='utf8'),'verify'))
+    entries=list(b.parse_m3u((directory/'tv.m3u').read_text(encoding='utf8'),'verify'))
     assert [(attrs['tvg-id'], group, stream.url) for attrs, _, group, stream in entries] == [
         (cid, channel['group'], channel['selected']) for cid, channel in report.items()
     ]
@@ -470,7 +516,7 @@ def main():
     CACHE.mkdir(parents=True,exist_ok=True)
     if args.refresh:
         refresh()
-        (CACHE/'channels.csv').write_bytes(b.read_source(DATABASE,None,16<<20))
+
     rows=moscow_rows(read_rows(previous,args.refresh))
     if not args.render:
         FF=shutil.which(args.ffmpeg)
@@ -486,4 +532,9 @@ def main():
     checks=json.loads(args.checked_file.read_text()) if args.checked_file else None
     render(rows,args.base_url,previous,checks)
 
-if __name__=='__main__':main()
+if __name__=='__main__':
+    try:
+        main()
+    except Unavailable as error:
+        event(str(error))
+        raise SystemExit(75)
