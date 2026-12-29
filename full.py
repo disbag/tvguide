@@ -604,9 +604,18 @@ def render(rows, base_url='', previous=None, checks=None):
 
 
 def write_index(directory):
+    from catalog_metadata import channel_description, schedule_for_catalog
     html = (b.ROOT/'full-report.html').read_text(encoding='utf8')
-    data = (directory/'report.json').read_text(encoding='utf8').replace('<', r'\u003c')
-    (directory/'index.html').write_text(html.replace('__DATA__', data), encoding='utf8')
+    data = json.loads((directory/'report.json').read_bytes())
+    descriptions = {cid: channel_description(cid, row) for cid, row in data['channels'].items()}
+    schedules = schedule_for_catalog(directory/'guide.xml.gz')
+
+    def embed(value):
+        return json.dumps(value, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
+
+    payloads = {'__DATA__': data, '__DESCRIPTIONS__': descriptions, '__SCHEDULE__': schedules}
+    page = re.sub(r'__(?:DATA|DESCRIPTIONS|SCHEDULE)__', lambda match: embed(payloads[match[0]]), html)
+    (directory/'index.html').write_text(page, encoding='utf8')
 
 
 def verify_outputs(directory=None):

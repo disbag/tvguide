@@ -27,7 +27,11 @@ table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
 th,td{text-align:left;padding:10px 13px;border-bottom:1px solid var(--line);vertical-align:middle}
 th{font-size:13px;color:var(--muted);background:#f8faf8;white-space:nowrap}
 tr:last-child td{border-bottom:0}
-.channel{display:flex;align-items:center;gap:10px;min-width:145px;font-weight:650}
+.channel{display:flex;align-items:flex-start;gap:10px;min-width:145px;font-weight:650}
+.channel-copy{min-width:0}
+.channel-description{margin:2px 0 0;color:var(--muted);font-size:13px;font-weight:400}
+.channel-now{margin:5px 0 0;color:var(--accent);font-size:13px;font-weight:500;overflow-wrap:anywhere}
+.channel-now.empty{color:var(--muted);font-weight:400}
 .logo{width:38px;height:34px;flex:none;border-radius:6px;background:#e3ebe5;display:grid;place-items:center;color:var(--muted);font-size:12px;overflow:hidden}
 .logo img{width:100%;height:100%;object-fit:contain}
 summary{cursor:pointer;color:var(--accent)}
@@ -56,6 +60,8 @@ footer{margin-top:24px}
 <footer>Размер кадра указан на момент проверки. У музыкальных каналов разрешение взято из HLS-манифеста.</footer>
 </div>
 <script id="data" type="application/json">__DATA__</script>
+<script id="descriptions" type="application/json">__DESCRIPTIONS__</script>
+<script id="schedule" type="application/json">__SCHEDULE__</script>
 <script>
 const data = JSON.parse(document.querySelector('#data').textContent);
 const {stats} = data;
@@ -63,7 +69,21 @@ const get = id => document.getElementById(id);
 const host = url => new URL(url).hostname;
 const size = quality => quality ? quality[1] + ' × ' + quality[0] : '—';
 const number = new Intl.NumberFormat('ru-RU');
-const entries = Object.values(data.channels);
+const descriptions = JSON.parse(get('descriptions').textContent);
+const schedule = JSON.parse(get('schedule').textContent);
+const entries = Object.entries(data.channels).map(([id, row]) => ({...row, id}));
+const clock = new Intl.DateTimeFormat('ru-RU', {hour:'2-digit', minute:'2-digit'});
+const onAir = new Map();
+
+function refreshNow(now = Date.now() / 1000) {
+  for (const [id, label] of onAir) {
+    const current = schedule[id]?.find(item => item[0] <= now && now < item[1]);
+    label.classList.toggle('empty', !current);
+    label.textContent = current
+      ? 'Сейчас в эфире · ' + current[2] + ' · ' + clock.format(new Date(current[0] * 1000)) + '–' + clock.format(new Date(current[1] * 1000))
+      : 'Нет телегида';
+  }
+}
 const categories = [...new Set(entries.map(row => row.group))].sort((a,b) => a.localeCompare(b,'ru'));
 const groups = new Map(categories.map(category => [category, []]));
 for (const row of entries) groups.get(row.group).push(row);
@@ -111,7 +131,12 @@ function renderGroup(category, rows) {
   for (const x of rows) {
     const row = body.insertRow();
     const name = create('div', undefined, 'channel');
-    name.append(logo(x), create('span', x.name));
+    const copy = create('div', undefined, 'channel-copy');
+    const current = create('p', undefined, 'channel-now');
+    onAir.set(x.id, current);
+    copy.append(create('span', x.name),
+                create('p', descriptions[x.id], 'channel-description'), current);
+    name.append(logo(x), copy);
     row.insertCell().append(name);
     row.insertCell().textContent = size(x.quality);
     row.insertCell().textContent = x.epg ? 'Есть' : '—';
@@ -138,6 +163,7 @@ function update() {
   const category = get('category').value;
   const minHeight = Number(get('quality').value);
   const sections = document.createDocumentFragment();
+  onAir.clear();
   let total = 0;
   for (const [name, group] of groups) {
     if (category && name !== category) continue;
@@ -153,6 +179,7 @@ function update() {
     sections.append(renderGroup(name, matches));
   }
   get('catalog').replaceChildren(sections);
+  refreshNow();
   get('count').textContent = total ? 'Показано ' + number.format(total) + ' из ' + number.format(entries.length) : 'Каналы не найдены';
 }
 
@@ -176,6 +203,8 @@ get('copy').addEventListener('click', async () => {
   }
 });
 update();
+setInterval(refreshNow, 30_000);
+document.addEventListener('visibilitychange', () => {if (!document.hidden) refreshNow();});
 </script>
 </body>
 </html>
