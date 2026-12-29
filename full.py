@@ -123,6 +123,8 @@ EXCLUDED_NAMES = {
     'fashion', 'fashiontv', 'fashiontvrussia', 'fashionone', 'fashionone4k',
     'worldfashion', 'worldfashionchannel', 'рада', 'радатв', 'rada', 'radatv',
     'думатв', 'dumatv',
+    'тбв', 'tbv', 'tsargrad', 'tsargradtv', 'царьград', 'царьградтв',
+    'радостьмоя', 'radostmoya',
 }
 
 
@@ -154,7 +156,9 @@ def filter_channels(rows):
 
 def is_radio(name, group, channel_id=''):
     tags = {tag.strip().casefold() for tag in group.split(';')}
-    return bool(tags & {'radio', 'радио', 'радиостанции'}) or bool(
+    radio_names = {'вестифм', 'вестиfm', 'vestifm', 'говоритмосква', 'govoritmoskva'}
+    names = {norm(name), norm(channel_id.removeprefix('name-').partition('.')[0])}
+    return bool(tags & {'radio', 'радио', 'радиостанции'} or names & radio_names) or bool(
         re.search(r'\bradio|\bрадио|vestifm|europaplusfm|hit[ -]?fm|страна[ -]?fm|strana[ -]?fm', f'{name} {channel_id}', re.I)
     )
 
@@ -462,10 +466,19 @@ GROUP_ALIASES = {
 }
 
 
+CHANNEL_GROUPS = json.loads((b.ROOT/'channel-groups.json').read_text(encoding='utf8'))
+
+
 def normalized_group(group):
     # M3U players generally treat group-title as a single category.
     labels = [label.strip() for label in group.split(';') if label.strip()]
     return GROUP_ALIASES.get(labels[0].casefold(), labels[0]) if labels else 'Другие'
+
+
+def channel_group(channel, default=None):
+    if channel.id in CHANNEL_GROUPS:
+        return CHANNEL_GROUPS[channel.id]
+    return default or normalized_group(channel.group)
 
 
 def sync_logos(channels, guide, base_url, directory=None, previous=None, selected=None):
@@ -578,8 +591,8 @@ def render(rows, base_url='', previous=None, checks=None):
         channels['rbk'].name = 'РБК'
         channels['rbk'].group = previous['rbk'].get('group', channels['rbk'].group)
     for cid, channel in channels.items():
-        channel.group = ('Музыкальные' if cid in selected and good[selected[cid][0]][-1] == 'hls-manifest'
-                         else normalized_group(channel.group))
+        is_music = cid in selected and good[selected[cid][0]][-1] == 'hls-manifest'
+        channel.group = channel_group(channel, 'Музыкальные' if is_music else None)
     ids=sorted(selected,key=lambda k:(k not in with_guide,priority(k),channels[k].group,channels[k].name.casefold()))
     sync_logos([channels[k] for k in ids], guide, base_url, previous=previous,
                selected={k: selected[k][0] for k in ids})

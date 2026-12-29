@@ -69,7 +69,7 @@ def refresh_schedule(base, old, channels, target):
     channels.sort(key=lambda c: c.id not in ids)
     full.sync_logos(channels, guide, base, target)
     for channel in channels:
-        channel.group = full.normalized_group(channel.group)
+        channel.group = full.channel_group(channel)
     rows = {c.id: dict(old['channels'][c.id], group=c.group, epg=c.id in ids, logo=c.logo)
             for c in channels}
     stats = dict(old['stats'], channels=len(rows), epg=len(ids),

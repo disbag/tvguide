@@ -12,7 +12,10 @@ body{margin:0;background:#f3f7f4;color:var(--text);font:16px/1.5 system-ui,sans-
 header,.toolbar,.overview{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 header,.overview{justify-content:space-between}
 h1{font-size:clamp(32px,6vw,52px);letter-spacing:-.05em;line-height:1.04;margin:0}
-h2{font-size:22px;letter-spacing:-.02em;margin:28px 0 10px}
+.category{margin:12px 0}
+.category>summary{padding:9px 11px;background:#e6eee8;border-radius:9px;font-size:17px;font-weight:650;cursor:pointer}
+.category[open]>summary{margin-bottom:5px}
+.category-count{margin-inline-start:8px;color:var(--muted);font-size:13px;font-weight:400}
 .overview{margin:14px 0 24px;color:var(--muted)}
 .toolbar{padding:14px;background:#e6eee8;border-radius:14px}
 input,select,button{font:inherit;color:inherit}
@@ -23,21 +26,35 @@ button{cursor:pointer;background:var(--accent);border-color:var(--accent);color:
 #count,#copy-status,footer{color:var(--muted);font-size:14px}
 #copy-status{margin:6px 0 0}
 .table-wrap{overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:13px}
-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
-th,td{text-align:left;padding:10px 13px;border-bottom:1px solid var(--line);vertical-align:middle}
+table{width:100%;table-layout:fixed;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.channel-col{width:64%}.size-col{width:12%}.stream-col{width:24%}
+td.size-cell{white-space:nowrap;font-size:13px}
+th,td{text-align:left;padding:6px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
 th{font-size:13px;color:var(--muted);background:#f8faf8;white-space:nowrap}
 tr:last-child td{border-bottom:0}
-.channel{display:flex;align-items:flex-start;gap:10px;min-width:145px;font-weight:650}
-.channel-copy{min-width:0}
+.channel{display:flex;align-items:flex-start;gap:8px;min-width:0;font-weight:650}
+.channel-copy{min-width:0;overflow-wrap:anywhere;line-height:1.28}
 .channel-description{margin:2px 0 0;color:var(--muted);font-size:13px;font-weight:400}
-.channel-now{margin:5px 0 0;color:var(--accent);font-size:13px;font-weight:500;overflow-wrap:anywhere}
+.channel-now{margin:3px 0 0;color:var(--accent);font-size:13px;font-weight:500;overflow-wrap:anywhere}
 .channel-now.empty{color:var(--muted);font-weight:400}
-.logo{width:38px;height:34px;flex:none;border-radius:6px;background:#e3ebe5;display:grid;place-items:center;color:var(--muted);font-size:12px;overflow:hidden}
+.logo{width:32px;height:30px;flex:none;border-radius:6px;background:#e3ebe5;display:grid;place-items:center;color:var(--muted);font-size:12px;overflow:hidden}
 .logo img{width:100%;height:100%;object-fit:contain}
-summary{cursor:pointer;color:var(--accent)}
-.details-line{font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+summary{color:var(--accent)}
+.stream-head{display:flex;align-items:center;gap:6px;min-width:0}
+.stream-link{color:var(--accent);font-size:13px;overflow-wrap:anywhere}
+.stream-head .stream-link{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.stream-more{flex:none;padding:1px 5px;background:#e6eee8;color:var(--accent);border:1px solid #bdcec4;border-radius:5px;font-size:12px}
+.stream-list{margin:4px 0 0;padding-inline-start:15px;color:var(--muted);font-size:12px}
+.stream-list li+li{margin-top:3px}
 footer{margin-top:24px}
-@media(max-width:600px){th,td{padding:8px}.source{display:none}.toolbar select{max-width:100%}.channel{min-width:105px}h2{font-size:19px}}
+@media(max-width:600px){
+  th,td{padding:5px 6px}
+  .channel-col{width:57%}.size-col{width:19%}.stream-col{width:24%}
+  td.size-cell,.stream-link{font-size:12px}
+  td.size-cell{white-space:normal}
+  .toolbar select{max-width:100%}
+  .stream-head{flex-wrap:wrap;gap:3px}
+}
 </style>
 </head>
 <body>
@@ -74,6 +91,7 @@ const schedule = JSON.parse(get('schedule').textContent);
 const entries = Object.entries(data.channels).map(([id, row]) => ({...row, id}));
 const clock = new Intl.DateTimeFormat('ru-RU', {hour:'2-digit', minute:'2-digit'});
 const onAir = new Map();
+const categoryState = new Map();
 
 function refreshNow(now = Date.now() / 1000) {
   for (const [id, label] of onAir) {
@@ -84,7 +102,15 @@ function refreshNow(now = Date.now() / 1000) {
       : 'Нет телегида';
   }
 }
-const categories = [...new Set(entries.map(row => row.group))].sort((a,b) => a.localeCompare(b,'ru'));
+const categoryOrder = ['Основные', 'Региональные', 'Кино и сериалы', 'Новостные',
+  'Детские', 'Развлекательные', 'Спортивные', 'Познавательные', 'Культура',
+  'Образ жизни и увлечения', 'Музыкальные', 'Деловые'];
+const categoryRank = name => {
+  const pos = categoryOrder.indexOf(name);
+  return pos >= 0 ? pos : categoryOrder.length + (name === 'Другие' ? 1 : 0);
+};
+const categories = [...new Set(entries.map(row => row.group))].sort((a,b) =>
+  categoryRank(a) - categoryRank(b) || a.localeCompare(b,'ru'));
 const groups = new Map(categories.map(category => [category, []]));
 for (const row of entries) groups.get(row.group).push(row);
 for (const category of categories) get('category').add(new Option(category, category));
@@ -115,14 +141,58 @@ function logo(row) {
   return tile;
 }
 
+function streamLink(address) {
+  const url = new URL(address);
+  const link = create('a', url.hostname, 'stream-link');
+  if (url.protocol === 'https:' || url.protocol === 'http:') {
+    link.href = url.href;
+    link.title = url.href;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+  }
+  return link;
+}
+
+function renderStream(channel) {
+  const fragment = document.createDocumentFragment();
+  const head = create('div', undefined, 'stream-head');
+  head.append(streamLink(channel.selected));
+  fragment.append(head);
+  if (!channel.reserves.length) return fragment;
+
+  const count = '+' + number.format(channel.reserves.length);
+  const button = create('button', count, 'stream-more');
+  button.type = 'button';
+  button.setAttribute('aria-label', 'Резервные потоки · ' + channel.name);
+  button.setAttribute('aria-expanded', 'false');
+  const list = create('ul', undefined, 'stream-list');
+  list.hidden = true;
+  for (const reserve of channel.reserves) {
+    const item = create('li');
+    item.append(streamLink(reserve.url), document.createTextNode(' · ' + size(reserve.quality)));
+    list.append(item);
+  }
+  button.addEventListener('click', () => {
+    list.hidden = !list.hidden;
+    button.setAttribute('aria-expanded', String(!list.hidden));
+  });
+  head.append(button);
+  fragment.append(list);
+  return fragment;
+}
+
 function renderGroup(category, rows) {
-  const section = create('section');
-  section.append(create('h2', category + ' · ' + number.format(rows.length)));
+  const section = create('details', undefined, 'category');
+  section.open = categoryState.get(category) ?? true;
+  const heading = create('summary', category);
+  heading.append(create('span', number.format(rows.length), 'category-count'));
+  heading.addEventListener('click', () => categoryState.set(category, !section.open));
+  section.append(heading);
   const wrapper = create('div', undefined, 'table-wrap');
   const table = create('table');
   table.setAttribute('aria-label', category);
   const header = table.createTHead().insertRow();
-  for (const [label, className] of [['Канал'], ['Размер кадра'], ['Телегид'], ['Основной поток', 'source'], ['Резервы']]) {
+  for (const [label, className] of [['Канал', 'channel-col'], ['Размер', 'size-col'], ['Поток', 'stream-col']]) {
     const cell = create('th', label, className);
     cell.scope = 'col';
     header.append(cell);
@@ -138,20 +208,10 @@ function renderGroup(category, rows) {
                 create('p', descriptions[x.id], 'channel-description'), current);
     name.append(logo(x), copy);
     row.insertCell().append(name);
-    row.insertCell().textContent = size(x.quality);
-    row.insertCell().textContent = x.epg ? 'Есть' : '—';
-    const source = row.insertCell();
-    source.className = 'source';
-    source.textContent = host(x.selected);
-    const cell = row.insertCell();
-    if (!x.reserves.length) {
-      cell.textContent = '—';
-    } else {
-      const details = create('details');
-      details.append(create('summary', number.format(x.reserves.length)));
-      for (const reserve of x.reserves) details.append(create('div', host(reserve.url) + ' · ' + size(reserve.quality), 'details-line'));
-      cell.append(details);
-    }
+    const resolution = row.insertCell();
+    resolution.className = 'size-cell';
+    resolution.textContent = size(x.quality);
+    row.insertCell().append(renderStream(x));
   }
   wrapper.append(table);
   section.append(wrapper);

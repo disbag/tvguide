@@ -105,6 +105,12 @@ class RecoveryTests(unittest.TestCase):
         self.assertFalse(full.excluded_channel('11 канал', 'Региональные', '11kanal'))
         self.assertFalse(full.excluded_channel('Пёс', 'Кино и сериалы', 'pes-ua'))
 
+    def test_confessional_and_radio_aliases_stay_filtered(self):
+        for name in ('ТБВ', 'TBV HD', 'Радость моя', 'Царьград'):
+            self.assertTrue(full.excluded_channel(name, 'Other'))
+        for name in ('Вести ФМ', 'Vesti FM', 'Govorit Moskva', 'Говорит Москва'):
+            self.assertTrue(full.is_radio(name, 'News'), name)
+
     def test_missing_match(self):
         candidate = dict(self.rows)
         del candidate['match-tv']
